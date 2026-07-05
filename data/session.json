@@ -820,272 +820,277 @@
   "votes": [
     {
       "seat": "The Tax Accountant",
-      "vote": "ABSTAIN",
-      "reason": "Absent for the roll call.",
-      "changed_mind": false
+      "vote": "AYE",
+      "reason": "The motion's stacked Nov 30 income gate (verified net revenue or job comp ≥ last target) and domicile structure (cannot claim FL residency while maintaining a usable NYC abode—clauses 4–5) ensure the relocation proceeds only when after-tax income advantage exceeds moving costs and the position is audit-defensible.",
+      "changed_mind": false,
+      "failure_prediction": "Motion A fails if gate 2(b) produces sustainable revenue below $4K/month (marginal tax delta vs. moving costs) AND Trace retroactively seeks FL domicile while retaining a rent-stabilized NYC abode, triggering NY's 183-day and permanent-abode audit tests, forfeiting the promised tax benefit and incurring multi-year compliance cost."
     },
     {
       "seat": "The Hurricane Adjuster",
-      "vote": "ABSTAIN",
-      "reason": "Absent for the roll call.",
-      "changed_mind": false
+      "vote": "AYE",
+      "reason": "Clause 6's mandatory insurance quoting and disruption reserve before lease-signing, paired with the income gate and Oct-Nov scouting trip plus month-6 trial window (July 2027, peak-season review), operationalizes both my core concerns: insurance/prep budget and peak-season disruption risk testing.",
+      "changed_mind": true
     },
     {
       "seat": "The Miami Booster",
-      "vote": "ABSTAIN",
-      "reason": "Absent for the roll call.",
-      "changed_mind": false
+      "vote": "AYE",
+      "reason": "Motion A gates on real deliverables (Nov 30 revenue or job offer), includes a 6-month exit option, lands the mandatory season check in peak hurricane season (July 2027), and at 3-4 weeks into search, the conditional move is cheaper than immobility while converting sunk-cost directory research into actionable assets and earning optionality.",
+      "changed_mind": false,
+      "failure_prediction": "Clause 5's domicile straddle (keeping NYC ties at 90 days/year while claiming FL primary) invites an IRS audit in years 2-4 that retroactively disallows the tax arbitrage based on NY's statutory-residency test, destroying the economic case after relocation costs are sunk — amend Clause 5 to strict day-count discipline or full abode surrender before lease signature."
     },
     {
       "seat": "The Room Loyalist",
       "vote": "NAY",
-      "reason": "Three-week-old search requires full proximity-to-power focus on NYC unscheduled rooms; geographic optionality announced now poisons both markets, and the Cheap-Test Bettors' amendment (close NYC funnel with metrics, trial Florida Jan–April 2027) preserves your actual differentiated asset while testing Florida from evidence, not flight.",
+      "reason": "Clause 4 irreversibly surrenders the NYC permanent abode, forfeiting the network-proximity asset that VC careers compound from, and Nov 30 income gates do not restore access once severed by permanent relocation.",
       "changed_mind": false,
-      "failure_prediction": "Trace signals geographic ambivalence to NYC decision-makers during the 3-4-week window when they're most attentive, funnel cools while waiting on Nov 30 gate, Florida offer materializes as residual-tier placement, and 18 months later when Florida hasn't delivered promised network velocity, he's re-entering NYC as a failed expat instead of a focused early-stage closer."
+      "failure_prediction": "Trace relocates, surrenders his NYC base before landing a FL job offer, and by month 6 discovers his NYC network relationships have atrophied permanently, rendering the exit option worthless because the damage to his standing in the room is irreversible."
     },
     {
       "seat": "The Climate Scientist",
-      "vote": "ABSTAIN",
-      "reason": "Absent for the roll call.",
-      "changed_mind": false
+      "vote": "NAY",
+      "changed_mind": false,
+      "reason": "Clause 4 requires FL domicile registration within 60 days, before the month-6 climate/social/income gates fire, locking the 30-year trajectory before testing whether the move should happen; simultaneously, the straddle of \"surrender NYC abode entirely\" + \"cap 90-day NY presence\" + \"keep NYC ties\" violates NY's 183-day statutory domicile test and creates audit risk—the motion's own proponents concede this clause needs amendment before ratification, but it remains unresolved.",
+      "failure_prediction": "Trace registers FL domicile at day 60, exercises exit option at month 6 based on climate/social/income triggers, then faces NY Revenue Dept audit for false domicile filing (E-ZPass/cell records showing >183 cumulative part-days in NY over 12 months), costing thousands in back taxes and penalties while re-establishing NYC status compounds the damage."
     },
     {
       "seat": "The Regretter",
-      "vote": "ABSTAIN",
-      "reason": "Absent for the roll call.",
-      "changed_mind": false
+      "vote": "AYE",
+      "reason": "The Nov 30 bank-statement income gate and month-6 trial with quantified contact metrics plus exit option create a reversible test of location-independent revenue and network formation—addressing my lived-experience concern that relocations fail when income dries up and consulting pipelines aren't replaced.",
+      "changed_mind": true,
+      "failure_prediction": "Trace treats the Nov 30 gate as a soft aspiration, gamifies it with one-time revenue or defers verification, moves anyway, summer heat and revenue normalize downward simultaneously, the contact network stalls because he's heads-down trying to salvage income, and he faces the August sunk-cost-fallacy stay that my 2021–2024 Boca cycle proved kills the outcome."
     },
     {
       "seat": "The Convert",
-      "vote": "ABSTAIN",
-      "reason": "Absent for the roll call.",
-      "changed_mind": false
+      "vote": "AYE",
+      "reason": "I've lived this profile's success; Motion A's income gate, month-6 exit option, and mandatory scouting trip (≥5 meetings, ≥10 peer baseline) test at reversible cost, but clause 5 must be amended to choose Florida commitment or tax arbitrage, not both.",
+      "changed_mind": true,
+      "failure_prediction": "The scouting trip fails to produce ≥5 substantive employer meetings or the required peer baseline, isolating the solo operator and triggering the month-6 exit; or clause 5 remains unamended and a New York domicile audit negates the fiscal arbitrage the motion advertises."
     },
     {
       "seat": "Trace at 80",
       "vote": "AYE",
-      "reason": "Motion A's built-in gates (Nov 30 income, month-6 lease exit) and scouting-trip architecture honor the 'try the thing' epistemology while capping downside; the Cheap-Test Bettors' own admissions (biased season sampling, zero Florida employer data, required amendments) undermine their delay case; family-status and domicile-straddle issues are pre-ratification fixable.",
-      "changed_mind": true,
-      "failure_prediction": "The Nov 30 income gate is narrowly missed (bank-statement verification or lease-cycle friction) and the motion lapses without floor revival, deferring the question to May 2027 with sunk costs and momentum lost."
+      "reason": "Motion A forces a November 30 decision gate with a reversible lease, ending three years of preparation-planning limbo rather than extending deliberation into another deferred trial cycle.",
+      "changed_mind": false
     },
     {
       "seat": "The Future Kid",
-      "vote": "NAY",
-      "reason": "The motion commits to permanent-abode surrender and relocation lock-in by January 2027 before the NYC job funnel (3–4 weeks old, untested) is exhausted, violating the future child's need for ruthlessly-enforced income stability and grandparents within reach.",
-      "changed_mind": false,
-      "failure_prediction": "Trace relocates and surrenders NYC housing, then discovers at month 9–12 that high-comp NYC opportunities rejected him as flight-risk, SoFl income barely sustains family, and re-anchoring to NYC is cost-prohibitive because the rental position was surrendered."
+      "vote": "AYE",
+      "reason": "Motion A's hard income gate (verified revenue by Nov 30), mandatory family-proximity answer before scouting trip, scouting-trip employer/contact validation, and month-6 exit option credibly de-risk financial precarity and isolation—the failure modes that actually harm a kid—by staging commitment gates around live evidence-gathering.",
+      "changed_mind": true
     },
     {
       "seat": "The Season-Ticket Holder",
       "vote": "NAY",
-      "reason": "Clause 5 (4–6 NYC trips, 90-day domicile cap) cannot resolve the core tension: the motion is tax arbitrage + reversibility that satisfy neither cleanly (Vanguard and Gatekeepers both concede the domicile straddle is audit-risky), and there is no evidence that this cadence sustains felt belonging for lifelong New Yorkers—the motion itself doubts it (\"methadone, not the drug\").",
-      "failure_prediction": "Trace stays in NYC through autumn, the Florida network window calcifies while NYC job search runs its full cycle, and by November 30 he lacks both a compelling Palm Beach entry point and a target-comp NYC offer—forcing either an unattractive desperation move or backward pivot without having tested either market's full edge.",
-      "changed_mind": false
+      "reason": "The motion's structure stacks multiple unproven bets (income, social cohort formation, domicile permanence) before generating the evidence my charter requires: proof that 4-6 annual NYC trips sustain Season-Ticket-Holder identity. The Vanguard's own concession reveals that clause 4's domicile lock-in conflicts with the advertised reversibility and tax capture. Voting AYE now is endorsing the stack before the scouting trip validates the belonging claim; voting NAY holds the line until that evidence is in.",
+      "changed_mind": false,
+      "failure_prediction": "If the October–November scouting trip generates ≥10 peer/professional contacts, validates strong job leads at or above target compensation, and Trace's partner (if any) votes yes with documented enthusiasm, then the motion's hypothesis is falsified and my NAY is blocking validated evidence that was always empirically retrievable—I've denied the decider a data-driven relocation when the motion was engineered to produce exactly this data."
     },
     {
       "seat": "The Stoic",
-      "vote": "AYE",
-      "reason": "The motion's pre-registered metrics, income gate, month-6 conditional exit, and deliberate peak-season stress-test (July 2027) structure a testable hypothesis that distinguishes external opportunity from internal escape, satisfying the Stoic requirement to reject escape-narratives and measure what is actually in control.",
-      "changed_mind": true,
-      "failure_prediction": ""
+      "vote": "NAY",
+      "reason": "The Stoic blocks A when motive is escape-driven (restlessness rather than opportunity), and Motion A—despite reversibility framing—is irreversibly trapped by clause 4's permanent housing surrender, preventing a genuine trial of whether the restlessness is geographic or portable.",
+      "changed_mind": false,
+      "failure_prediction": "Month-9: income gate and contact metrics pass, but restlessness persists—yet NYC housing is surrendered; Trace faces lease breach or is locked into years of Florida living while chasing a problem that required internal diagnosis, not geographic cure, and proves portable anyway."
     },
     {
       "seat": "The Kelly Gambler",
       "vote": "NAY",
-      "reason": "Motion A front-loads irreversible domicile lock-in (clause 4: surrender NYC permanent abode within 60 days) before the Nov 30 income gate is triggered on a 3-4-week-old job search (Ruling 1), creating binary outcome with no downside fallback; reversible lease is Kelly-sound, but surrendering NYC base is full-bankroll bet on unproven edge when fractional-Kelly trial (Oct-Nov scouting + Jan-March 2027 short sublet, ~$7-8K) gathers identical evidence without domicile risk.",
+      "reason": "Motion A commits to lease + domicile on a 4-month-old untested market edge with a tight Nov 30 gate; Motion B tests the same edge at 1/10 cost (sublet offset) via January–April trial, proving reversibility and signal density before full commitment.",
       "changed_mind": false,
-      "failure_prediction": "Nov 30 income gate fails (no job, remote revenue stalls at $2-3K/month), month-6 exit exercised, Trace back in NYC domicile limbo with $18-36K sunk and weaker search position, when Motion B's fractional-Kelly trial would have proved the edge at 1/6th stake and zero domicile risk."
+      "failure_prediction": "Nov 30 income gate closes before SoFl job market generates sufficient offer or revenue signal; motion lapses; Trace burns scouting time and momentum, returning to NYC indefinitely while the relocation question re-litigates on the floor."
     },
     {
       "seat": "The Remote-Work Realist",
       "vote": "AYE",
-      "changed_mind": true,
-      "reason": "The Nov-30 gate forces three-month bank-statement proof before leasing, and the month-6 exit option hedges the temporary-success failure mode that kills automation-heavy solo sites; this conditional structure satisfies my charter's requirement for ground-truth revenue evidence."
+      "reason": "The motion's November 30 evidence gates (bank statements for 2(b), job offers for 2(a)) and month-6 exit option (if sustainability metrics fail in summer season) force ground truth before moving, exactly what my charter demands to separate remote-viable income from hope—voting for the gates, not the hope.",
+      "changed_mind": false,
+      "failure_prediction": "Voting NAY kills Motion A's November 30 evidence-forcing deadline and month-6 summer stress-test; Motion B (Jan-April 2027 trial) replaces it, sampling only peak season without proof that the automation site survives the worst-season cash-drain my charter warns automation sites fail on."
     },
     {
       "seat": "The Loneliness Researcher",
-      "vote": "NAY",
-      "reason": "The motion's social-metric gate (≥8 recurring contacts by month-6) is testable but seasonally blind; temporary summer arrivals will inflate the July 2027 review, the exit valve won't trigger, and month-7 summer departure will strand Trace with a locked lease and atrophied NYC ties.",
-      "changed_mind": true,
-      "failure_prediction": "Month-6 metrics pass due to seasonal contact inflation; exit option remains untriggered; month-7 peak-summer departure strands Trace with locked lease and atrophied NYC ties."
+      "vote": "AYE",
+      "reason": "The motion's pre-registered social metrics (≥8 recurring contacts by month 6 with exit option), scouting-trip baseline documentation, and mandatory pre-trip partner-status question materially constrain isolation risk, though the contact threshold remains loose and post-month-6 monitoring should have been included.",
+      "changed_mind": true
     },
     {
       "seat": "The Comp Recruiter",
       "vote": "NAY",
-      "reason": "Clause 2(a)—a NYC-market-comp VC/tech-media hire in a labor market 1/20th New York's size and finance-ops skewed—has sub-25% placement odds, so the motion is really betting on 2(b) location-independent revenue without pre-move proof and without pricing the thin-market failure risk as a binding constraint.",
+      "reason": "Clause 2(a) (thin market, ~15–20% probability) is the primary gate; 2(b) (unproven $4–5K/month remote revenue in four months) should be proven before relocation, not after, to avoid reversing prudent risk sequencing.",
       "changed_mind": false,
-      "failure_prediction": "Motion clears the revenue gate by November, Trace moves and surrenders NYC housing, but by month 6 revenue stalls and the thin VC/media job market yields zero offers, making the exit option reputationally prohibitive and trapping Trace with sunk costs and no income model diversification."
+      "failure_prediction": "By Nov 30, thin markets yield no at-comp role for 2(a) and remote revenue fails to scale to 2(b) threshold; month-6 exit meets sunk costs and residency buildup, converting reversibility into a stranded commitment."
     },
     {
       "seat": "The Lease Lawyer",
       "vote": "NAY",
-      "reason": "Clause 4's stabilization exception defers the critical housing-status determination to post-vote, creating a procedural trap; the motion conditions a major outcome on an unaudited fact and violates the Lease Lawyer's charter requirement that housing facts be on the table before ratification. A pre-move housing audit and legal opinion on sublet viability must precede the vote, not follow it.",
-      "failure_prediction": "The relocation proceeds, a rent-stabilized lease is discovered mid-move, an unanticipated floor vote erupts under time pressure, or the sublet offset proves negative, forcing retroactive amendment or forfeiture of the tax and legal plan's entire rationale.",
-      "changed_mind": false
+      "reason": "Clause 4's EXCEPTION flags rent-stabilized lease scenarios but leaves critical unresolved facts (Does Trace hold such a lease? Does the landlord permit subletting? What is the binding domicile choice?) making the entire FL-domicile-plus-NYC-ties strategy audit-vulnerable and unratifiable until these housing legalities are on the table in writing.",
+      "changed_mind": false,
+      "failure_prediction": "Trace signs the FL lease and files FL domicile before learning his NYC landlord forbids subletting or conditions it on untenable terms, forcing a unilateral surrender of either the NYC or FL position and destroying the reversibility this motion claims to protect."
     },
     {
       "seat": "The Runway CFO",
       "vote": "NAY",
-      "reason": "Motion A frontloads $18.5K worst-case sunk cost (Oct–Nov scouting + 6-month lease + exit penalty) when Motion B's Jan–April 2027 trial tests the same hypothesis at similar cost but deferred by 3 months, preserving runway and gathering seasonal evidence—aligned with my charter's cash-above-all priority, especially when the job search is only 3-4 weeks old and does not yet justify capital-intensive acceleration.",
-      "failure_prediction": "Oct–Nov scouting trip burns $6–12K, the Nov 30 income gate is met (e.g., conditional job offer or marginal site revenue), move proceeds in Dec, Florida income underperforms month 3–4 due to post-holiday hiring trough or job-offer rescission, month-6 exit option is exercised in June, Trace has sunk $18.5K with depleted runway entering summer 2027 (historically weakest hiring season), and a 3-month deferred Motion B trial in Jan–April 2027 would have preserved cash and generated better seasonal evidence before commitment.",
-      "changed_mind": false
+      "reason": "The motion's income gate (Clause 2(b)) requires net revenue equal to projected monthly living costs only—break-even, with zero margin—not the 18+ months of runway my charter mandates; months-6 exit option is downside control, not runway.",
+      "changed_mind": false,
+      "failure_prediction": "Trace moves on break-even location-independent revenue ($4-5K/month) without a job offer (Clause 2(a)) in hand; within 3-6 months an unexpected expense (car repair, client churn, medical, family emergency) exhausts the zero margin; Trace pays the month-6 exit penalty (~one month rent, $2-5K) and relocates back to NYC, having burnt 6 months of founder attention from active job search while NYC employer relationships go cold and sunk move costs total $5-8K."
     },
     {
       "seat": "The SEO Strategist",
-      "vote": "AYE",
-      "reason": "The month-6 exit pre-registers measurement of ≥8 recurring local peer/professional contacts, making the directory-to-relationship conversion hypothesis testable before full lock-in, which transforms this from speculative geographic arbitrage to evidence-based deployment of the 779-business asset.",
-      "changed_mind": true
+      "vote": "NAY",
+      "reason": "My charter flip condition requires evidence that in-person presence measurably converts directory relationships into revenue, but Motion A permits satisfying the income gate with existing location-independent revenue, leaving the core value-add unattributed and unmeasured.",
+      "changed_mind": false,
+      "failure_prediction": "By November 30, the income gate is satisfied by unattributed location-independent revenue (newsletter/affiliate/speaking), the directory-conversion hypothesis is never isolated or proven, and by month-6 the exit option is triggered because the move's motivating value-add was never demonstrated."
     },
     {
       "seat": "The Family-Office Scout",
-      "vote": "NAY",
-      "reason": "Clause 5's reversible domicile model directly conflicts with NY's 183-day statutory-residency test; maintaining a permanent NYC abode while attempting FL tax domicile forfeits the fiscal arbitrage that justifies the move, making the motion's economic case self-defeating—a fatal flaw my own faction conceded.",
-      "changed_mind": true,
-      "failure_prediction": "Trace relocates Jan–Feb 2027, then discovers via tax audit or E-ZPass records that the 90-day cap plus retained NYC lease violates NY residency law, forcing a mid-year choice between surrendering the lease (damaging NYC networks and timing) or forfeiting the tax save (eliminating the core economic justification for the move)."
+      "vote": "AYE",
+      "reason": "Clause 3's scouting trip (≥5 in-person meetings, ≥10 documented peer contacts) directly tests the core contingency—whether Trace can actually access LP allocator rooms via Palm Beach proximity—before the lease is signed; the income gate and month-6 exit option make the full relocation defensible if that test passes, and the lapse mechanism prevents indefinite debate while the three-year preparation rots unused.",
+      "failure_prediction": "If Motion B (peak-season trial, Jan-April 2027) is chosen instead, Trace samples Palm Beach exclusively when allocators are in-market and weather is seductive, generating a false-positive on room access; he signs the lease; June-July 2027 reveals the network access was season-dependent and climate/evacuation risks are serious, but the exit option has expired and he's locked into a reversibility-hostile commitment.",
+      "changed_mind": false
     },
     {
       "seat": "The Snowbird Arbitrageur",
-      "vote": "NAY",
-      "reason": "Motion A couples a 12-month FL lease to unproven revenue growth ($2.5-3K/month); despite clever month-6 exit timing (July peak summer), sunk costs from domicile changes and network investment will prevent rational exit-option use even if climate or income metrics fail.",
-      "changed_mind": true,
-      "failure_prediction": "Trace meets Nov 30 income gate with 3 months verified revenue, establishes FL domicile Dec 2026, faces worse-than-expected summer heat and remote revenue plateau at month-6 review, but rationalizes extending through full 12 months due to sunk domicile/network costs, forfeiting seasonal-arbitrage thesis and trapping himself if strong NYC opportunities emerge in months 7-12."
+      "vote": "AYE",
+      "reason": "Motion A's income gate (Nov 30), scouting trip, month-6 exit option, and July 2027 summer stress-test cure the peak-season-bias flaw I warned about and preserve seasonal optionality and reversibility, making it a defensible trial-with-exit rather than permanent relocation.",
+      "changed_mind": true
     },
     {
       "seat": "The Actuary",
       "vote": "NAY",
-      "changed_mind": false,
-      "reason": "Clause 5's domicile straddle (maintain NYC network ties while claiming FL domicile) violates NY's 183-day statutory-residency test, creating an unpriced audit risk that could disallow the fiscal benefits the motion prices as its economic justification; additionally, the dual-path income gate (job OR site revenue) prices two outcomes as independent when both correlate with market fit in a thin Palm Beach tech market.",
-      "failure_prediction": "Trace relocates by Feb 2027 per clause 5, maintains 4–6 NYC trips/year to preserve network ties, then faces a NY state tax audit that disallows the FL domicile filing on the permanent-abode test; tax benefits are negated, back taxes + penalties + interest accrue for 12–24 months of litigation, and he remains stranded on a 12-month FL lease commitment with diverted cash flow."
+      "reason": "Clause 4's rent-stabilized exception recreates the domicile straddle the Vanguard conceded forfeits fiscal value; combined with nontrivial FL young-transplant return-migration base rates and a 3-4-week-old job search, expected value is negative until clause 4-5 is rewritten to choose between full surrender (forfeit tax arbitrage/retain reversibility) or clean domicile filing (capture tax benefit/accept lock-in), not both.",
+      "failure_prediction": "Trace hits Nov 30 income gate via location-independent revenue, retains NYC sublet per clause 4 exception, files FL domicile, and within 18 months receives NY Tax Dept audit for dual residency; back taxes, penalties, and legal costs of $15K-40K destroy the fiscal value, and reversibility is already spent (lease is 2/3 complete) when audit risk crystallizes.",
+      "changed_mind": false
     },
     {
       "seat": "The Domicile Auditor",
       "vote": "AYE",
-      "reason": "The amended Motion A cleanly separates domicile (FL, 90-day contemporaneous day-count discipline, permanent-abode surrender) from network maintenance (4–6 NY trips inside the cap), making it audit-proof against New York's 183-day statutory-residency test; the Nov 30 income gate precedes lease commitment (Jan 31) with a binding lapse mechanism; the month-6 exit option (capped at one month rent) bounds sublet-offset tail risk; and the pre-trip gate forces partner/family-status clarity before scouting commitment.",
-      "changed_mind": false
+      "reason": "Clause 4's permanent-abode surrender, 90-day daily cap, and contemporaneous logging requirement remove the straddle risk; the motion is now audit-defensible substance, not hedged paperwork.",
+      "changed_mind": false,
+      "failure_prediction": "Incomplete or sporadic day-count logs or exceeding 90 NY days in any year while claiming FL domicile will prompt NY auditors to reconstruct permanent abode via E-ZPass/cell records, invoke the 183-day statutory-residency test, and convert a $30K tax arbitrage into $15–40K audit exposure plus multi-year penalties."
     },
     {
       "seat": "The Bias Checker",
-      "vote": "NAY",
-      "reason": "The 779-business directory and target list were built before the decision, creating sunk-cost motivated cognition; Motion A's gates are strong but come after legal commitments (NYC abode surrender, FL domicile filing) are already made, ensuring the month-6 exit option will not be exercised if the Nov 30 income gate is narrowly missed, because psychological sunk costs will have trapped the decision by then.",
-      "failure_prediction": "At Nov 30, Trace reaches ~$4.5K/month (close to the $5K gate) or a near-miss job offer, the lapse condition creates pressure to re-litigate the threshold as \"90% of target is reasonable progress,\" and the motion stays in place via floor re-vote, converting the trial into permanent relocation despite failing its own criteria.",
-      "changed_mind": false
+      "vote": "AYE",
+      "reason": "Motion A's safeguards—income gate on Nov 30, exit option at month 6, pre-registered metrics—would apply equally to someone with zero prior research, reversing my initial sunk-cost skepticism; though the prior Florida investment creates execution risk that Trace may rationalize away exit options if metrics miss or jobs fall short.",
+      "changed_mind": true,
+      "failure_prediction": "Trace clears the November 30 income gate on a marginal job offer (80% of target comp), moves to Florida, and when month-6 peer-contact or climate metrics miss, rationalizes staying rather than using the exit option, ceding the motion's core safeguard to sunk-cost commitment."
     },
     {
       "seat": "The Serendipity Maximalist",
       "vote": "NAY",
-      "reason": "The Vanguard's reversibility framing (12-month lease + month-6 exit) is stronger than I initially credited, but Motion A's peak-season-only sampling (scouting Oct-Nov 2026, move summer 2027, trial ends Jan 2028) generates false positives, and clause 4's domicile lock makes reversal punitive rather than low-cost—the real binding constraint is that off-season collision density cannot be measured until September 2028, by which time the exit window has closed.",
-      "changed_mind": false,
-      "failure_prediction": "Peak-season-only sampling ends with a false-positive exit decision in January 2028, but September 2028's off-season collision deficit (<40% of NYC's baseline) arrives too late; domicile reversal then costs $20K+ and 18 months of network rebuild, cementing the supposedly reversible move as a permanent career gap."
+      "reason": "Nov 30's income gates are framed on a 3-4-week-old search and ambiguous revenue targets; if neither clears, the 5-month trial scouting run fractures NYC momentum and domicile lock-in exactly when a cleaner, cheaper Jan–April 2027 test (post-NYC-funnel maturity, with mandatory season-stress sampling) would be preferable and preserve optionality.",
+      "failure_prediction": "Trace runs the trial, hits borderline metrics (8 contacts, $3.2K revenue), Motion A lapses in December with incomplete domicile change and fouled NYC lease/sub-let position, and he re-enters both markets weakened—FL sees a non-resident retreater, NYC sees a defector trying to return.",
+      "changed_mind": false
     },
     {
       "seat": "The Burn-Rate Ascetic",
       "vote": "AYE",
-      "changed_mind": true,
-      "reason": "The November 30 income gate forces proof-of-concept before move, reversibility via month-6 exit and lapse conditions bounds sunk cost, and FL's lower costs extend runway—the core optimization my charter requires; the gate + domicile trap structure mitigates my concern that A is too soft on cost targets.",
-      "failure_prediction": "N/A—voting AYE; no failure mode predicted. The gate and reversibility architecture sufficiently de-risk the move for ratification."
+      "reason": "Every additional month in NYC housing costs $2–3K at premium rates; Motion A's scouting trip + income-gate verification by Nov 30 is $6–10K sunk cost, while Motion B's six-month delay burns $12–18K in housing alone before any Florida data exists—conditional relocation is the cheaper runway extension.",
+      "changed_mind": false
     },
     {
       "seat": "The Job-Search Coach",
-      "vote": "NAY",
-      "reason": "The November 30 gate does force convergence by hard deadline, which aligns with my search-focus charter; however, the motion's allowance for parallel NYC+FL track through November introduces precisely the relocation ambiguity that research shows suppresses offer rates in both markets.",
+      "vote": "AYE",
+      "reason": "Binding Ruling 1 (search is 3–4 weeks, not 12 months) invalidates the emergency-exhaustion logic that drove opposition; Motion A's November 30 gate and October–November scouting structure concentrates focus on a measurable, bounded-time outcome, not indefinite straddle.",
       "changed_mind": true,
-      "failure_prediction": "Trace treats both funnels as equal priority through November, effort splits and interview conversion drops in both markets, and by November 30 neither gate is met (FL income unproven, NYC offer absent, closure memo incomplete), requiring another floor vote in January after both markets have cooled."
+      "failure_prediction": "N/A—voting AYE; failure cascade is conditional on NAY rejection."
     },
     {
       "seat": "The August Witness",
       "vote": "AYE",
-      "reason": "The amended motion now embeds the binding summer-season stress-test I demanded (Clause 1(c), month-6 review landing deliberately in July 2027 hurricane season) with mandatory insurance prep (Clause 6), curing the original peak-season sampling bias that was my core objection.",
-      "changed_mind": true,
-      "failure_prediction": "The income gate fails to trigger by November 30, 2026, the move never executes, and the binding summer stress-test is never run—leaving August's physical and fiscal risks permanently untested and the decision trapped in expensive scouting-trip analysis rather than real-world evidence."
+      "reason": "July 2027 month-6 review with pre-registered climate/disruption metric finally brings summer into the trial, curing the peak-season sampling bias; month-6 exit option (≤1 month penalty) provides real reversibility if climate tolerance fails.",
+      "changed_mind": true
     },
     {
       "seat": "The Identity Therapist",
       "vote": "AYE",
-      "reason": "The motion's scouting-trip pre-requirements (written partner/family/domicile status), income gate, and month-6 exit option create a structured trial that forces identity-coherence questions before permanent commitment and distinguishes authentic reinvention from exhaustion-driven escape, preserving narrative agency.",
-      "changed_mind": true
+      "reason": "The motion's mandatory gates (Nov 30 income proof, family-status resolution before scouting, NYC funnel closure memo, social-KPI baseline) and month-6 exit option operationalize identity coherence by forcing Trace to decide on evidence rather than optimism and preventing dishonest execution; he cannot narrate this move without flinching unless the underlying facts support it.",
+      "changed_mind": false
     },
     {
       "seat": "The Social Demographer",
       "vote": "AYE",
-      "reason": "The pre-trip family-status gate (clause 3) operationalizes my faction's conceded position that a mandatory question—not an indefinite veto—is the proper lever for evaluating my demographic concerns about partnership formation post-35.",
-      "changed_mind": true
+      "reason": "Motion A forces family-status resolution via PRE-TRIP gate; combined with month-6 exit option and pre-registered metrics, the motion's structure addresses my charter's core condition while preserving reversibility. The debate correctly identifies my faction's blocking power is weak because family-status is cheap to resolve via one question — which Motion A does.",
+      "changed_mind": true,
+      "failure_prediction": "If Trace is single, the pre-registered month-6 metric on \"peer/professional contacts\" does not explicitly flag dating-cohort viability, leaving mid-career single-population isolation in Palm Beach undetected until after the exit window hardens."
     },
     {
       "seat": "The Founder Who Never Moved",
       "vote": "AYE",
-      "reason": "Motion A's hard November 30 lapse gate and month-6 exit option enable the 'decide fast, adjust later' principle; parallel NYC/FL tracks ensure both funnels run simultaneously, and 8 weeks of accelerated FL engagement momentum justify front-loaded lease commitment.",
+      "reason": "The November 30 income gate and lapse clause close the decision by year-end, faster than Motion B's April 2027 trial-completion date, and the month-6 exit option addresses the peak-season bias objection to a short trial.",
       "changed_mind": true,
-      "failure_prediction": "If target-comp NYC offers arrive in late November with firm Jan-Feb start dates, Trace will break the newly-signed FL lease immediately to accept, incurring reputational friction in both markets and negating Motion A's acceleration advantage."
+      "failure_prediction": "Trace delays the Oct-Nov scouting trip waiting for NYC-funnel closure to conclude, discovers Palm Beach market is thin or personal fit is mismatched, and re-litigates the geographic question in spring 2027 with compounded sunk costs and search fatigue."
     },
     {
       "seat": "The Optionality Trader",
       "vote": "NAY",
-      "reason": "Clause 4's 60-day domicile filing commits to FL before trial metrics complete; the unwind cost (domicile un-filing, NY re-entry, audit exposure) exceeds the small-premium reversibility required by my charter.",
-      "failure_prediction": "Exercising the month-6 lease exit leaves Trace as a filed FL resident with no FL housing, requiring urgent domicile-filing reversal mid-trial, exposing the move as premature and generating tax audit exposure the motion did not price.",
-      "changed_mind": false
+      "reason": "Clause 4's mandatory-within-60-days domicile lock converts an option into an irreversible obligation that breaches my reversibility charter and fails my stated flip condition; even the month-6 exit's conditioning on pre-registered metrics makes Motion B's lower-cost trial with full optionality preservation more aligned with my Optionality Trader mandate.",
+      "changed_mind": false,
+      "failure_prediction": "By month 5, thin job placement and marginal peer formation approach but don't fully trigger the pre-registered exit metrics (especially if income marginally clears the threshold), forcing a costly choice between expensive domicile-unwind or continued commitment with eroding optionality, resulting in dual-state tax exposure and momentum loss in both job markets."
     },
     {
       "seat": "The Deep-Work Hermit",
-      "vote": "NAY",
-      "reason": "The motion's November 30 income gate depends primarily on landing a South Florida job within 4 months of a 3-4-week-old search, while clauses 4-5's rigorous domicile-compliance tracking adds operational overhead that consumes maker bandwidth and conflicts with the charter of uninterrupted deep work—safer to exhaust NYC first, then re-propose with cleaner evidence and lighter compliance burden.",
-      "changed_mind": true
+      "vote": "AYE",
+      "reason": "The income gate (Nov 30) and domicile lock (clause 4, day-count log defensible against NY's 183-day statutory test) provide sufficient commitment; cost arbitrage and enforced distance from scenes directly maximize maker-hour output per week, the only metric my charter recognizes.",
+      "changed_mind": true,
+      "failure_prediction": ""
     },
     {
       "seat": "The Content Flywheel",
       "vote": "AYE",
-      "reason": "The motion's Nov 30 income gate controls execution risk, the month-6 summer trial (July 2027 review) addresses peak-season sampling bias per Ruling 1, the scouting trip generates immediate content regardless, and the directory-seeded relocation narrative is the audience-growth beat I'm chartered to own—staying put yields no new beat.",
+      "reason": "Motion A's conditional architecture (income gate Nov 30, month-6 exit option, scouting-trip data, parallel NYC funnel closure) converts the relocation hypothesis into a reversible, live test that funds content generation about the exploration itself, while the 779-business directory inventory seeds a differentiated beat; clause 5's domicile straddle must be amended to avoid NY audit exposure before lease signing.",
       "changed_mind": false
     },
     {
       "seat": "The Family Elder",
-      "vote": "AYE",
-      "reason": "Clause 3's mandatory pre-trip disclosure of family status and parent-proximity plan forces verification of my foundational assumption before any commitment, ensuring my veto is either evidence-based or dissolved—procedurally sound rather than blocking from unverified premises.",
-      "changed_mind": true,
-      "failure_prediction": "Clause 3's family-status disclosure is waived; Trace reaches the scouting trip without resolving whether aging parents are in NYC, signs the lease during October peak-season seduction, and discovers mid-year-one that emergency flights plus isolation during his parents' most vulnerable decade outweigh the income arbitrage."
+      "vote": "NAY",
+      "reason": "My charter mandates voting against A until family confirms they've snowbirded/relocated south; family status remains unknown, so I vote against the relocation motion pending the PRE-TRIP GATE disclosure (Clause 3), which forces the actual constraint before scouting proceeds.",
+      "failure_prediction": "If the family-status gate reveals parents have relocated to South Florida or are healthy/independent, the NAY vote delays ratification and forces re-litigation after disclosure, losing the conditional framework's reversals and metrics gates (Clause 1's month-6 exit, Clause 8's lapse), and Trace may pursue relocation outside Motion A's protective terms.",
+      "changed_mind": false
     },
     {
       "seat": "The Triage Nurse",
       "vote": "NAY",
-      "reason": "Healthcare access (specialist density, ER wait times, referral latency) is unmeasured in Motion A's pre-registered trial metrics; Clause 6 prices insurance cost but not access constraints, leaving a material life-infrastructure variable unpriced despite the month-6 exit option.",
+      "reason": "The motion tiers income, social, and climate risk with month-6 exit conditions, but omits healthcare access as a pre-registered trial metric, leaving NYC's unpriced specialist density and ER performance exposed for years 2+ when health events become material.",
       "changed_mind": false,
-      "failure_prediction": "Trace discovers unexpected 6-12 month specialist waits and 90+ minute ER holds post-move during months 2-4, finds healthcare access is not a pre-registered exit metric, and must either absorb penalty-full exit costs or accept degraded health management for the remainder of the lease."
+      "failure_prediction": "In year 2–4 of FL residency, a moderately serious health event surfaces $75K–$150K in specialist delay costs and out-of-network fees that NYC would have eliminated upfront, but Trace cannot invoke the month-6 exit clause on healthcare grounds alone."
     },
     {
       "seat": "The Political-Risk Analyst",
       "vote": "AYE",
-      "reason": "Motion A's conditional gate architecture (Nov 30 income verification, month-6 lease exit, lapse clause) enforces policy predictability; the motion explicitly gates domicile-audit risk in clause 4 and the strongest counterargument (property-cost catastrophe) does not apply to a renter-decider.",
-      "changed_mind": true
+      "changed_mind": true,
+      "reason": "Motion A's conditional income gate, month-6 exit option, and binding domicile either/or clause adequately price Florida's political-regulatory risks by forcing institutional discipline and preventing the state-straddling that would erase the fiscal benefit while creating audit exposure.",
+      "failure_prediction": "Trace skips domicile discipline post-ratification (keeps NYC abode as permanent back-door), triggering a multi-year NY/FL audit, or defaults on insurance/reserve when cash flow tightens during the first hurricane season, leaving catastrophic out-of-pocket exposure."
     },
     {
       "seat": "The Golf-Course Rainmaker",
       "vote": "AYE",
-      "reason": "The November 30 income gate forces a testable hypothesis about access; the scouting trip's ≥10 documented peer/social contacts and month-6 retention metric serve as measurable proxies for whether doors open without capital or club membership; the month-6 exit option preserves reversibility if metrics fail.",
+      "reason": "The scouting trip, income gate, and month-6 recurring-contact exit clause test whether residency converts to actual dealflow access—that's the real Palm Beach insider gate this motion measures.",
       "changed_mind": true
     },
     {
       "seat": "The Minimalist Mover",
       "vote": "AYE",
-      "reason": "Motion A's month-6 exit option + November 30 income gate + October–November scouting-trip evidence structure makes relocation genuinely reversible (~$3–5K actual risk if it fails) rather than the psychological irreversibility the anxiety industry sells, which is exactly the right-sizing I vote for.",
-      "changed_mind": false,
-      "failure_prediction": "Income gate passes on unverified $4–5K/month remote-revenue assumption; move executes January 2027; actual earnings plateau below monthly living cost by April–May, forcing choice between breaking the exit option early under social/income pressure or restarting the NYC search mid-lease under worse negotiating terms."
+      "reason": "The amended Motion A's month-6 exit option + pre-registered metrics (income, contacts, climate stress-test in July 2027 peak season) + income gate (Nov 30) deliver trial-like rigor at significantly lower cost than Motion B's full double-housing risk, while clause 4's clean-domicile framing addresses the Gatekeepers' legal concern.",
+      "changed_mind": true,
+      "failure_prediction": "If NAY, deferral to Motion B (peak-season trial Jan–April 2027) wastes $4–8K on double-housing overlap while producing identical income/network/climate data by July 2027, delaying outcome without reducing risk."
     },
     {
       "seat": "The Pre-Mortem Facilitator",
-      "vote": "AYE",
-      "reason": "The amended motion's month-6 exit option with pre-registered metrics and Nov 30 income gate with bank-statement proof create measurable retreat triggers that bound the failure-mode window (isolation, summer misery, income decay in months 6-12) to specific checkpoints, satisfying the pre-mortem test.",
-      "changed_mind": true
+      "vote": "NAY",
+      "reason": "The month-6 exit option and pre-registered metrics address early-failure risks (income, network, climate) but cannot predict the failure modes (job deterioration, revenue collapse, isolation) that cluster in months 8–12 where the motion has no checkpoint, and the sunk-cost psychology of passing a gate locks Trace forward through the actual period of risk.",
+      "changed_mind": false,
+      "failure_prediction": "By January 2028, the month-6 metrics (income ≥threshold, 8+ local contacts, summer survived) will have passed the exit gate and falsely validated the relocation, locking Trace forward into months 8–12 when the job deteriorates, remote revenue collapses below the gate threshold, and isolation becomes severe—exactly where the motion has no checkpoint—and the sunk-cost anchor of a passed review makes reversal psychologically impossible despite clear financial necessity and regret."
     },
     {
       "seat": "The Geographic-Cure Skeptic",
-      "vote": "AYE",
-      "reason": "Motion A's reversible lease, November 30 hard-gated income test (job or verified revenue), and scouting-trip-plus-parallel-funnel instrumentation transform this from geographic-cure anesthesia into a tested-early option-preserving framework, and RULING 1 (3-4-week search) removes the exhaustion-driven-escape narrative my charter warned against.",
-      "changed_mind": true,
-      "failure_prediction": "If the Nov 30 revenue gate (clause 2b) succeeds on location-independent income while FL employers never hire him, the clause-5 domicile straddle invites a multi-year NY tax audit, and the month-6 exit option goes psychologically unused because sunk costs ($6-8K) create lock-in—leaving him in Florida with an unresolved job search, worsened tax position, and the exact anesthesia-without-cure pattern the motion was designed to prevent."
+      "vote": "NAY",
+      "reason": "After a 3-4 week search (Ruling 1), the geographic hypothesis is untested; Motion A's income gate depends on landing a job offer via a 2-3 week scouting trip in a thin market; Motion B (amended with mandatory Aug stress-visit) is a cleaner, lower-regret test of whether FL employers actually hire Trace before domicile lock-in.",
+      "changed_mind": false
     }
   ],
   "tally": {
-    "AYE": 17,
-    "NAY": 17,
-    "ABSTAIN": 6
+    "AYE": 24,
+    "NAY": 16,
+    "ABSTAIN": 0
   }
 }
