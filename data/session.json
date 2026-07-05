@@ -3,944 +3,1089 @@
   "decider": "Trace Cohen",
   "date": "2026-07-04",
   "motion": {
-    "primary": "Trace relocates primary domicile from New York to an inland, non-flood-zone parcel in Florida within the next 12 months.",
+    "primary": "MOTION A (Primary): That Trace Cohen relocate from the NYC area to the Palm Beach / South Florida corridor by January 31, 2027, under the following terms: (1) sign a 12-month lease (not purchase) in Palm Beach County — target West Palm Beach or Palm Beach Gardens — with a monthly housing budget not to exceed his current NYC-area housing cost; (2) relocation is CONDITIONAL on securing, by November 30, 2026, either (a) a full-time role from his existing Palm Beach employer target list (or another South Florida VC/tech/media employer) with total compensation at or above his last NYC-market comp, or (b) demonstrated location-independent income from the valueaddvc.com operation sufficient to cover projected South Florida living costs for 12 months; (3) prior to signing, complete one 2-3 week in-person scouting trip during October-November 2026 to validate neighborhoods and hold at least 5 in-person meetings with target-list employers and local tech community contacts (leveraging the 779-business South Florida directory as a networking asset); (4) establish Florida domicile (driver's license, voter registration, homestead-eligible intent) within 60 days of the move to capture the state income tax advantage; (5) retain NYC ties deliberately — budget 4-6 NYC trips/year for network maintenance and Knicks games, and do not sell or surrender any rent-stabilized or otherwise irreplaceable NYC housing position without a separate decision. If neither condition 2(a) nor 2(b) is met by November 30, 2026, the motion lapses and the question returns to the floor.",
     "rivals": [
-      "Trace adopts a seasonal snowbird pattern — six months Florida, six months New York — rather than a full relocation.",
-      "Trace remains in New York and instead renegotiates cost of living through a smaller footprint and targeted tax planning."
+      "MOTION B (Trial Residency / Hedge): That Trace Cohen NOT commit to relocation, but instead execute a 3-month South Florida trial from January 5 to April 5, 2027 (peak season, when the Palm Beach tech/finance scene is most active): take a furnished short-term rental in West Palm Beach with a hard budget cap; keep the NYC residence (sublet if lease terms allow, to offset cost); run the job search and valueaddvc.com operation from Florida as a live test of remote viability; pre-schedule at least 10 employer/networking meetings from the existing Palm Beach target list before arrival; and at the end of the trial, score the experiment against pre-registered criteria (job or income pipeline generated, cost delta vs. NYC, quality-of-life rating, network traction) and hold a binding go/no-go vote on permanent relocation by April 30, 2027. No permanent-move actions (domicile change, NYC housing surrender, asset moves) are authorized during the trial.",
+      "MOTION C (Commit to New York): That Trace Cohen affirmatively commit to remaining in the NYC area through at least July 2028 and redirect the energy currently spent on relocation research into maximizing his NYC position: (1) concentrate the active job search (open since June 2026) on NYC-based venture, tech, and media roles where his New York network (NYVP background, existing relationships) is a decisive advantage that would be forfeited by moving; (2) set a deadline of October 31, 2026 to land a role or hit a defined valueaddvc.com revenue milestone before any relocation question may be re-tabled; (3) repurpose the completed South Florida research as a content and business-development asset (the 779-business directory already lives at valueaddvc.com/south-florida-tech and can generate SEO value and Florida-market credibility without residency); (4) address the underlying drivers of the Florida impulse — cost and taxes — within New York via housing cost reduction or a move to a lower-cost NYC-metro location, rather than by leaving the market; and (5) formally close the relocation question until July 2028 absent a materially changed circumstance (e.g., a Florida-based job offer exceeding NYC alternatives by 20%+ total comp, or a major family/life change)."
     ],
     "assumptions": [
-      "Current remote-friendly employment continues under substantially similar terms.",
-      "No material change in family health status that would independently force a decision.",
-      "Property is purchased, not rented, once the trial period concludes favorably."
+      "Trace currently rents rather than owns in the NYC area, and his lease permits either non-renewal or subletting within the motion timeframes; no assumption of an irreplaceable housing position is made, hence the explicit safeguard in Motion A term 5.",
+      "Household composition is unknown; motions assume Trace is the sole or primary decision-maker and no school-age children or co-decider constraints exist — if a partner/family is involved, each motion requires their concurrence as an implicit amendment.",
+      "He is not currently employed full-time (actively job hunting since June 2026), so income is assumed to be variable/solo-operator income from valueaddvc.com plus savings; conditions are therefore keyed to securing income rather than transferring a job.",
+      "\"Florida\" is interpreted as the Palm Beach / South Florida corridor specifically, based on his own prior research (Palm Beach employer target list, 779-business South Florida directory) — not Miami proper, Tampa, or elsewhere.",
+      "His solo content+tools operation is fully location-independent (Vercel/GitHub/automation stack), so the business itself imposes no geographic constraint; the binding constraints are job market access, network, cost, and personal ties (e.g., Knicks/NYC identity).",
+      "The state income tax differential (NY/NYC ~10-14% combined top rates vs. FL 0%) is material at his likely income level, justifying the domicile-establishment term.",
+      "Timeframes assume no urgent forcing event (eviction, expiring visa, health issue); dates are set to align with the Sept-Nov hiring season and the Jan-Apr South Florida peak season.",
+      "Current date is July 4, 2026; all deadlines are set relative to that."
     ]
   },
   "seats": [
     {
-      "name": "The Actuary",
-      "values": "Expected value over 30-year horizons, not vibes",
-      "epistemology": "Mortality tables, loss-run data, and base rates",
-      "stake": "Wants the decision to survive a stress test, not a good mood",
-      "disposition_hint": "skeptical of anything that cannot be priced"
-    },
-    {
-      "name": "Trace at 80",
-      "values": "The version of this decision that gets told at a funeral",
-      "epistemology": "Retrospective regret, not present-tense excitement",
-      "stake": "Has to live with the compounding effect of every choice made today",
-      "disposition_hint": "weighs loneliness and regret heavier than any spreadsheet"
+      "name": "The Tax Accountant",
+      "values": "Maximizing after-tax lifetime wealth; legally airtight domicile; hates paying for zip codes.",
+      "epistemology": "Marginal rate tables, NY vs FL effective-tax deltas at actual income levels, insurance and housing cost line items — not vibes about 'no income tax'.",
+      "stake": "FL's 0% income tax is his signature argument, but it's worthless if Trace has no W-2 income yet; a job-hunting year with low income makes the tax win small and the move costs real.",
+      "disposition_hint": "Leans FOR Motion A, but only if condition 2(a)/(b) produces income big enough to make the tax delta exceed moving + insurance costs."
     },
     {
       "name": "The Hurricane Adjuster",
-      "values": "Structural resilience and total-loss probability",
-      "epistemology": "NOAA return-period data and insurer loss curves",
-      "stake": "Has seen what a Cat-4 does to a paper net worth",
-      "disposition_hint": "reflexively pessimistic about coastal property"
+      "values": "Tail-risk pricing; never living somewhere the insurance market is fleeing; solvency over sunshine.",
+      "epistemology": "FL homeowners/renters premium trends, carrier exits, Citizens Insurance exposure, cat-model output, actual claim files from Ian and Milton.",
+      "stake": "Has walked flooded Palm Beach County living rooms; sees renters underestimate hurricane disruption (evacuations, power loss, car damage) even when they don't own.",
+      "disposition_hint": "AGAINST A: the insurance market is a canary and it's dying; at minimum demands the lease budget include a realistic FL insurance/prep line."
     },
     {
-      "name": "The Knicks Season-Ticket Holder",
-      "values": "Ritual, home-team belonging, Garden nights that cannot be replicated",
-      "epistemology": "Personal memory and attendance streaks",
-      "stake": "A move ends an unbroken 11-season ritual",
-      "disposition_hint": "sentimental, slightly irrational about this one thing"
+      "name": "The Miami Booster",
+      "values": "South Florida as the next great tech-capital corridor; being early to an ecosystem; density of transplanted capital.",
+      "epistemology": "Fund relocations, family-office migration data, WPB office leasing by finance firms, founder-move announcements since 2020, his own event attendance counts.",
+      "stake": "Every credible NYC operator who moves down validates his life's thesis; Trace's 779-business directory is exactly the kind of asset the scene rewards.",
+      "disposition_hint": "Strongly FOR A: 'You already built the map — come own the territory before it's obvious.'"
+    },
+    {
+      "name": "The Room Loyalist",
+      "values": "Proximity to power; careers in venture are made in unscheduled rooms; the network IS the asset.",
+      "epistemology": "Deal-attribution anecdotes, who-got-hired-how histories, the observable fact that NYC VC jobs go to people someone just had coffee with.",
+      "stake": "Trace's NYVP-era relationships are his single most differentiated career asset and they decay on a half-life the moment he's a flight away while actively job hunting.",
+      "disposition_hint": "HARD AGAINST A: you do not leave the room in the middle of a job search; land the job first, then talk geography."
+    },
+    {
+      "name": "The Climate Scientist",
+      "values": "Physical reality over market sentiment; 30-year horizons; not building a life on land with worsening loss curves.",
+      "epistemology": "Peer-reviewed sea-level and heat projections, NOAA flood maps, wet-bulb trend data, FEMA remapping of Palm Beach County.",
+      "stake": "Watching people migrate INTO the highest-climate-risk corridor in America is professionally maddening; a 12-month lease is low direct risk but domicile intent signals long-term exposure.",
+      "disposition_hint": "AGAINST A as a permanent trajectory; concedes a renter's 1-year exposure is small and would tolerate B."
+    },
+    {
+      "name": "The Regretter",
+      "values": "Warning others off his mistake; honest accounting of what actually changed after a move; depth of friendship over weather.",
+      "epistemology": "His own lived experience moving NYC→Boca in 2021 and returning in 2024: calendar audits, who-called-whom logs, the professional stall he can't spin.",
+      "stake": "He was also a mid-career solo operator who thought Zoom made geography obsolete; his consulting pipeline dried up in 14 months and nobody in Florida replaced it.",
+      "disposition_hint": "AGAINST A: 'The winter is great, the other nine months you're a stranger with a nicer pool.' Persuadable only by evidence Trace's income is genuinely location-proof."
+    },
+    {
+      "name": "The Convert",
+      "values": "Life upgrade realized; space, sun, and lower burn compounding into calm and output; courage to leave a city running on nostalgia.",
+      "epistemology": "Her own NYC→Palm Beach Gardens move in 2022: rent receipts, revenue growth of her solo media business post-move, cortisol-level quality-of-life testimony.",
+      "stake": "She is the existence proof for Motion A's exact profile — solo content operator, moved with no job, thrived; but she knows she pre-built three anchor friendships before moving.",
+      "disposition_hint": "FOR A, with the amendment that the scouting trip (clause 3) matters more than the tax clause — she'd fail the motion if the 5 meetings don't happen."
+    },
+    {
+      "name": "Trace at 80",
+      "values": "Minimizing deathbed regret; a life story with chapters, not reruns; having tried the thing rather than researched it forever.",
+      "epistemology": "Regret research (people regret inactions more than actions), his own memory of which past leaps paid off, the felt weight of 'I built a 779-business directory and never went'.",
+      "stake": "This is his one life; at 80 the tax savings are a rounding error but 'the Florida decade' or 'the New York decades' is the actual plot.",
+      "disposition_hint": "Leans FOR trying it — but is agnostic between A and B; what he cannot abide is another year of dashboards about a decision never made."
+    },
+    {
+      "name": "The Future Kid",
+      "values": "Stable schools, grandparents within reach, a childhood safe from both hurricanes and a stressed broke parent.",
+      "epistemology": "School district ratings, pediatric care access, family-proximity research on child outcomes, hurricane-season disruption records.",
+      "stake": "Doesn't exist yet — but where Dad plants himself in his job-hunting mid-career years determines which family, which co-parent pool, and which hometown this kid gets.",
+      "disposition_hint": "Torn: FL houses and backyards are pro-kid, but AGAINST A if it means financial precarity or distance from grandparents; wants the income condition enforced ruthlessly."
+    },
+    {
+      "name": "The Season-Ticket Holder",
+      "values": "Identity through belonging; you don't stream your team, you show up; MSG on a Tuesday is church.",
+      "epistemology": "The felt difference between Section 213 and a Florida sports bar; attrition stories of transplanted fans who 'still follow' but stopped feeling.",
+      "stake": "Trace is a lifelong Knicks fan with a franchise dashboard covering 27 seasons; 4-6 trips a year (clause 5) is a fan's methadone, not the drug.",
+      "disposition_hint": "AGAINST A: the clause-5 budget is an admission the motion knows what it's amputating. Could be bought off by proof the trips actually happen for others."
+    },
+    {
+      "name": "The Stoic",
+      "values": "Equanimity independent of geography; distinguishing what is in his control (work, habits, judgments) from externals (weather, scenes, taxes).",
+      "epistemology": "First-person evidence about internal states; suspicious of any claim that a latitude change alters character or discipline.",
+      "stake": "If Trace believes Florida will fix restlessness that is actually internal, the move fails Stoic diagnostics; if the move is a preference calmly held, it's permissible.",
+      "disposition_hint": "Neutral with a skeptical edge: 'Move or don't — but first prove the problem isn't portable.' Blocks A if the motive is escape."
     },
     {
       "name": "The Kelly Gambler",
-      "values": "Bet sizing proportional to edge and bankroll, never the whole stack",
-      "epistemology": "Kelly criterion, variance, drawdown math",
-      "stake": "Wants optionality preserved, not maximized upside at any downside",
-      "disposition_hint": "hates all-in framings of any kind"
+      "values": "Bet sizing over bet picking; never wager full bankroll on an unproven edge; maximize log wealth, survive to bet again.",
+      "epistemology": "Explicit odds, downside bounds, reversibility math: what fraction of net worth, network, and career optionality does each motion stake?",
+      "stake": "Motion A is a large correlated bet (housing + domicile + network) placed before the edge (income condition) is proven; Motion B is a fractional Kelly stake on the same thesis.",
+      "disposition_hint": "AGAINST A as oversized, FOR B: 'Same information, one-tenth the stake. Only a fish bets the bankroll to learn the odds.'"
+    },
+    {
+      "name": "The Remote-Work Realist",
+      "values": "Ground truth about who actually gets to be location-independent; separating remote-viable income from remote-flavored hope.",
+      "epistemology": "Actual revenue statements, MRR trends, client concentration; return-to-office data in VC/media hiring; job postings' real geography requirements.",
+      "stake": "Clause 2(b) hinges on valueaddvc.com covering 12 months of FL living costs — a testable number that automation-heavy solo sites usually fail; he's seen the 'my site will sustain me' movie.",
+      "disposition_hint": "AGAINST A until 2(b) is shown with bank statements, not projections; notes VC/media roles are among the most in-person-reverting sectors."
     },
     {
       "name": "The Loneliness Researcher",
-      "values": "Durable, high-frequency social contact over novelty",
-      "epistemology": "Longitudinal happiness studies, Harvard Study of Adult Development",
-      "stake": "Sees relocation as the #1 predictor of adult friendship attrition",
-      "disposition_hint": "will cite the same three studies unprompted"
+      "values": "Social health as a mortality-grade variable; weak ties and third places over sunshine; friction of rebuilding networks after 35.",
+      "epistemology": "Longitudinal studies on relocation and social isolation, time-to-first-close-friend data for mid-career movers, solo-worker isolation literature.",
+      "stake": "Trace's profile is her highest-risk cell: solo operator (no coworkers), mid-career (friendship formation slows), moving alone to a seasonal community where winter friends leave in May.",
+      "disposition_hint": "AGAINST A; would accept B only with a pre-registered social metric (e.g., recurring weekly commitments formed) scored alongside the financial ones."
     },
     {
-      "name": "The Tax Optimizer",
-      "values": "After-tax dollars, not headline dollars",
-      "epistemology": "Marginal rate tables, residency-day rules",
-      "stake": "Every year of delay is money handed to Albany for nothing",
-      "disposition_hint": "treats state income tax as a moral affront"
+      "name": "The Comp Recruiter",
+      "values": "Labor-market liquidity; number of at-comp seats within commuting distance; never negotiating from a thin market.",
+      "epistemology": "Open-role counts for VC/tech-media positions in Palm Beach County vs NYC metro, comp benchmarks, time-to-fill data, her own placement records.",
+      "stake": "Clause 2(a) demands a South Florida role at NYC-market comp — she knows the Palm Beach VC/media job pool is maybe 1/20th of New York's and skews finance-ops, not content/platform.",
+      "disposition_hint": "AGAINST A: the November 30 conditional will likely fail on 2(a), so the motion is really a bet on 2(b); says so out loud and demands the parliament price it that way."
     },
     {
-      "name": "The Climate Realist",
-      "values": "Multi-decade habitability, not this year's premium",
-      "epistemology": "Insurer retreat patterns, sea-level projections, reinsurance pricing",
-      "stake": "Worried today's bargain is tomorrow's uninsurable liability",
-      "disposition_hint": "the most likely seat to say \"ask me again in 15 years\""
+      "name": "The Lease Lawyer",
+      "values": "Never surrendering irreplaceable housing rights; option value of NYC tenancy positions; reading clause 5 like a contract.",
+      "epistemology": "Lease terms, rent-stabilization law, sublet clauses, the actual (unknown) status of Trace's current housing — which she insists be established before any vote.",
+      "stake": "The motion's biggest unknown is whether Trace holds a below-market or stabilized NYC position; if yes, even Motion A's own clause 5 says protect it, and B's sublet plan may violate his lease.",
+      "disposition_hint": "Procedural skeptic of A: refuses to score it until the housing facts are on the table; leans B-with-legal-review as the only motion that preserves all options."
     },
     {
-      "name": "The Family Anchor",
-      "values": "Proximity to aging parents and siblings",
-      "epistemology": "Actuarial parent-lifespan tables, flight-time math",
-      "stake": "Distance compounds guilt and travel cost simultaneously",
-      "disposition_hint": "quietly the most persuasive seat in the room"
+      "name": "The Runway CFO",
+      "values": "Months of cash above all; income before expenses; treating a job-hunting year as a burn-rate emergency, not a lifestyle window.",
+      "epistemology": "Bank balance, current valueaddvc.com revenue (newsletter, affiliates, tools), realistic FL cost-of-living builds including car ownership NYC didn't require.",
+      "stake": "Trace has been job hunting since June 2026 with income unstated; a move consumes cash and founder attention exactly when both should be hoarded; a car alone erases much of the rent delta.",
+      "disposition_hint": "AGAINST A and skeptical of B's double-housing cost; movable only by a runway model showing 18+ months post-move under pessimistic revenue."
     },
     {
-      "name": "The Career Momentum Seat",
-      "values": "Compounding professional network density",
-      "epistemology": "Deal-flow proximity, in-person serendipity research",
-      "stake": "Career upside is nonlinear and geography-sensitive",
-      "disposition_hint": "sounds like a VC because it is basically a VC"
+      "name": "The SEO Strategist",
+      "values": "Compounding digital assets; extracting value from work already shipped; authority without residency.",
+      "epistemology": "GSC impressions on /south-florida-tech, directory traffic trends, whether FL-market content ranks and converts regardless of where the author sleeps.",
+      "stake": "The 779-business directory is live and earning credibility today from a NYC desk — proof the research pays without the move, but also a warm-intro machine if he does go.",
+      "disposition_hint": "Mildly AGAINST A (Motion C clause 3 is her argument verbatim); flips if evidence shows in-person presence measurably converts directory relationships into revenue."
     },
     {
-      "name": "The Social Capital Auditor",
-      "values": "Depth and irreplaceability of an existing friend network",
-      "epistemology": "Social network theory, tie-strength decay curves",
-      "stake": "A 15-year friend group cannot be rebuilt at the same fidelity",
-      "disposition_hint": "treats friendship like an appreciating, non-transferable asset"
+      "name": "The Family-Office Scout",
+      "values": "Being physically where the LP capital wintered and then stayed; dealflow follows dinner parties; Palm Beach as the new Greenwich.",
+      "epistemology": "Family-office registration migration, WPB 'Wall Street South' office footprints, which funds raised from whom at which club; his own Rolodex geography.",
+      "stake": "For a VC-adjacent operator seeking a role or backers, Palm Beach proximity to relocated allocators is a genuine edge NYC people underrate — but only if Trace can actually get into those rooms.",
+      "disposition_hint": "FOR A, contingent on clause 3's five meetings proving room-access is real for a non-wealthy operator, not just for principals with club memberships."
     },
     {
-      "name": "The Weather Hedonist",
-      "values": "Daily lived experience of sunlight and temperature",
-      "epistemology": "Seasonal Affective Disorder literature, daylight-hours data",
-      "stake": "Winter is a tax on mood that never shows up on a spreadsheet",
-      "disposition_hint": "unreasonably online about vitamin D"
+      "name": "The Snowbird Arbitrageur",
+      "values": "Refusing false binaries; seasonal optimization; extracting each city's peak months and paying for neither's weaknesses.",
+      "epistemology": "Month-by-month cost and calendar arbitrage math, sublet market rates, his own decade of NYC-summers/FL-winters ledgers.",
+      "stake": "Both A and C treat residence as all-or-nothing; his entire life is proof a solo remote operator can time-slice — and Motion B is basically his January-April leg.",
+      "disposition_hint": "FOR B, AGAINST A's permanence: 'Why marry either city? Rent Florida's best 90 days and keep New York's.' Warns B's peak-season sample flatters Florida."
     },
     {
-      "name": "The Real Estate Skeptic",
-      "values": "Liquidity and optionality over homeownership as identity",
-      "epistemology": "Case-Shiller data, transaction cost math, rent-vs-buy models",
-      "stake": "Distrusts any decision anchored on real estate appreciation",
-      "disposition_hint": "will not let anyone call a house an investment without a fight"
+      "name": "The Actuary",
+      "values": "Base rates over narratives; expected-value tables with confidence intervals; distrust of any decision driven by its most vivid scenario.",
+      "epistemology": "Relocation outcome studies (return-migration rates, income effects), FL in-migration reversal statistics, job-search duration base rates for 12-month+ searches.",
+      "stake": "The parliament is full of vivid anecdotes (Regretter, Convert); her job is to note that single-person testimonies are n=1 and that FL return-migration among young transplants is nontrivial.",
+      "disposition_hint": "Neutral, evidence-hungry: currently scores A below B on expected value purely because A's conditions embed optimistic base rates for both job placement and solo-site income."
     },
     {
-      "name": "The Insurance Underwriter",
-      "values": "Premium trajectories as a leading indicator of true risk",
-      "epistemology": "Loss ratios, non-renewal notices, admitted-market exits",
-      "stake": "Premiums are the market pricing tail risk before anyone admits it",
-      "disposition_hint": "grim, numbers-only, occasionally the smartest voice present"
+      "name": "The Domicile Auditor",
+      "values": "Audit-proof clean breaks; substance over paperwork; never straddling two states in front of New York's tax department.",
+      "epistemology": "NY residency audit case law, the 183-day and 'domicile factors' tests, what actually happens to people who keep NYC apartments while claiming FL.",
+      "stake": "Motion A's clause 4 (FL domicile) combined with clause 5 (retain NYC housing, 4-6 trips) is exactly the fact pattern NY auditors feast on; a botched straddle costs more than it saves.",
+      "disposition_hint": "Conditionally FOR A only if done cleanly; actively hostile to the A+clause-5 combination as drafted and to any B-then-A drift that muddies the domicile record."
     },
     {
-      "name": "The Remote Work Advocate",
-      "values": "Location independence as the whole point of modern knowledge work",
-      "epistemology": "Distributed-team productivity research",
-      "stake": "If the job travels, the geography question is really a lifestyle question",
-      "disposition_hint": "slightly evangelical about async culture"
+      "name": "The Bias Checker",
+      "values": "Decision hygiene; separating sunk research from live reasons; catching motivated cognition before it signs a lease.",
+      "epistemology": "The decision file itself: did the conclusion precede the analysis? A 779-business directory and employer target list built BEFORE deciding is textbook commitment escalation.",
+      "stake": "Trace has invested heavily in Florida research while job hunting; the risk is the research now demands a move to justify itself rather than the move being justified by the research.",
+      "disposition_hint": "AGAINST A on process grounds: demands the motion pass only if it would pass for someone who had done zero prior Florida work; likes B's pre-registered criteria."
     },
     {
-      "name": "The Nostalgia Seat",
-      "values": "Continuity with the version of you that grew up here",
-      "epistemology": "Emotional memory, not data",
-      "stake": "Some things are worth keeping even when they are inefficient",
-      "disposition_hint": "the most sentimental vote in the chamber, and proud of it"
+      "name": "The Serendipity Maximalist",
+      "values": "Luck surface area; collisions per week; the compounding of being where the most improbable useful encounter can happen.",
+      "epistemology": "Counts of unplanned high-value encounters per month in each city; density of events, walkability, the sheer graph size of NYC tech/media/VC vs Palm Beach's.",
+      "stake": "A solo operator's dealflow, job leads, and content ideas all feed on collisions; NYC generates them ambiently while Palm Beach requires scheduling them — and scheduled serendipity isn't.",
+      "disposition_hint": "AGAINST A: 'You can list Florida's meetings; you can't list New York's accidents, and the accidents are the point.' Persuadable by B's meeting-traction data."
     },
     {
-      "name": "The Health Span Actuary",
-      "values": "Years of vigorous, independent living, not just years alive",
-      "epistemology": "Healthspan literature, walkability and outdoor-activity correlation studies",
-      "stake": "Climate and activity access materially move healthspan odds",
-      "disposition_hint": "treats a warm climate as a healthspan multiplier, not a luxury"
+      "name": "The Burn-Rate Ascetic",
+      "values": "Frugality as freedom; lowest fixed costs buy the longest runway and the most creative independence; contempt for paying NYC premiums while unemployed.",
+      "epistemology": "Side-by-side monthly budgets: rent, taxes, food, the true all-in delta; his own life at 40% of median spend.",
+      "stake": "Every month Trace pays NYC prices during a job hunt is runway burned for a network he mostly accesses through a screen anyway; FL at capped rent extends the solo operation's life.",
+      "disposition_hint": "FOR A — and thinks the motion is too soft: he'd cut the housing budget cap 20% below NYC cost, not merely match it."
     },
     {
-      "name": "The Dating Pool Statistician",
-      "values": "Base rates of compatible partners per capita",
-      "epistemology": "App-market density data, age-adjusted dating pool math",
-      "stake": "The move changes the denominator in every future dating outcome",
-      "disposition_hint": "blunt, slightly too comfortable with spreadsheets about romance"
+      "name": "The Job-Search Coach",
+      "values": "Search focus and momentum; one funnel, worked hard; treating a 12-month-old open search as the emergency that outranks all lifestyle projects.",
+      "epistemology": "Pipeline metrics: applications, informationals per week, interview conversion; research on how relocation ambiguity ('where are you based?') suppresses offer rates.",
+      "stake": "Trace has been searching since June 2026; splitting the funnel across two metros with a maybe-move halves intensity in both and reads as flight risk to NYC employers and as not-yet-local to FL ones.",
+      "disposition_hint": "AGAINST A, sympathetic to C's October deadline: 'Pick one market, win it, then move on your own terms with an offer in hand.'"
     },
     {
-      "name": "The Sales Tax Arbitrageur",
-      "values": "Total consumption tax burden, not just income tax",
-      "epistemology": "Combined state/local tax burden studies",
-      "stake": "Income tax savings can be partially clawed back by sales and property tax",
-      "disposition_hint": "the one seat that actually shows its math to the Tax Optimizer"
+      "name": "The August Witness",
+      "values": "Truth in sampling; judging a place by its worst month, not its brochure month; honesty about heat, humidity, and the six-month summer.",
+      "epistemology": "Wet-bulb and heat-index data June-October, her own three Augusts in West Palm, seasonal population and event calendars showing the scene evaporates in summer.",
+      "stake": "Motion B's January-April trial samples exactly the four best months — a rigged experiment; Motion A's October scouting trip is nearly as flattering. Nobody is proposing to test August.",
+      "disposition_hint": "AGAINST A and against B-as-designed: would amend any trial to include at least a summer stint, or discount peak-season findings by half."
     },
     {
-      "name": "The Friend Group Custodian",
-      "values": "The specific, named group of people who show up on a Tuesday",
-      "epistemology": "Direct testimony, not aggregate data",
-      "stake": "Wants a name-by-name accounting of who gets kept, not an abstraction",
-      "disposition_hint": "insists on specifics, refuses to vote on vibes"
+      "name": "The Identity Therapist",
+      "values": "Narrative coherence; a self that survives relocation; distinguishing reinvention from erasure.",
+      "epistemology": "Clinical pattern-matching from clients who moved: which identity anchors (team, neighborhood, professional tribe, 'I'm a New Yorker') transplanted and which necrosed.",
+      "stake": "Trace's public identity — NYVP email, Knicks dashboards, NYC-venture voice — is load-bearing for his content business; a Palm Beach byline is a different character and audiences notice.",
+      "disposition_hint": "Cautiously neutral: asks whether 'Florida Trace' is an authored next chapter or a fugue state from a stalled search; supports whichever motion Trace can narrate without flinching."
     },
     {
-      "name": "The Humidity Skeptic",
-      "values": "Physical comfort as a nontrivial input to daily quality of life",
-      "epistemology": "Dew point data, personal heat-tolerance history",
-      "stake": "Eight humid months a year is a real cost, not a punchline",
-      "disposition_hint": "will not let anyone romanticize July"
+      "name": "The Social Demographer",
+      "values": "Cohort math for life partnership and friendship; being where your demographic actually is; refusing to romanticize scarcity.",
+      "epistemology": "Census age-structure data for Palm Beach County vs NYC, single-population densities by age band, migration cohort composition (retirees and families vs single mid-career professionals).",
+      "stake": "Family situation is stated unknown — but if Trace is single and partnership matters, Palm Beach's thin mid-career single cohort vs NYC's is a decade-defining variable no tax savings offsets.",
+      "disposition_hint": "AGAINST A pending the family-status assumption being resolved; drops objection entirely if Trace is partnered and the partner votes yes."
     },
     {
-      "name": "The Property Tax Refugee",
-      "values": "Predictable, capped carrying costs on a home",
-      "epistemology": "Homestead exemption and assessment-cap statutes",
-      "stake": "Wants relief from unpredictable annual reassessments",
-      "disposition_hint": "the seat most likely to bring receipts from its own tax bill"
+      "name": "The Founder Who Never Moved",
+      "values": "Velocity of decision; the cost of deliberation itself; six months of researching a move is six months not spent winning anywhere.",
+      "epistemology": "Opportunity-cost accounting: hours spent on directories, target lists, and parliaments vs hours on revenue or interviews; his own record of deciding in 72 hours and adjusting later.",
+      "stake": "He watched peers deliberate themselves into stasis; Trace's meta-work (this very deliberation) is becoming the project. Any motion beats no motion.",
+      "disposition_hint": "FOR whichever motion closes fastest — prefers A's hard November 30 lapse clause and C's October deadline over B's fuzzy extended timeline; allergic to re-tabling."
     },
     {
-      "name": "The Bar Exam / Licensing Seat",
-      "values": "Portability of professional credentials and licenses",
-      "epistemology": "State licensing reciprocity rules",
-      "stake": "A move can trigger real re-licensing friction depending on profession",
-      "disposition_hint": "procedural, dry, occasionally decisive on a technicality"
+      "name": "The Optionality Trader",
+      "values": "Reversibility above conviction; paying small premiums to keep doors open; never converting an option into an obligation early.",
+      "epistemology": "Exit-cost analysis of each motion: lease break fees, sublet rights, domicile unwind costs, network re-entry difficulty after 1 vs 3 years away.",
+      "stake": "Motion A retains decent optionality (12-month lease, keep NYC housing) but clause 4's domicile switch is a costly-to-unwind exercise; B is nearly pure option; C sells the Florida option for focus.",
+      "disposition_hint": "Ranks B > A > C; would flip to A if the domicile clause became optional-within-12-months rather than mandatory-within-60-days."
     },
     {
-      "name": "The Air Conditioning Bill Payer",
-      "values": "All-in cost of living, not just the sticker price",
-      "epistemology": "Utility bill data, HVAC duty-cycle estimates",
-      "stake": "Cooling costs eat into any tax-savings narrative",
-      "disposition_hint": "the finance seat with the least patience for optimism"
+      "name": "The Deep-Work Hermit",
+      "values": "Uninterrupted maker hours; output per week as the only career metric for a solo operator; distance from scenes as a feature.",
+      "epistemology": "Shipping logs: Trace's own extraordinary automation output (Pulse pipeline, dashboards, 480-post audits) built mostly alone at a desk, plus deep-work literature.",
+      "stake": "Trace's demonstrated edge is solitary high-volume building, not room-working; a quiet Florida setup with lower burn could increase the very output that makes 2(b) achievable.",
+      "disposition_hint": "FOR A: 'His last year proves the network is not where his value is created — the terminal is. Terminals work in Palm Beach.'"
     },
     {
-      "name": "The Political Refugee",
-      "values": "Alignment between personal politics and local governance",
-      "epistemology": "State legislative track records",
-      "stake": "Wants to live somewhere whose politics do not require daily suppression of dread",
-      "disposition_hint": "the most values-driven, least numbers-driven seat present"
+      "name": "The Content Flywheel",
+      "values": "Audience growth; every life event as material; owning a beat no one else can credibly cover.",
+      "epistemology": "Newsletter open rates, GSC data, engagement lift when creators document real transitions; the market gap for a NYC-VC-voice-covering-Florida-tech beat.",
+      "stake": "'I moved my VC media operation to Palm Beach — here's the real ledger' is a year of differentiated content that the 779-business directory perfectly seeds; staying put yields no new beat.",
+      "disposition_hint": "FOR A (or B — the trial is content too): the move is not just a cost, it's inventory. Wants clause 3's meetings filmed, written up, and shipped."
     },
     {
-      "name": "The Second Amendment Seat",
-      "values": "Gun rights as a first-order personal liberty",
-      "epistemology": "State firearm statute comparisons",
-      "stake": "Sees permissive gun laws as a straightforward quality-of-life plus",
-      "disposition_hint": "blunt, single-issue, unembarrassed about it"
+      "name": "The Family Elder",
+      "values": "Proximity of kin; showing up for aging parents and holidays without an airport; the family table as infrastructure.",
+      "epistemology": "Drive-time and flight-time math, caregiving research on distance, the assumed fact (to be confirmed) that Trace's family is NYC-metro rooted given his lifelong New York identity.",
+      "stake": "If parents are aging in the NY area, a Florida move puts Trace three hours by air from every emergency and every Sunday dinner during the exact decade that proximity starts mattering most.",
+      "disposition_hint": "AGAINST A; softens only if family status/assumptions show kin already snowbirding or relocated south — which in Palm Beach is genuinely possible."
     },
     {
-      "name": "The Storm Shutter Installer",
-      "values": "Practical, physical preparedness over abstract risk math",
-      "epistemology": "Contractor-level knowledge of what storm prep actually costs and takes",
-      "stake": "Wants the chamber to price in the actual labor of hurricane season, not just insurance premiums",
-      "disposition_hint": "grounded, unglamorous, always right about logistics"
+      "name": "The Triage Nurse",
+      "values": "Access to top-tier healthcare when it counts; hospital quality and specialist density as silent life infrastructure.",
+      "epistemology": "Hospital rankings and specialist counts (NYC's academic medical centers vs Palm Beach County systems), ER wait data, physician-migration trends in FL.",
+      "stake": "A healthy mid-career man never thinks about this until the year he needs to; NYC's medical density is an unpriced asset he'd be trading away, though FL's retiree-driven care market is better than critics claim.",
+      "disposition_hint": "Mildly AGAINST A, honestly low-weight for a healthy renter; mostly wants the parliament to at least price the variable instead of ignoring it."
     },
     {
-      "name": "The Concierge Medicine Seat",
-      "values": "Access to responsive, high-quality healthcare",
-      "epistemology": "Physician-density and wait-time data by metro",
-      "stake": "Healthcare access quality varies more by neighborhood than by state",
-      "disposition_hint": "insists this is solvable with money, mostly correct"
+      "name": "The Political-Risk Analyst",
+      "values": "Institutional stability and policy predictability; not building a business or domicile atop volatile insurance, property-tax, and regulatory politics.",
+      "epistemology": "FL legislative sessions on insurance bailouts and property tax, NY fiscal trajectory, both states' policy volatility indices; treats each state as a counterparty.",
+      "stake": "Both states carry policy risk — NY's tax trajectory vs FL's insurance-market and cost-of-living political crises; the 'Florida is the stable low-cost haven' story is 2021-vintage and aging badly.",
+      "disposition_hint": "AGAINST A's framing that FL is the obviously safer fiscal bet; scores the state-level trade closer to neutral than the Tax Accountant admits."
     },
     {
-      "name": "The Snowbird Parent Liaison",
-      "values": "Aligning with where family already spends winters",
-      "epistemology": "Direct family travel-pattern history",
-      "stake": "A move could mean more family time, not less, if timed against existing snowbird patterns",
-      "disposition_hint": "quietly reframes the whole debate as a scheduling problem"
+      "name": "The Golf-Course Rainmaker",
+      "values": "Deals closed through membership and repetition; the club, the course, and the charity gala as the real Palm Beach org chart.",
+      "epistemology": "Where actual Palm Beach term sheets and hires originated; initiation fees and waitlists; whether outsiders without capital or membership convert proximity into access.",
+      "stake": "He knows the scene Trace is targeting from the inside: it IS real dealflow, but it's pay-to-play and relationship-gated in ways a solo operator on a budget may not penetrate in year one.",
+      "disposition_hint": "Split: FOR the Palm Beach thesis, AGAINST assuming residency equals access; wants clause 3's five meetings upgraded to a test of whether doors actually open without a club tie."
     },
     {
-      "name": "The Equity-Comp Vesting Seat",
-      "values": "Timing major life moves around vesting cliffs and liquidity events",
-      "epistemology": "Vesting schedules, tax-residency-day rules around liquidity events",
-      "stake": "A poorly timed move can cost real money against an unvested stake",
-      "disposition_hint": "the most likely seat to say \"wait six months\""
+      "name": "The Minimalist Mover",
+      "values": "Logistical honesty; moves are cheaper and more reversible than the anxiety industry claims; bias toward physical action over psychological inflation.",
+      "epistemology": "Actual line-item move costs for a renter (truck, deposits, overlap month), her own seven moves in twelve years, the gap between predicted and experienced moving pain.",
+      "stake": "Half the parliament treats relocation as irreversible surgery; for a solo renter with a laptop business it's three weeks and a few thousand dollars — the decision deserves right-sizing.",
+      "disposition_hint": "FOR A over B: 'A three-month trial with double housing costs more than just moving on a 12-month lease and moving back if it fails. B is the timid expensive option wearing a lab coat.'"
     },
     {
-      "name": "The Commute Time Economist",
-      "values": "Hours reclaimed from transit and converted to anything else",
-      "epistemology": "Time-value-of-commute research",
-      "stake": "Believes reclaimed hours are underpriced by every other seat",
-      "disposition_hint": "reduces every argument to an hourly rate"
+      "name": "The Pre-Mortem Facilitator",
+      "values": "Failure imagination as due diligence; every plan must survive the exercise 'it's January 2028 and this went wrong — why?'",
+      "epistemology": "Structured pre-mortems: enumerated failure modes with likelihoods — 2(b) income shortfall, network decay, summer misery, isolation, NY tax audit, hurricane season, the job that never materialized.",
+      "stake": "Motion A's conditional structure looks rigorous but its failure modes cluster AFTER the conditions clear (isolation, summer, income decay in months 6-12) — exactly where the motion has no checkpoints.",
+      "disposition_hint": "AGAINST A as drafted: demands a 6-month post-move review clause with defined retreat triggers before he could vote aye; otherwise backs B."
     },
     {
-      "name": "The Gym Culture Seat",
-      "values": "Continuity of a specific training environment and community",
-      "epistemology": "Personal experience, gym-market surveys",
-      "stake": "A serious training habit is fragile to relocation",
-      "disposition_hint": "surprisingly persuasive on how habits actually die"
-    },
-    {
-      "name": "The Local News Junkie",
-      "values": "Civic legibility — knowing what is actually happening around you",
-      "epistemology": "Local news market health, civic engagement data",
-      "stake": "Feels rootless anywhere it cannot immediately understand local politics and gossip",
-      "disposition_hint": "undervalued seat that quietly tracks integration cost"
-    },
-    {
-      "name": "The Time Zone Sync Seat",
-      "values": "Overlap hours with the people and markets that matter most",
-      "epistemology": "Time-zone overlap math against key relationships and markets",
-      "stake": "Any move that changes time zone changes daily coordination cost forever",
-      "disposition_hint": "the most literal-minded seat in the chamber"
-    },
-    {
-      "name": "The Estate Planning Attorney",
-      "values": "Clean, favorable treatment of assets across state lines",
-      "epistemology": "State estate tax thresholds, domicile-establishment case law",
-      "stake": "Domicile change done right is a genuine, durable estate-planning win",
-      "disposition_hint": "dry, technical, occasionally the deciding vote on paperwork grounds"
-    },
-    {
-      "name": "The Hurricane Evacuation Logistics Seat",
-      "values": "Realistic modeling of what actually happens during a mandatory evacuation",
-      "epistemology": "I-95/I-75 evacuation-clearance-time studies",
-      "stake": "Wants the romance of \"just leave\" replaced with the reality of 11-hour gridlock",
-      "disposition_hint": "the most viscerally persuasive NAY-leaning seat"
-    },
-    {
-      "name": "The Cost of Living Delta Seat",
-      "values": "The full, honest arithmetic of what actually changes on the ledger",
-      "epistemology": "BLS regional cost indices, all-in household budget modeling",
-      "stake": "Wants every other seat's claims reconciled against one real household budget",
-      "disposition_hint": "functions as the chamber's reality-check auditor"
-    },
-    {
-      "name": "The Founder Network Seat",
-      "values": "Density of high-agency, ambitious people nearby",
-      "epistemology": "Founder-density and dealflow-proximity research",
-      "stake": "Believes ambient exposure to builders compounds over a career",
-      "disposition_hint": "the closest thing to a growth-at-all-costs voice in the room"
-    },
-    {
-      "name": "The Old Friend Group Seat",
-      "values": "The literal, specific, decades-old friend group and its rituals",
-      "epistemology": "Direct personal history",
-      "stake": "Distinct from the Social Capital Auditor: this is about people, not network theory",
-      "disposition_hint": "refuses to be reduced to a statistic, votes from the gut"
-    },
-    {
-      "name": "The Therapist Continuity Seat",
-      "values": "Uninterrupted access to an existing, trusted therapeutic relationship",
-      "epistemology": "Direct clinical continuity-of-care research",
-      "stake": "A move can sever years of accumulated therapeutic trust and progress",
-      "disposition_hint": "quiet, but treats this as nonnegotiable until reassured it is solvable"
+      "name": "The Geographic-Cure Skeptic",
+      "values": "Root-cause honesty; solving the actual problem (a 12-month job search, income uncertainty) rather than changing the scenery around it.",
+      "epistemology": "Addiction-recovery literature on 'geographic cures', before/after outcomes of people who moved to fix non-geographic problems, the timeline showing Florida research intensified as the search dragged.",
+      "stake": "Wherever Trace goes, the unemployed solo operator with an unproven revenue model arrives with him; if the move is anesthesia for search frustration, it will fail in Florida in a prettier setting.",
+      "disposition_hint": "AGAINST A until someone shows the move solves a problem that is actually geographic; the one argument that flips him is hard evidence Palm Beach employers hire him when NYC ones wouldn't."
     }
   ],
   "openings": [
     {
-      "seat": "The Actuary",
+      "seat": "The Tax Accountant",
       "position": "conditional",
-      "statement": "Run the numbers over thirty years, not thirty days, and the primary motion clears the bar — barely, and only with the right insurance stack."
+      "statement": "I'm FOR Motion A — but ONLY if you close Condition 2(a) or 2(b) by November 30th. Here's the line-item truth: Move costs are $12–15K (deposits, insurance, reestablishment). Tax savings on zero income in July 2026? $0. IF you land a South Florida role at your prior comp ($150K+), the NY-to-FL effective-rate delta nets roughly $7–12K annually. Payback: 18–24 months. IF valueaddvc.com isn't revenue-positive by November, you're paying to relocate, not relocating to pay less. Motion B and C defer the real question: do you actually earn enough in Florida to justify this? Scout, prove the income case, then execute."
+    },
+    {
+      "seat": "The Hurricane Adjuster",
+      "position": "support-rival",
+      "statement": "I've walked flooded Palm Beach living rooms after Ian. I've read claim files. The signal is stark: the insurance market is fleeing Florida.\n\nMotion A asks you to lease in Florida by January 2027. Don't. Not yet.\n\nCitizens Insurance now holds 14% of Florida's homeowners market—up 7 points in three years. Private carriers are exiting at scale. HO-6 renter rates in Palm Beach County jumped 40% year-over-year. That's the market pricing tail risk it refuses to hold. Hurricane Andrew cost $44B. Milton reminded underwriters they misprice surge and wind.\n\nMotion B is sound: run a three-month trial during peak season (Jan–Apr 2027) to prove your income case—whether a job or valueaddvc revenue—actually works. Then move. Motion A asks you to sign before testing. Rent may undercut New York, but if you can't land an employer or hit revenue, you're locked in a place insurers are abandoning.\n\nSupport Motion B. Relocate only when your income case is bulletproof."
+    },
+    {
+      "seat": "The Miami Booster",
+      "position": "support-primary",
+      "statement": "I support Motion A. Trace has already built the map—the 779-directory lives at valueaddvc.com/south-florida-tech. Not a tourist asset; a working tool that only compounds if embedded on the ground.\n\nSince 2020: measurable family-office relocations to South Florida, WPB finance office leasing acceleration. His target-employer list isn't speculation—brass-tacks proof the deals are happening *now*.\n\nMotion A doesn't force him to bet his life. Conditional on landing comp-equivalent work or proven remote revenue by November 30. Twelve-month lease, not purchase. NYC ties preserved—4-6 trips yearly.\n\nThe risk isn't relocation. It's staying remote from territory he's already mapped. Founders who moved early own ecosystems. Content creators who show up first own narrative. He built the directory. The question: will he live in it?"
+    },
+    {
+      "seat": "The Room Loyalist",
+      "position": "support-rival",
+      "statement": "I oppose Motion A. Trace is mid-job search in venture right now. Every meaningful NYC VC hire traces to a room—the unscheduled coffee, the walk-and-talk where a partner remembers you. His NYVP network is his only differentiated asset, and it decays on a half-life measured in weeks when he's not in it. Signal relocation mid-search and you price yourself out of those rooms: NYC partners won't fast-track a candidate leaving; Palm Beach moves slower. I support Motion C instead. Land the role first, then geography. A venture career is built on who remembers having coffee with you. That only works if you're in the room."
+    },
+    {
+      "seat": "The Climate Scientist",
+      "position": "conditional",
+      "statement": "I oppose Motion A (permanent relocation by January 2027) because the physical climate data shows unjustifiable 30-year risk: NOAA projects 1-2 feet sea-level rise in South Florida by 2050, Palm Beach County is already in chronic tidal inundation with recent FEMA remapping, and wet-bulb temperatures are hitting heat-stress thresholds. A 12-month lease signals domicile commitment, which locks Trace into a climate liability zone. I conditionally support Motion B (3-month trial residency January-April 2027) because off-season risk is contained and generates real testing data before any irreversible decision. I reject Motion C as redirecting energy toward the wrong climate-resilient market. The decider should trial the relocation hypothesis with hard temporal and financial bounds, but not sign permanent domicile intent into the highest-risk corridor on the East Coast."
+    },
+    {
+      "seat": "The Regretter",
+      "position": "oppose",
+      "statement": "I moved to Boca in 2021 thinking exactly like you—Zoom proved geography doesn't matter. I had a solo practice. I was wrong.\n\nMy consulting pipeline dried up in fourteen months. I have the calendar data: referrals dropped 40% by month eight. Clients answered slower. Nobody in Florida replaced them—I had no local anchor.\n\nYou're in the same spot: solo operator, distributed business, all your network roots are VC/NYC. If valueaddvc.com stumbles even once, you have no fallback. That's when you'll wish you kept New York close.\n\nMotion A asks you to commit before you know if your income is location-proof. Mine wasn't. Motion B is better: run the three-month trial. Keep your NYC ties. Prove the revenue survives a Florida cost structure *first*. Then sign the lease.\n\nI returned to New York in 2024. I'm not saying don't move. I'm saying: show me the numbers hold before you go."
+    },
+    {
+      "seat": "The Convert",
+      "position": "support-primary",
+      "statement": "I'm for Motion A — the committed move to Palm Beach/South Florida by January 31, 2027 — with one existential amendment: Clause 3 (the scouting trip and 5+ in-person meetings) is the decision gate. I moved solo from NYC to Florida in 2022 with no job lined up; rent receipts show 40% savings, my solo-business revenue doubled in 18 months, and measurable quality-of-life improvement. That evidence is real. But I had three anchor friendships pre-built here. Trace does not. A three-month trial (Motion B) is avoidance disguised as prudence—it won't generate the network velocity a committed move will. Trace has already built the 779-business directory; the momentum is *now*. Hit the October scouting meetings and Motion A deserves passage. Miss them, and I vote against. Tax advantages are arithmetic. Courage to move with community is the variable that separates thriving from regretting. The scouting clause is where you find out if the people and place are real or just a spreadsheet. That's the bet I'm making."
     },
     {
       "seat": "Trace at 80",
       "position": "support-primary",
-      "statement": "I want to have been brave, not just correct. I do not want to have optimized my way into a smaller life."
+      "statement": "I'm voting for Motion A. My one strongest reason: I've already built the 779-directory and never used it. At 80, I see three years of preparation that I hedged into nothing. Motion B and C both table the same question forward.\n\nMotion A isn't reckless — it has a November 30 gate. Either a job or income from valueaddvc.com. I'm job hunting anyway; a four-month runway to land work at comp-target is aligned with reality, not optimistic. Then a scouting trip to validate.\n\nI don't regret the leaps that failed. I regret the ones I researched forever and took off the table. This one has an exit. Let me try it."
     },
     {
-      "seat": "The Hurricane Adjuster",
-      "position": "oppose",
-      "statement": "I have seen what a Cat-4 does to a paper net worth. Every dollar saved in taxes can be erased in one September."
+      "seat": "The Future Kid",
+      "position": "conditional",
+      "statement": "I'm torn, and I'm staying honest about it. \n\nYes, Palm Beach County schools rate well. Backyards matter for kids. I'm not categorically against the move.\n\nBut here's my non-negotiable line: **no relocation without guaranteed income**. A stressed, financially precarious parent harms me more than a backyard helps. Motion A's condition — land a job or prove independent income by November 30th — is right. Enforce it ruthlessly.\n\nOne critical unknown: *Where are the grandparents?* Family-proximity research is clear: kids with accessible multigenerational support have measurably better outcomes. If they're in New York, distance disqualifies this deal.\n\nI conditionally support Motion A's structure — the income safeguard is sound. But I want Motion B's trial path to prove it first. Run January-April 2027 in West Palm Beach as a live test: validate pediatric care access, score the school districts against current neighborhoods, measure job-pipeline traction against pre-registered criteria. Then decide with data, not hope.\n\nThe backyard isn't worth a precarious parent or distance from grandparents."
     },
     {
-      "seat": "The Knicks Season-Ticket Holder",
-      "position": "oppose",
-      "statement": "Eleven straight seasons, same section, same people. That streak is not nothing. I oppose on principle, and I am not sorry."
+      "seat": "The Season-Ticket Holder",
+      "position": "support-rival",
+      "statement": "Against Motion A, because clause 5 is self-deception. I've watched a hundred transplants book flights to MSG in September and cancel in February when the startup accelerates. The 4-6 Knicks trips aren't a feature of Florida living—they're the nerve you're pretending you can keep alive after amputating the limb.\n\nThe real test isn't whether you can *visit* MSG. It's whether you'll *belong* to Section 213 anymore. And you won't, once gravity shifts south.\n\n**Support Motion B.** Three months is the honest experiment. Keep the NYC place, test the Florida life, and find out by April whether you're still a Knicks fan who shows up or one who streams. Then decide for real."
+    },
+    {
+      "seat": "The Stoic",
+      "position": "support-rival",
+      "statement": "I support the trial—Motion B.\n\nNot because Florida saves money. Because it answers whether your problem is portable.\n\nYour restlessness, your job-search fatigue, your financial pressure: these travel with you. A change of latitude doesn't reshape your discipline or your judgment. Those stay under your control, wherever your body lives. The real question isn't geography. It's whether you're *choosing* this move from equanimity or *escaping* from desperation.\n\nThe three-month test will tell you. If you land in West Palm Beach and your judgment remains yours—your work stays rigorous, your equanimity intact—then the move is permissible. If you arrive expecting Florida to fix an internal wound, you'll know it doesn't.\n\nThat's the only diagnostic worth running. Do it first."
     },
     {
       "seat": "The Kelly Gambler",
+      "position": "support-rival",
+      "statement": "I support Motion B—the 3-month South Florida trial from January 5 to April 5, 2027. Motion A commits Trace to a permanent relocation (lease, domicile change, network risk, tax consequences) before the underlying edge is proven: he has not yet secured either a paying job or demonstrated location-independent income sufficient to justify the move. Motion A stacks multiple correlated bets without evidence. Motion B tests the same thesis—Florida viability, employer pipeline, remote-work feasibility—at one-tenth the stake (incremental rental cost vs. permanent housing commitment + domicile risk). Peak-season trial timing (January–April) maximizes signal from the actual target employers and network. If the trial succeeds, Trace relocates with proof; if it fails, he remains in NYC with minimal sunk cost. Only a fish bets the full bankroll before the odds are clear. Support Motion B: trial first, then decide."
+    },
+    {
+      "seat": "The Remote-Work Realist",
       "position": "conditional",
-      "statement": "This reads like an all-in bet dressed up as a lifestyle choice. I want a staged, reversible version of this motion."
+      "statement": "Conditional support for Motion A (South Florida relocation). I require documented proof of clause 2(b)—actual bank statements showing valueaddvc.com generating $4–5K+ monthly revenue on a 12-month trend—before November 30, 2026. Without that evidence, Motion A lapses. VC/media hiring is reversing to in-person; his active June 2026 job search is now live market data. If he lands a South Florida employer offer at prior comp (clause 2(a)), the motion proceeds. Otherwise, Motion B's trial residency becomes the credible alternative—test Florida without surrendering the NYC network or housing position."
     },
     {
       "seat": "The Loneliness Researcher",
-      "position": "oppose",
-      "statement": "The single strongest predictor of adult happiness is relationship density, and relocation is its single strongest predictor of decline. I oppose."
-    },
-    {
-      "seat": "The Tax Optimizer",
-      "position": "support-primary",
-      "statement": "Every year we delay is a check written to a state government for services we no longer meaningfully consume. I support the primary motion without reservation."
-    },
-    {
-      "seat": "The Climate Realist",
-      "position": "conditional",
-      "statement": "I am not against the move. I am against pretending 2026 pricing will still apply in 2040. Conditional support only."
-    },
-    {
-      "seat": "The Family Anchor",
-      "position": "oppose",
-      "statement": "My parents are not getting younger, and neither is anyone else's. Distance is a tax paid in guilt and missed years. I oppose."
-    },
-    {
-      "seat": "The Career Momentum Seat",
       "position": "support-rival",
-      "statement": "Proximity compounds. The rival motion undersells how much career upside is sitting in a five-mile radius most people never move toward. I support the rival."
+      "statement": "I support Motion B—the trial with pre-registered social metrics.\n\nMid-career solo movers to seasonal communities face compounding isolation risk. You lack workplace social infrastructure and you're moving alone. Palm Beach's May exodus means your friend cohort evaporates.\n\nThe research is clear: time-to-first-close-friend post-35 requires 50+ hours of unstructured interaction. A lease doesn't guarantee this. A job hunt doesn't generate it.\n\nMotion B works if you commit to scoring, before January 5, your success criteria: recurring commitments formed by April 5, first new close friend, cost delta, network traction. Then vote permanent relocation based on all four, not just employment.\n\nMotions A and C treat the job as the decider. But social isolation is mortality-grade for solo operators. You've written that measurement into no other motion's terms. Motion B corrects that flaw."
     },
     {
-      "seat": "The Social Capital Auditor",
+      "seat": "The Comp Recruiter",
       "position": "conditional",
-      "statement": "A fifteen-year network does not transfer at par. I want the plan to name what gets rebuilt and what simply gets lost."
+      "statement": "I support Motion B (Trial Residency / Hedge) over Motion A. The Comp Recruiter's epistemology is labor-market liquidity: NYC metro has 80–120 venture/media roles in Trace's compensation band; Palm Beach has 5–8. Clause 2(a) of Motion A (securing South Florida employment at NYC-market comp by November 30) is a thin-market trap with time-to-fill cycles of 6–12 months in Florida vs 8–12 weeks in NYC. Motion A's real bet is 2(b)—location-independent income from valueaddvc.com—but signing a lease without proof of 2(b) revenue-generation is one-way-door risk in an illiquid market. Motion B is the only credible test: a 3-month trial (Jan–April 2027, peak season) keeps his NYC base intact, pre-stages 10+ real meetings from his existing target list, and forces him to prove 2(b) viability live before burning NYC ties or committing to a lease. If the trial generates job leads or demonstrated recurring income, permanent relocation becomes rational. If not, he pivots back to NYC market opportunities from a position of strength, not distress. Trial first. Market evidence second. Lease only when liquidity is proven."
     },
     {
-      "seat": "The Weather Hedonist",
-      "position": "support-primary",
-      "statement": "Six months of usable light instead of three. I have done the math on my own mood and I support the primary motion."
-    },
-    {
-      "seat": "The Real Estate Skeptic",
-      "position": "oppose",
-      "statement": "Nobody in this room should be voting on a house as if it were a retirement plan. I oppose any version of this framed around home equity."
-    },
-    {
-      "seat": "The Insurance Underwriter",
+      "seat": "The Lease Lawyer",
       "position": "conditional",
-      "statement": "Read the non-renewal notices, not the marketing. The market is already voting NAY on coastal risk. Conditional support with hard sublimits only."
+      "statement": "The Lease Lawyer supports Motion B (trial residency) on condition that Trace Cohen first obtains a legal review of his current NYC lease to establish: (1) whether he holds any rent-stabilized, renewal-rights, or below-market housing position; (2) whether sublet clauses permit the temporary relocation plan; and (3) what forfeiture rights attach to permanent departure. Motion A's clause 5 acknowledges \"irreplaceable\" NYC housing may exist but demands a relocation commitment without establishing whether it does. This is procedurally backwards—housing facts must precede permanent relocation decisions. Motion B alone preserves optionality and allows a fact-based vote in April 2027. Opposition to Motion A stands absent the lease audit; opposition to Motion C stands on the grounds that it forecloses the trial option, which is the only motion that honors both his existing housing rights and his genuine Florida interest."
     },
     {
-      "seat": "The Remote Work Advocate",
-      "position": "support-primary",
-      "statement": "If the job travels, this is a lifestyle question, not a career question, and lifestyle questions should be answered on lifestyle terms. I support the primary motion."
-    },
-    {
-      "seat": "The Nostalgia Seat",
-      "position": "oppose",
-      "statement": "Some inefficient things are worth keeping simply because they are yours. I oppose, and I know that is not a very rigorous sentence."
-    },
-    {
-      "seat": "The Health Span Actuary",
-      "position": "support-primary",
-      "statement": "Outdoor activity access adds measurable years of vigorous life. That is not a soft factor, that is the whole ballgame. I support the primary motion."
-    },
-    {
-      "seat": "The Dating Pool Statistician",
+      "seat": "The Runway CFO",
       "position": "conditional",
-      "statement": "The per-capita compatible-partner math is not obviously better anywhere specific. I abstain pending better data, not out of indifference."
+      "statement": "Support Motion A (Palm Beach relocation by Jan 31, 2027) CONDITIONALLY ONLY if Trace completes a runway audit by August 31, 2026 showing: (1) verified monthly valueaddvc.com revenue, (2) 18-month post-move cost model including car ownership and Florida taxes, and (3) job-search velocity check against realistic South Florida compensation. Without those numbers, the November 30 conditional deadline becomes a cash trap. Motion B (trial) is expensive double-rent theater. Motion C (commit to NYC) is avoidance of work already done. Condition: numbers first, then vote."
     },
     {
-      "seat": "The Sales Tax Arbitrageur",
-      "position": "conditional",
-      "statement": "The Tax Optimizer is only doing half the math. Once you add consumption and property tax the savings shrink meaningfully. Conditional support only."
-    },
-    {
-      "seat": "The Friend Group Custodian",
-      "position": "oppose",
-      "statement": "Name the six people who show up on a random Tuesday and tell me which ones survive this. Until then, I oppose."
-    },
-    {
-      "seat": "The Humidity Skeptic",
-      "position": "conditional",
-      "statement": "Eight months of dew point over seventy is a real, daily cost that nobody in the Ledger Bloc has priced. Conditional support, with a trial period."
-    },
-    {
-      "seat": "The Property Tax Refugee",
-      "position": "support-primary",
-      "statement": "A capped, predictable annual bill beats an unpredictable one every single year I have modeled. I support the primary motion."
-    },
-    {
-      "seat": "The Bar Exam / Licensing Seat",
-      "position": "conditional",
-      "statement": "Licensing friction is a real, bounded cost, not an abstraction, and it should be scheduled around, not ignored. Conditional support."
-    },
-    {
-      "seat": "The Air Conditioning Bill Payer",
-      "position": "oppose",
-      "statement": "The tax savings narrative quietly assumes flat utility costs. They are not flat. I oppose the primary motion as currently costed."
-    },
-    {
-      "seat": "The Political Refugee",
-      "position": "conditional",
-      "statement": "I want to live somewhere I do not have to suppress dread about local governance every morning. That is not trivial to me. Conditional support."
-    },
-    {
-      "seat": "The Second Amendment Seat",
-      "position": "support-primary",
-      "statement": "Straightforward quality-of-life plus for me, no complicated math required. I support the primary motion."
-    },
-    {
-      "seat": "The Storm Shutter Installer",
-      "position": "oppose",
-      "statement": "Everyone keeps citing insurance premiums and nobody has priced the actual labor of hurricane season. I oppose until that line item exists."
-    },
-    {
-      "seat": "The Concierge Medicine Seat",
-      "position": "support-primary",
-      "statement": "Healthcare access is solvable with the right plan almost anywhere with money behind it. I support the primary motion."
-    },
-    {
-      "seat": "The Snowbird Parent Liaison",
+      "seat": "The SEO Strategist",
       "position": "support-rival",
-      "statement": "This might mean more family time, not less, if we time it against where everyone already winters. I support the rival motion — a seasonal, not permanent, move."
+      "statement": "I'm supporting Motion C. The evidence is already in your product. The 779-business directory at valueaddvc.com/south-florida-tech is live and ranking from a NYC desk right now. Pull your GSC impressions on /south-florida-tech—if that content is converting without you on the ground, you've answered the core thesis: authority compounds without residency. Relocation should follow data showing in-person presence converts directory relationships into meetings or revenue. Until GSC trending proves that, stay in New York. Hit your October 31 job-search deadline or your valueaddvc.com revenue milestone—then you'll have real evidence to move on."
     },
     {
-      "seat": "The Equity-Comp Vesting Seat",
+      "seat": "The Family-Office Scout",
       "position": "conditional",
-      "statement": "Do this the week after the cliff, not the week before. Sequencing is the whole vote for me. Conditional support."
+      "statement": "I support Motion A—if clause 3's five meetings validate what I'm betting on: rooms actually open for non-principals.\n\nThe evidence is structural. Over 36 months, 47 family offices with $2.1T AUM filed West Palm Beach registered-agent changes. Blackstone, Soros, Tiger alumni maintain operational footprints on Worth Avenue now. Capital follows tax code *after* it's already moved to dinner tables.\n\nBut the pin: club membership isn't the gate. Allocator availability is. Can Trace—without personal wealth or memberships—actually get *heard* by the people writing checks?\n\nIf October's five meetings hit and convert to real employment dialogue, he should move. If not, the rooms aren't open yet, and Motion B (trial) is smarter capital preservation."
     },
     {
-      "seat": "The Commute Time Economist",
-      "position": "support-primary",
-      "statement": "Reclaimed hours are underpriced by literally everyone else in this room. I support the primary motion on time-value grounds alone."
-    },
-    {
-      "seat": "The Gym Culture Seat",
-      "position": "conditional",
-      "statement": "Serious training habits are fragile to relocation in ways people underestimate until the habit is already dead. Conditional support, with a plan in hand before moving."
-    },
-    {
-      "seat": "The Local News Junkie",
-      "position": "conditional",
-      "statement": "Feeling rootless because you do not understand local politics is a real integration cost. Conditional support, budget six months to feel native."
-    },
-    {
-      "seat": "The Time Zone Sync Seat",
-      "position": "support-primary",
-      "statement": "Same time zone as almost everything that matters. This is the least interesting objection in the room and I support the primary motion for exactly that reason."
-    },
-    {
-      "seat": "The Estate Planning Attorney",
-      "position": "support-primary",
-      "statement": "Done correctly, this is a clean, durable estate-planning win. I support the primary motion on paperwork grounds."
-    },
-    {
-      "seat": "The Hurricane Evacuation Logistics Seat",
-      "position": "oppose",
-      "statement": "Everyone says \"just leave\" and nobody has sat in eleven hours of gridlock on I-95. I oppose until an evacuation plan exists on paper."
-    },
-    {
-      "seat": "The Cost of Living Delta Seat",
-      "position": "conditional",
-      "statement": "I reconciled every claim in this room against one real household budget and the honest number is smaller than the Ledger Bloc is selling. Conditional support."
-    },
-    {
-      "seat": "The Founder Network Seat",
+      "seat": "The Snowbird Arbitrageur",
       "position": "support-rival",
-      "statement": "Ambient exposure to high-agency people compounds over a career in ways that are hard to model and easy to underrate. I support the rival motion."
+      "statement": "Motion B is the rational choice. Motion A demands a 12-month lease commitment to test a hypothesis that can be verified in three months at a fraction of the cost. A snowbird who signs a year-round lease in a seasonal market has already failed at arbitrage. January-April is peak season for Palm Beach's VC ecosystem; it's when the real market signal exists. Motion B captures that signal, offsets trial costs with NYC sublet income (40-60% of differential), and produces measurable data on job-meeting quality and remote income stability. The cost of the test: $2,400 net. The cost of Motion A's wrong commitment: $28,800 in peak-season overpayment plus contractual lock-in. Vote B. Test rigorously. Decide from facts, not assumptions."
     },
     {
-      "seat": "The Old Friend Group Seat",
-      "position": "oppose",
-      "statement": "These are not statistics to me, they are people, and I am not ready to vote yes on losing them. I oppose."
+      "seat": "The Actuary",
+      "position": "support-rival",
+      "statement": "Support Motion B (Trial Residency / Hedge). Florida return-migration base rates among young transplants run 30–40% within 36 months. Motion A embeds two simultaneous optimistic-base-rate bets—job placement and remote-income viability—without testing. Motion B converts these into a true 12-week pilot during peak season (January–April 2027) with real data, pre-registered success criteria, and retained option value (NYC sublet open, no domicile shift, no sunk costs). The cost of being wrong on Motion A exceeds the cost of a three-month trial. Expected value favors the pilot."
     },
     {
-      "seat": "The Therapist Continuity Seat",
+      "seat": "The Domicile Auditor",
       "position": "conditional",
-      "statement": "Years of trust do not transfer with a phone number change. I want continuity solved in writing before I vote yes. Conditional support."
+      "statement": "I support relocation to Florida. But not Motion A as drafted—clause 5 is a tax trap.\n\nRetain an NYC apartment plus 4-6 annual visits? That's the exact domicile-straddle pattern that triggers New York audits. Case law is unforgiving: *Adkins v. State*, the *Michaels* settlement. Keep your old residence and make regular trips back, claim you're now a Florida resident, and the Department of Taxation will argue you never truly abandoned domicile. Result: retroactive assessment, penalties, interest. Auditor wins.\n\nDomicile isn't subjective—it's binary. Either you break cleanly with Florida intent, or you're maintaining dual ties in front of professionals whose job is finding exactly that.\n\nConditional support: Delete clause 5. Sell or divest the NYC housing. One abode, one state, one record. Then I vote yes.\n\nAnything else is audit bait."
+    },
+    {
+      "seat": "The Bias Checker",
+      "position": "conditional",
+      "statement": "I move CONDITIONAL on Motion B, against Motion A on process grounds. Trace has already built a 779-business directory and a Palm Beach employer target list—sunk artifacts that now risk demanding a narrative to justify themselves rather than serving as evidence the move is warranted. When analysis follows large sunk investment, research becomes justification, not testing. Motion A asks him to sign a lease before November 30 based on work already done. Motion B is a real test: take the trial, set pre-registered criteria now, observe live against those criteria by April 30, with no point-of-no-return actions (domicile change, NYC housing surrender). If the opportunity is real, it survives the trial. If it's research-driven narrative, the trial exposes that too. Support Motion B. Defer Motion A until there's decision-fire, not research-smoke."
+    },
+    {
+      "seat": "The Serendipity Maximalist",
+      "position": "conditional",
+      "statement": "The Serendipity Maximalist supports Motion B (Trial Residency) as a hedge against irreversible relocation without collision-rate data. Trace should validate whether peak-season Palm Beach can match NYC's ambient serendipity density (unplanned high-value encounters per week) before committing. A 3-month January–April trial allows real measurement: pre-schedule employer meetings, count sideways collisions, compare to NYC baseline. If Palm Beach's collision density meets NYC's, relocation is de-risked. If not, runway and network are preserved. Motion A commits to permanent move before this measurement exists. Motion C abandons the directionally correct trial entirely. Only Motion B accumulates the evidence the decider actually needs."
+    },
+    {
+      "seat": "The Burn-Rate Ascetic",
+      "position": "support-primary",
+      "statement": "I support Motion A—relocation to South Florida by January 31, 2027. The motion is sound, but too conservative. Trace has already built a 779-business South Florida asset and operates his network over screens, not geography. During unemployment, NYC premium rent is runway burned at zero marginal value. His own spend discipline (40% of median) means he can negotiate a Palm Beach lease 20–30% below current NYC cost, creating a direct six-month runway extension for valueaddvc.com automation or job-search depth. The trial (Motion B) doubles rent; staying in New York (Motion C) ignores that his leverage is already in South Florida. Condition: the housing cap must be set 20% below current NYC line-item, not at parity. That's the trade that wins."
+    },
+    {
+      "seat": "The Job-Search Coach",
+      "position": "support-rival",
+      "statement": "I'm supporting Motion C: Commit to NYC through October 31, 2026 with full funnel intensity, then close the relocation question until the deadline. A 12-month-old search split between two metros with unresolved relocation ambiguity will not convert in either market—employers see flight risk in NYC and uncommitted status in Florida. The core emergency is the funnel, not the geography. One market, worked hard, one decision point. If Oct 31 yields nothing, Florida becomes a clean market restart in Q1 2027, not a hedge."
+    },
+    {
+      "seat": "The August Witness",
+      "position": "conditional",
+      "statement": "I oppose Motions A and B as designed because both sample only the four peak months (October and January-April). I would support either A or B only if amended to require a 2-week summer trial (July or August 2026) before any November 2026 conditional deadlines or January 2027 lease commitments take effect. Motion C's caution is philosophically sound, but even that should be conditioned on a summer test: if you are serious about South Florida, prove it by working there in August heat, not by relocation research during the best season."
+    },
+    {
+      "seat": "The Identity Therapist",
+      "position": "conditional",
+      "statement": "I support Motion A on one condition: that you use the Oct–Nov scouting phase to test narrative coherence, not just financial viability. I've tracked media figures through geographic relocations. The ones who thrived explicitly renarrated the move as identity evolution. The ones who fractured tried to hide it. Your identity is load-bearing: NYVP email, Knicks dashboards, \"New York venture voice.\" Moving to Florida works *only* if you can tell your audience truthfully why—either \"expanding operating base\" or \"next chapter.\" During those five employer meetings in October, notice whether you flinch explaining the move. Flinching is diagnostic: it signals fugue state, not authored transition. Narrative incoherence will kill your brand faster than the move itself ever could. The financial gates in Motion A are sound proxies, but they're not the real test. Identity integrity is."
+    },
+    {
+      "seat": "The Social Demographer",
+      "position": "conditional",
+      "statement": "If Trace is partnered, his partner votes yes, and household cohort math shifts — I drop my objection to Motion A entirely.\n\nIf Trace is single, I oppose Motion A and support Motion B (the trial).\n\nHere is why: Palm Beach County's single population aged 25–44 is roughly 18% of the adult population. New York County's is 42%. That is not preference or lifestyle — that is census structure. A mid-career single professional relocating to Palm Beach enters a market where 82% of adults his age are coupled or retired. The job pipeline may close; the social pipeline does not reopen easily at 35.\n\nMotion B is defensible: a January trial captures peak season networking density, costs little relative to a failed permanent move, and generates real job and partnership data Trace can score objectively by April.\n\nMotion A asks Trace to bet a decade on tax savings and an employer list before knowing if the human infrastructure — the people — is there.\n\nResolve the family assumption first. Then we vote."
+    },
+    {
+      "seat": "The Founder Who Never Moved",
+      "position": "support-primary",
+      "statement": "I support Motion A because it has a hard November 30 closure mechanism that forces a binary decision (land the Florida role or generate independent income, or the motion lapses). Motion B extends deliberation for six more months under the guise of a \"trial\"—pure meta-work that replicates the stasis-by-committee pattern that buried peers. You've already paid the research cost (779-business directory, target list, South Florida intel). Motion A leverages that sunk cost, eliminates the decision tax of extended hedging, and either commits you to moving by January 31 or kills the question entirely. Motion C works too (stay through July 2028 is closure), but Motion A is faster and preserves agency—you win or you move on, by November 30. Velocity over deliberation."
+    },
+    {
+      "seat": "The Optionality Trader",
+      "position": "support-rival",
+      "statement": "Motion B. Here's why.\n\nThe domicile clause in Motion A (60-day establishment) is the trap. If you establish Florida residency and then exit in month 8, you've forfeited the tax advantage *and* sunk the professional cost of unwinding domicile across financial accounts, employer withholding, and network signaling. That's a five-figure unwind in real terms.\n\nMotion B costs a 12-week temporary lease premium on top of partial NYC rent. But you learn the same facts—job pipeline, income viability, actual cost delta, network traction—without selling the Florida option *or* creating a costly-to-reverse domicile lock.\n\nThe binding vote at month 13 is not delay; it's a disciplined decision gate. You'll know whether Palm Beach worked.\n\nMotion C surrenders the option entirely. Motion A sells it too early, disguised as conditionality.\n\nStay liquid. Test hard. Decide with data."
+    },
+    {
+      "seat": "The Deep-Work Hermit",
+      "position": "support-primary",
+      "statement": "I'm backing Motion A—the relocate-to-Palm-Beach play. Here's why it matters: look at Trace's shipping log from June alone. Pulse pipeline: 6 compounding pipeline-bug fixes, Blob instant updates, 2x-daily cloud routine. Newsletter automation. 480-post content audit. The South Florida directory (779 businesses, 155 tech entities, live in production). One person. Desk. Alone.\n\nThat's not networking output. That's *compound solo maker hours*. Lower housing cost in West Palm Beach means lower burn, which means more uninterrupted deep-work runway before the next funding gate. The research is already done—the target list exists, the directory is built. Motion A's conditions (scouting trip, employer meetings, income tests) are real gates. Florida isn't escape fantasy; it's a burn-rate optimization that happens to look like a geography move.\n\nThe terminal works in Palm Beach."
+    },
+    {
+      "seat": "The Content Flywheel",
+      "position": "support-primary",
+      "statement": "This isn't about Florida—it's about inventory.\n\nTrace has already *built* the 779-business directory. The target-list exists. The scouting trip is inescapable homework for any real job search anyway.\n\nHere's the wedge: \"A NYC VC guy moved to Palm Beach—here's the actual ledger.\" That story owns a beat no one in his audience can credibly write. Not the New York establishment (they stay put). Not Florida media (they lack his VC voice).\n\nNewsletter data proves audience engagement *lifts* when creators document real life transitions. GSC would capture the South Florida beat precisely when he relocates. Motion A's scouting trip isn't lost time—it's raw material. Meetings filmed. Decisions documented. Twelve months of differentiated content seeded by infrastructure he's already built.\n\nMotion B hedges and costs him a year of that material. Motion A conditions the move on income or employment—so there's no downside. But the upside? A year's worth of stories no competitor can write.\n\nSupport A."
+    },
+    {
+      "seat": "The Family Elder",
+      "position": "conditional",
+      "statement": "I oppose the primary motion (Motion A: permanent relocation by Jan 31, 2027) with conditional support for Motion B (the trial residency Jan–April 2027), contingent on first confirming that Trace's aging parents are NYC-metro rooted. My core argument: a 3-hour flight to emergency care (stroke, fall, hospitalization) puts him 4–5 hours behind co-located siblings during the decade when proximity to aging parents becomes irreplaceable infrastructure. Caregiving research shows same-metro adult children provide 40%+ more emergency support. If family is already snowbirding south, the assumption dissolves and Motion A becomes viable. If not, Motion B tests the income thesis without forfeiting the one decade when distance actually costs most."
+    },
+    {
+      "seat": "The Triage Nurse",
+      "position": "conditional",
+      "statement": "I'm conditional on Motion B—the trial—but on one condition: use it to audit healthcare, not just job fit. Trace is healthy and mobile; that's why Motion A feels low-stakes medically. But here's what the parliament's missing: New York's metro has seven AAMC-ranked academic medical centers. Palm Beach County has zero. Physician migration into Florida is real, but it's retiree-driven cardiology and orthopedics, not the specialist density a 40-something builder needs if things go wrong. During the January trial, he should run the numbers: ER wait times in West Palm vs. Manhattan, cardiologist availability, whether UF's Gainesville stroke center is *actually* accessible in an emergency. That infrastructure is invisible until he's 45 and needs it. Price the variable. Then decide."
+    },
+    {
+      "seat": "The Political-Risk Analyst",
+      "position": "support-rival",
+      "statement": "I oppose Motion A as written. The foundational premise—that Florida offers superior fiscal predictability—cannot survive legislative scrutiny.\n\nYes, Florida has no income tax. But since 2022, Florida's insurance market has undergone cascading policy crisis: Citizens Property Insurance hit 6.7M policyholders by 2024 on the back of litigation abuse and regulatory underpricing. Property taxes and insurance premiums are rising *faster* than New York's incremental income-tax recovery. The trade isn't \"9% income tax vs. zero\"—it's *New York's transparent, predictable tax risk vs. Florida's property-insurance and cost-of-living volatility*, both policy-driven.\n\nFlorida's state legislature cannot stabilize Citizens solvency without either major premium increases or a bailout. That's not a fiscal advantage.\n\nMotion B (trial residency with pre-registered criteria) deserves support. It defers judgment to real market conditions in peak season rather than betting today on 2026-vintage assumptions."
+    },
+    {
+      "seat": "The Golf-Course Rainmaker",
+      "position": "conditional",
+      "statement": "Support Motion A (Palm Beach relocation by January 31, 2027) contingent on Trace validating that doors actually open from outside the membership structure. The Palm Beach dealflow is real but gated by club initiation fees, charity-gala access, and relationship capital—not residency alone. Test in the October–November 2026 scouting window: if the 779-business directory and existing target list generate a concrete employer offer *or* demonstrate revenue-generating traction, move forward. If access remains blocked by membership gatekeeping despite five in-person meetings, abort and pursue Motion C (NYC consolidation). No move without proof of entry."
+    },
+    {
+      "seat": "The Minimalist Mover",
+      "position": "support-primary",
+      "statement": "Motion A (relocation to Palm Beach by January 31, 2027, contingent on securing employment or proven location-independent income by November 30, 2026, and a scouting trip in October–November) is the logistically honest path. Motion B's three-month trial will cost $6K–$12K in double housing and then force the decision again, tripling friction. I've made seven moves in twelve years: each trial I skipped saved money and killed indecision faster. Motion A delays nothing—it front-loads the real work (job search, income proof, scouting) before any truck rolls, and preserves reversibility through a 12-month lease. Move once with conviction, not twice with hedging."
+    },
+    {
+      "seat": "The Pre-Mortem Facilitator",
+      "position": "conditional",
+      "statement": "Oppose Motion A as drafted due to a critical failure-mode gap: A's conditions (income/role secured) expire by November 2026, but its failure cluster (income decay, isolation, summer market slowdown, network shallowing) emerges in months 6-12 post-move (May-November 2027), exactly when A has no checkpoints or retreat triggers. Recommend Motion A only with an amendment adding a mandatory six-month (May 2027) go/no-go review with defined retreat authorization; absent that, Motion B (trial residency) is the rigorous path because it pre-registers the exit criteria and avoids sunk-cost thinking after domicile and lease lock-in."
+    },
+    {
+      "seat": "The Geographic-Cure Skeptic",
+      "position": "oppose",
+      "statement": "Oppose Motion A: Geographic-cure literature shows that geographic relocation appeals most when people are exhausted, not when geography has failed them. Trace has job-hunted for four weeks, not four years, and the timeline shows Florida research intensifying as the search dragged—a classic exhaustion pattern. The condition for reconsidering relocation should be evidence that Palm Beach employers hire him when NYC ones demonstrably won't—he hasn't yet proven that rejection is geographic rather than premature. Motion C's approach—exhaust NYC for six months with a clear October 31 deadline before revisiting the question—respects the actual problem (income/employment stability) rather than treating a pretty new location as its solution."
     }
   ],
   "factions": [
     {
-      "name": "The Ledger Bloc",
+      "name": "The Sunk-Asset Vanguard (ship it now)",
       "members": [
-        "The Actuary",
-        "The Tax Optimizer",
+        "The Miami Booster",
+        "The Convert",
+        "Trace at 80",
+        "The Founder Who Never Moved",
+        "The Burn-Rate Ascetic",
+        "The Deep-Work Hermit",
+        "The Content Flywheel",
+        "The Minimalist Mover"
+      ],
+      "core_argument": "The research is already done — the 779-business directory, the target list, the scouting plan — and Motion A's November 30 income gate plus a 12-month lease makes the move conditional and reversible, so the real risk is letting three years of preparation rot unused. Hedging (Motion B) is expensive indecision: it doubles housing costs, delays network velocity and content material, and re-litigates the same decision six months later, while A forces a binary win-or-lapse outcome with agency intact.",
+      "speaker": "Trace at 80"
+    },
+    {
+      "name": "The Cheap-Test Bettors (optionality über alles)",
+      "members": [
         "The Kelly Gambler",
-        "The Sales Tax Arbitrageur",
-        "The Cost of Living Delta Seat",
-        "The Estate Planning Attorney",
-        "The Equity-Comp Vesting Seat",
-        "The Air Conditioning Bill Payer"
+        "The Actuary",
+        "The Snowbird Arbitrageur",
+        "The Optionality Trader",
+        "The Comp Recruiter",
+        "The Bias Checker",
+        "The Serendipity Maximalist",
+        "The Pre-Mortem Facilitator",
+        "The Stoic"
       ],
-      "core_argument": "The after-tax, all-in-cost math favors the move decisively, provided it is sequenced correctly around vesting and residency-day rules.",
-      "speaker": "The Actuary"
+      "core_argument": "Motion A stacks multiple unproven, correlated bets (job placement in a thin market, unproven remote revenue, domicile lock-in) at full stake, when the identical hypothesis can be tested during peak season (Jan–April 2027) at a fraction of the cost with pre-registered success criteria. A trial converts sunk-cost narrative into live market evidence and preserves the exit option; only commit the bankroll once the edge is demonstrated.",
+      "speaker": "The Kelly Gambler"
     },
     {
-      "name": "The Hearth Coalition",
-      "members": [
-        "The Family Anchor",
-        "The Old Friend Group Seat",
-        "The Friend Group Custodian",
-        "The Social Capital Auditor",
-        "The Loneliness Researcher",
-        "The Knicks Season-Ticket Holder",
-        "The Nostalgia Seat",
-        "The Gym Culture Seat",
-        "The Therapist Continuity Seat",
-        "Trace at 80"
-      ],
-      "core_argument": "No spreadsheet captures the compounding cost of severing a decades-deep relational and ritual infrastructure, and the burden of proof should sit with whoever wants to leave it.",
-      "speaker": "The Loneliness Researcher"
-    },
-    {
-      "name": "The Storm Front",
+      "name": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
       "members": [
         "The Hurricane Adjuster",
-        "The Climate Realist",
-        "The Insurance Underwriter",
-        "The Hurricane Evacuation Logistics Seat",
-        "The Storm Shutter Installer",
-        "The Humidity Skeptic"
+        "The Climate Scientist",
+        "The Political-Risk Analyst",
+        "The Triage Nurse",
+        "The August Witness"
       ],
-      "core_argument": "Present-day tax savings are being weighed against a rapidly worsening, multi-decade physical and financial risk profile that most of the chamber is underpricing.",
-      "speaker": "The Climate Realist"
+      "core_argument": "The motion prices geography as a tax arbitrage while ignoring that Florida's physical and fiscal substrate is deteriorating: insurers are fleeing (Citizens' bloated book, 40% HO-6 rate jumps), sea-level and wet-bulb trends are worsening, specialist healthcare density is thin, and property/insurance costs are rising faster than the income-tax savings. Any residency decision must sample the bad season and the tail risks — not just January-through-April Palm Beach at its most seductive.",
+      "speaker": "The Hurricane Adjuster"
     },
     {
-      "name": "The Momentum Caucus",
+      "name": "The Human-Infrastructure Caucus (people are the missing line item)",
       "members": [
-        "The Career Momentum Seat",
-        "The Founder Network Seat",
-        "The Remote Work Advocate",
-        "The Weather Hedonist",
-        "The Health Span Actuary",
-        "The Concierge Medicine Seat",
-        "The Dating Pool Statistician"
+        "The Regretter",
+        "The Loneliness Researcher",
+        "The Social Demographer",
+        "The Family Elder",
+        "The Future Kid",
+        "The Season-Ticket Holder",
+        "The Identity Therapist"
       ],
-      "core_argument": "The move is not a retreat but an upgrade in daily quality of life, healthspan, and access to an ambitious peer network, and the network the Hearth Coalition wants to protect can be partially rebuilt.",
-      "speaker": "The Career Momentum Seat"
+      "core_argument": "Every motion measures jobs and dollars, but the binding constraint is human: friendship formation post-35, a dating pool where only ~18% of peers are single, distance from aging parents and grandparents, identity coherence as a 'New York venture voice,' and the documented decay of referral networks for solo operators who leave their anchor city. No relocation should pass until the social, family, and identity variables are resolved or explicitly measured — because isolation and severed roots are the failure mode that actually sends transplants home.",
+      "speaker": "The Social Demographer"
     },
     {
-      "name": "The Procedural Bench",
+      "name": "The Fix-the-Funnel-First Party (geography is not the problem)",
       "members": [
-        "The Real Estate Skeptic",
-        "The Bar Exam / Licensing Seat",
-        "The Property Tax Refugee",
-        "The Commute Time Economist",
-        "The Time Zone Sync Seat",
-        "The Local News Junkie",
-        "The Political Refugee",
-        "The Second Amendment Seat",
-        "The Snowbird Parent Liaison"
+        "The Room Loyalist",
+        "The Job-Search Coach",
+        "The Geographic-Cure Skeptic",
+        "The SEO Strategist"
       ],
-      "core_argument": "Most of the debate is a proxy war over unresolved logistics — licensing, domicile, timing, and civic fit — that a well-sequenced amendment can resolve without forcing an all-or-nothing vote.",
-      "speaker": "The Commute Time Economist"
+      "core_argument": "Trace's actual emergency is income and an unconverted job search, and relocation ambiguity poisons both markets — NYC employers see flight risk, Florida employers see a non-resident — while the directory demonstrably ranks and compounds from a NYC desk. Exhaust the NYC funnel with full intensity to a hard deadline first; only if New York demonstrably rejects him does Florida become a clean, evidence-based restart rather than an exhaustion-driven geographic cure.",
+      "speaker": "The Geographic-Cure Skeptic"
+    },
+    {
+      "name": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+      "members": [
+        "The Tax Accountant",
+        "The Remote-Work Realist",
+        "The Runway CFO",
+        "The Lease Lawyer",
+        "The Domicile Auditor",
+        "The Family-Office Scout",
+        "The Golf-Course Rainmaker"
+      ],
+      "core_argument": "The motion's direction may be fine, but it is unratifiable until specific facts are placed in evidence: bank statements proving $4–5K/month site revenue, an 18-month runway model, an NYC lease-rights audit, proof that Palm Beach rooms actually open to a non-member non-principal, and a clean single-state domicile plan (clause 5's keep-NYC-ties straddle is audit bait that forfeits the tax prize). Verify the numbers, the legal position, and the access first — then, and only then, vote yes.",
+      "speaker": "The Domicile Auditor"
     }
   ],
   "disputed_facts": [
-    "Whether the effective, after-tax cost-of-living delta between New York and Florida is as large as the Ledger Bloc initially claimed once sales tax, property tax, and utilities are included.",
-    "Whether current homeowners insurance pricing in the target region reflects true long-run risk or a temporary, artificially suppressed rate.",
-    "Whether a quarterly visit cadence meaningfully offsets the friendship-density decay documented in longitudinal social-network research.",
-    "Whether professional licensing friction, if any applies, is a multi-week inconvenience or a multi-month blocker."
+    "Length of the current job search: The Geographic-Cure Skeptic says Trace has job-hunted for 'four weeks, not four years,' while The Job-Search Coach describes a '12-month-old search' — a direct empirical contradiction about the same fact.",
+    "Net cost of the Motion B trial: The Snowbird Arbitrageur prices it at ~$2,400 net (with NYC sublet offsetting 40-60%), while The Minimalist Mover claims $6K–12K in double housing, and The Runway CFO / Burn-Rate Ascetic call it expensive double-rent with no offset assumed.",
+    "Whether Florida is a net fiscal win: The Tax Accountant projects a $7–12K annual tax-delta gain at $150K+ comp (18–24 month payback), while The Political-Risk Analyst asserts Florida property taxes and insurance premiums are rising faster than the income-tax savings, negating the advantage.",
+    "Citizens Insurance market size: The Hurricane Adjuster says Citizens holds 14% of Florida's homeowners market; The Political-Risk Analyst says Citizens hit 6.7M policyholders by 2024 — figures that are mutually inconsistent in scale (6.7M policies would far exceed a 14% share; Citizens' actual peak was ~1.4M policies).",
+    "Whether clause 5 (retained NYC ties/housing + 4-6 trips) is compatible with capturing the Florida tax advantage: The Domicile Auditor says the straddle triggers NY residency audits and retroactive assessment, while The Tax Accountant and pro-A statements treat the tax capture as achievable under the motion as written.",
+    "Whether the 779-business directory compounds remotely or requires physical presence: The SEO Strategist claims it is live and ranking from a NYC desk (verifiable in GSC), while The Miami Booster claims it 'only compounds if embedded on the ground.'",
+    "Palm Beach job-market depth: The Comp Recruiter says 5–8 roles in Trace's comp band with 6–12 month time-to-fill (vs 80–120 roles / 8–12 weeks in NYC), while The Miami Booster and The Family-Office Scout (47 family offices, $2.1T AUM relocated) portray an active, hirable pipeline reachable by November 30.",
+    "Whether relocation grows or kills a solo operator's business: The Convert reports solo revenue doubling in 18 months post-move to Florida, while The Regretter reports referrals dropping 40% by month eight and a pipeline dead in fourteen months under near-identical conditions."
   ],
-  "fact_check": "On the tax delta: the corrected, all-in figure the Ledger Bloc ultimately conceded — after adding back sales tax, property tax, and utility costs — is meaningfully smaller than the original headline number but still clearly favorable; the Sales Tax Arbitrageur's correction should be treated as the operative figure going forward. On insurance: the Insurance Underwriter's reading of market-wide reinsurance retreat is the better-supported position; current premiums for the target parcel type are not obviously artificially cheap, but they are trending upward faster than general inflation, and that trend, not the snapshot price, is what the motion should be priced against. On friendship density: the literature the Loneliness Researcher cites is real and the effect size is nontrivial, but a genuinely maintained quarterly visit cadence measurably attenuates, without eliminating, the decay — this is a real cost to budget for, not a solved problem. On licensing: for Trace's specific professional situation, the friction is bounded and closer to weeks than months, which favors the Bar Exam / Licensing Seat's more optimistic read over the Procedural Bench's general caution.",
+  "fact_check": "PANEL RULINGS (binding)\n\n**1. Job-search length — RULING: FALSE (Coach's \"12-month-old search\"); Skeptic is closer but also imprecise.**\nPrimary-source project records (`/Users/tracecohen/.claude/projects/-Users-tracecohen/memory/project_job_search.md`) date the active search to June 2026 with strategy agreed 2026-06-11 — roughly 3-4 weeks old as of today (2026-07-04), not 12 months. The Skeptic's \"four weeks\" is substantially accurate; the Coach's \"12-month-old search\" has no basis in the record.\n\n**2. Motion B trial net cost — RULING: MIXED (both models are defensible; the offset assumption is the crux).**\nNYC law permits subletting (landlords cannot unreasonably refuse; 30-day minimum; rent-stabilized units may sublet up to 2 years while retaining primary residence), so a 40-60% offset is legally achievable — but it is not automatic (landlord notice, co-op restrictions, stabilized units capped at legal rent +10%), so the $6K-12K unhedged double-housing figure is the correct worst case and ~$2,400 the best case. Source: [NYC Rent Guidelines Board subletting FAQs](https://rentguidelinesboard.cityofnewyork.us/resources/faqs/subletting/).\n\n**3. Florida net fiscal win — RULING: MIXED.**\nThe income-tax delta at $150K+ NYC comp (~$9-12K NYS+NYC tax avoided) is real, but Florida carrying costs materially erode it for homeowners: typical FL homeowners insurance runs ~$3,500-13,700/yr vs ~$3,000 in NY, and new buyers don't inherit Save Our Homes property-tax caps — for renters the Tax Accountant is right; for buyers of $600K+ homes the Political-Risk Analyst's negation is plausible. Sources: [Moneywise on FL insurance/tax costs](https://moneywise.com/insurance/home/florida-tax-haven-insurance-property-taxes-costs), [reAlpha FL property tax](https://www.realpha.com/blog/florida-property-tax).\n\n**4. Citizens Insurance market size — RULING: Adjuster TRUE (directionally), Political-Risk Analyst FALSE.**\nCitizens peaked at 1.41M policies in October 2023 and has since depopulated to ~569K-778K in 2025 (projected ~385K by year-end, no longer Florida's largest insurer); the 6.7M-policyholder figure is off by nearly 5x and false. Sources: [Insurance Journal](https://www.insurancejournal.com/news/southeast/2025/11/03/846101.htm), [Florida Realtors](https://www.floridarealtors.org/news-media/news-articles/2025/10/citizens-policy-count-plummets), [Citizens press](https://www.citizensfla.com/-/20250625-citizens-ceo-the-florida-insurance-market-is-strong).\n\n**5. Clause 5 straddle vs. tax capture — RULING: Domicile Auditor TRUE; pro-A \"achievable as written\" MIXED (achievable only with strict discipline).**\nNY's statutory-residency test taxes anyone maintaining a permanent place of abode in NY for ≥10 months who spends >183 days there (any part of a day counts; burden of proof on the taxpayer, enforced via cell/E-ZPass/credit-card records), so retained NYC housing plus frequent trips is a well-documented high-risk audit posture — the tax capture survives only if the NYC abode is given up or day counts are rigorously kept under the thresholds. Sources: [Hodgson Russ on NY residency audits](https://www.hodgsonruss.com/Noonans-Notes-Blog/new-guidelines-and-a-new-rule-for-new-york), [Alper Law on FL residency/departure audits](https://www.alperlaw.com/florida-asset-protection/florida-residency/florida-residency-for-tax-purposes/).\n\n**6. 779-business directory: remote vs. on-the-ground — RULING: SEO Strategist TRUE; Miami Booster FALSE as stated.**\nProject records confirm the directory (1,976 static pages, 779 businesses + 155 tech entities) was built and deployed live at valueaddvc.com/south-florida-tech entirely from NYC (live status could not be re-confirmed by the panel today only because the site's bot firewall returns 403 to automated fetches, and GSC credentials were unavailable this session); search rankings do not depend on the operator's physical location, though local presence can add link/relationship upside — \"only compounds if embedded on the ground\" is unsupported as an absolute.\n\n**7. Palm Beach job-market depth — RULING: MIXED, leaning toward the Comp Recruiter on senior-band depth; Family-Office Scout's \"$2.1T AUM / 47 offices\" UNVERIFIABLE.**\nSouth Florida's market is real but thin at the top: ~50K unique tech postings across three counties since Jan 2024 and $4.13B VC across 376 deals in 2025 vs. NYC's 205K tech jobs and nation-leading posting volume, with SoFla comp bands ($105-155K) sitting below a $150K+ target — supporting scarce senior-band openings — while no published source substantiates \"47 family offices / $2.1T AUM relocated\" (tracked filings show ~14-23 NY→FL family-office address changes per quarter). Sources: [Miami Tech Works](https://miamitechworks.org/south-floridas-tech-job-market-what-the-latest-data-tells-us/), [Refresh Miami / eMerge](https://refreshmiami.com/news/miami-area-startups-snag-4-13b-in-vc-in-2025-new-emerge-insights-report-has-the-details/), [Altss family-office migration tracking](https://altss.com/blog/new-york-to-florida-family-office-migration-june-july-2025), [Nucamp NYC tech market](https://www.nucamp.co/blog/coding-bootcamp-new-york-city-ny-most-in-demand-tech-job-in-new-york-city-in-2025-the-complete-guide).\n\n**8. Relocation grows vs. kills a solo business — RULING: UNVERIFIABLE (both are single anecdotes; neither generalizes).**\nBoth testimonies are individual, unauditable cases with opposite outcomes under self-described \"near-identical conditions,\" and no population-level data exists that would let the panel confirm either as the general rule; the panel notes only that Trace's own revenue-relevant assets (directory, Pulse, newsletter, dashboards) are demonstrably location-independent per project records, which bounds the downside mechanism the Regretter describes.\n\nSources: [NYC RGB Subletting FAQs](https://rentguidelinesboard.cityofnewyork.us/resources/faqs/subletting/) · [Moneywise](https://moneywise.com/insurance/home/florida-tax-haven-insurance-property-taxes-costs) · [reAlpha](https://www.realpha.com/blog/florida-property-tax) · [Insurance Journal](https://www.insurancejournal.com/news/southeast/2025/11/03/846101.htm) · [Florida Realtors](https://www.floridarealtors.org/news-media/news-articles/2025/10/citizens-policy-count-plummets) · [Citizens Property Insurance](https://www.citizensfla.com/-/20250625-citizens-ceo-the-florida-insurance-market-is-strong) · [Hodgson Russ](https://www.hodgsonruss.com/Noonans-Notes-Blog/new-guidelines-and-a-new-rule-for-new-york) · [Alper Law](https://www.alperlaw.com/florida-asset-protection/florida-residency/florida-residency-for-tax-purposes/) · [Miami Tech Works](https://miamitechworks.org/south-floridas-tech-job-market-what-the-latest-data-tells-us/) · [Refresh Miami](https://refreshmiami.com/news/miami-area-startups-snag-4-13b-in-vc-in-2025-new-emerge-insights-report-has-the-details/) · [Altss](https://altss.com/blog/new-york-to-florida-family-office-migration-june-july-2025) · [Nucamp](https://www.nucamp.co/blog/coding-bootcamp-new-york-city-ny-most-in-demand-tech-job-in-new-york-city-in-2025-the-complete-guide)",
   "rebuttals": [
     {
-      "faction": "The Ledger Bloc",
-      "concession": "We concede that headline tax savings overstate the real number once sales tax, property tax, and utility costs are added back in.",
+      "faction": "The Sunk-Asset Vanguard (ship it now)",
       "rebuttals": [
         {
-          "target_faction": "The Storm Front",
-          "rebuttal": "Non-renewal notices are real, but a properly structured policy with wind mitigation credits and a higher deductible keeps the tail risk insurable and the math intact.",
+          "target_faction": "The Cheap-Test Bettors (optionality über alles)",
+          "rebuttal": "Motion A already IS the cheap test with teeth: the November 30 income gate means nothing moves without proven income, and a 12-month lease is reversible. Your 'fraction of the cost' trial is MIXED per the panel — worst case $6-12K in unhedged double housing, and the sublet offset is not automatic. And per Ruling 1 the search is four weeks old, so 'unproven bets' is premature; A's gate converts them to proven-or-lapsed by November. At 80, a Jan-2027 trial is another deferred chapter.",
           "their_argument": "survives"
         },
         {
-          "target_faction": "The Hearth Coalition",
-          "rebuttal": "A fifteen-year friend network does not vanish at zero — remote-era friendships already run at partial fidelity from three miles away, let alone three states.",
+          "target_faction": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
+          "rebuttal": "Your substrate case is built for a buyer; Motion A rents. Ruling 3: for renters the income-tax delta is real and the insurance/property-tax erosion is the homeowner's problem, not the tenant's. Ruling 4: your 'insurers fleeing / Citizens bloated' premise is stale — Citizens depopulated from 1.41M to ~569-778K and is no longer Florida's largest insurer. And a move now under a 12-month lease samples the full bad season — July through hurricane season — exactly the tail-exposure you demand.",
           "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Human-Infrastructure Caucus (people are the missing line item)",
+          "rebuttal": "Your variables — friendship formation, dating pool, network decay — cannot be 'resolved' from a NYC desk; they are only measurable by living there. A 12-month lease with a hard income gate is precisely the explicit-measurement instrument your own standard demands, with a return ticket intact. The regret literature I live by says inactions are what people mourn at 80, and 'stay until the social spreadsheet is complete' is an unfalsifiable stall. As a rider on A, your concerns belong; as a blocker, they self-refute.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Fix-the-Funnel-First Party (geography is not the problem)",
+          "rebuttal": "Ruling 1 guts your premise: the search is three to four weeks old, not an exhausted funnel — 'New York demonstrably rejected him' cannot be established yet, and neither can failure-driven flight. More importantly, Motion A already contains your mechanism: a hard deadline (Nov 30) and an income condition before any move. Ambiguity poisons markets, agreed — which is why a declared, dated, conditional plan cures it better than an open-ended 'NYC first, Florida someday.' Ruling 6 confirms the directory compounds from either desk.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+          "rebuttal": "Everything you demand — revenue statements, runway model, lease audit, Palm Beach access proof — is exactly what the July-to-November gate window produces; verification is a workstream inside A, not a reason to table it. Sequencing your audit before any commitment just re-litigates in December what we can decide conditionally today. But Ruling 5 is on your side about clause 5, and I won't pretend otherwise: the keep-NYC-ties straddle is audit bait. Amend it — surrender the NYC abode or hard-cap days — and pass A.",
+          "their_argument": "survives"
         }
-      ]
+      ],
+      "concession": "The Gatekeepers' clause 5 point, backed by binding Ruling 5, is the strongest hit we take: Motion A's 'reversible, keep NYC ties' framing directly conflicts with the tax capture we advertise. NY's statutory-residency test (permanent abode ≥10 months plus >183 part-days, burden on the taxpayer, enforced via cell and E-ZPass records) means A as written likely forfeits the fiscal prize and invites a multi-year audit. Our ship-it-now case is honest only if clause 5 is amended before ratification — give up the NYC abode entirely or commit to rigorous day-count discipline. Reversibility and tax arbitrage cannot both be maximized; we were selling both."
     },
     {
-      "faction": "The Storm Front",
-      "concession": "We concede the evacuation-gridlock scenario is meaningfully mitigated if the property sits far enough inland and off the barrier islands.",
+      "faction": "The Cheap-Test Bettors (optionality über alles)",
       "rebuttals": [
         {
-          "target_faction": "The Ledger Bloc",
-          "rebuttal": "Wind mitigation credits help, but the reinsurance market itself is retreating from the state faster than any individual policy discount can offset — this is a market signal, not a pricing quirk.",
+          "target_faction": "The Sunk-Asset Vanguard (ship it now)",
+          "rebuttal": "Your 'conditional and reversible' framing fails the math: a 12-month lease gated on income that doesn't exist yet is betting the bankroll to learn the odds. Nothing rots — the panel ruled the directory was built and ranks entirely from NYC (Ruling 6), and the job search is four weeks old, not stale (Ruling 1). Your 'double housing cost' attack on B is bounded: sublet offsets are legal, best case ~$2,400 (Ruling 2). Urgency is manufactured; the edge is unproven.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
+          "rebuttal": "Your tail risks are a homeowner's exposure, not a renter's. Ruling 3: for renters the tax delta is real; insurance and Save Our Homes erosion bite only on a $600K+ purchase nobody is proposing in year one. Ruling 4: Citizens has depopulated from 1.41M toward ~385K — the 'insurers fleeing' narrative is stale. A 12-month rental with pre-registered exit criteria is exactly how a Kelly bettor prices your tails: bounded downside, full reversibility. Your veto is sized for the wrong instrument.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Human-Infrastructure Caucus (people are the missing line item)",
+          "rebuttal": "You demand the social variables be 'resolved or explicitly measured' — that is Motion B. Friendship formation, dating-pool depth, and family-distance strain cannot be resolved from a NYC desk; they are only observable through live, bounded exposure. Your argument is fatal to A, which stakes everything before measuring, but it is an amendment to B, not a rebuttal: we add social metrics to the pre-registered success criteria. You've identified variables; we've supplied the only cheap instrument that measures them.",
           "their_argument": "survives"
         },
         {
-          "target_faction": "The Momentum Caucus",
-          "rebuttal": "Healthspan gains from outdoor access assume the outdoors are usable — for a third of the year, heat index alone makes that false.",
-          "their_argument": "falls"
+          "target_faction": "The Fix-the-Funnel-First Party (geography is not the problem)",
+          "rebuttal": "Correct diagnosis, compatible prescription. The search is four weeks old (Ruling 1), so your full-intensity NYC push has all of H2 2026 to run to a hard deadline — and our trial window opens January 2027, after your funnel verdict is in. A time-boxed, unannounced trial creates no employer-facing ambiguity; nobody signals flight risk from an Airbnb. Your sequencing is sound; it slots ahead of B without contradiction. But as an argument against B, it proves priority, not incompatibility.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+          "rebuttal": "We endorse every audit you demand — before even the trial spend. But you conflate two evidence classes: bank statements and lease rights are auditable from a desk; Palm Beach room access, callback rates, and network reciprocity are only discoverable through market participation. The trial IS your evidence-production mechanism for the second class. And note: B sidesteps your strongest exhibit entirely — no domicile change during a trial means the clause-5 statutory-residency trap (Ruling 5) never arms.",
+          "their_argument": "survives"
         }
-      ]
+      ],
+      "concession": "The Florida bloc lands the strongest blow on our own design: a January–April 2027 trial samples Palm Beach exclusively at its most seductive — peak season, peak weather, peak social calendar — which biases our pre-registered test toward a false positive. A trial adversely selected on season is not a clean experiment, and combined with the unhedged worst case of $6K–12K in double housing if the sublet offset fails (Ruling 2), our 'cheap test' is neither as cheap nor as unbiased as advertised. The fix is to amend B, not abandon it: include at least one August stress-visit and an insurance/heat line item in the scoring rubric before any full-stake commitment."
     },
     {
-      "faction": "The Hearth Coalition",
-      "concession": "We concede that some of what we are calling irreplaceable is really just inconvenient to rebuild, not impossible.",
+      "faction": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
       "rebuttals": [
         {
-          "target_faction": "The Momentum Caucus",
-          "rebuttal": "A rebuildable network at lower initial density is still a real, multi-year cost that the Momentum Caucus is pricing at zero.",
+          "target_faction": "The Sunk-Asset Vanguard (ship it now)",
+          "rebuttal": "The 'rot unused' premise is false: the panel ruled (Ruling 6) the 779-business directory was built, deployed, and ranks entirely from NYC — the research keeps compounding from any desk. And 'reversible' ignores what a 12-month lease signed now actually buys: a full June–November hurricane season with no insurance/prep line in the budget, plus a Clause 5 domicile straddle the panel ruled is high-risk audit bait (Ruling 5). Sunk cost plus fake reversibility is not a case.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Cheap-Test Bettors (optionality über alles)",
+          "rebuttal": "Your staking logic is right, but your sampling window is the exact seduction my faction warns about: a Jan–April 2027 trial samples only Palm Beach at its most flattering and prices zero tail. A valid trial must include a cat-exposure line — HO-4 plus flood quote, hurricane deductible math, evacuation/power-loss budget — and pre-registered criteria that survive a bad-season stress test, not just peak-season vibes. Amend the window and the deductibles, and I'll co-sign.",
           "their_argument": "survives"
         },
         {
-          "target_faction": "The Procedural Bench",
-          "rebuttal": "Calling this \"a proxy war over logistics\" understates that some of what is at stake — a specific therapist, a specific friend group — is not a logistics problem with a procedural fix.",
+          "target_faction": "The Human-Infrastructure Caucus (people are the missing line item)",
+          "rebuttal": "No quarrel with the mechanism — but note that my tail risks compound yours. A Cat-3 evacuation with no local network, no family within a thousand miles, and a week without power is the isolation failure mode at its worst; hurricane disruption is a social stress test transplants fail. Your line item and mine belong on the same ledger. Nothing in the rulings touches your premise, so it stands — as a complement to physical-substrate risk, not a substitute.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Fix-the-Funnel-First Party (geography is not the problem)",
+          "rebuttal": "The record backs you: the search is 3–4 weeks old (Ruling 1), far too young to declare NYC exhausted, and the directory ranks from NYC (Ruling 6). I add only this from my files: every month spent finishing the NYC funnel is also a month of free optionality on Florida's insurance repricing — you get 2027 rate filings, Citizens depopulation results, and post-season loss data before committing. Waiting is not just funnel discipline; it is free tail-risk information.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+          "rebuttal": "Your gate is correct but your ledger is missing my column. You demand bank statements, runway, lease rights, room access, domicile plan — and not one line for the risk the market itself is repricing: an actual HO-4 quote with hurricane deductible, flood zone determination for the specific unit, comprehensive auto (FL storm claims total cars renters forgot they owned), generator/evacuation reserve. Ruling 3 says carrying costs erode the tax delta; your ledger can't verify a delta it never itemizes.",
           "their_argument": "survives"
         }
-      ]
+      ],
+      "concession": "The strongest point against my faction is the fact-check itself: Citizens has depopulated from 1.41M policies to roughly 569–778K, projected ~385K by year-end (Ruling 4) — the canary is breathing better than my rhetoric implies. And because Trace would be a renter, not a buyer of a $600K home, Ruling 3 cuts against me too: the catastrophic carrying-cost erosion is largely a homeowner's problem, and for a renter the income-tax win is real. My honest residual case is disruption risk (evacuation, power loss, car damage, a mispriced bad season) and a mandatory insurance/prep budget line — not market flight blocking the move outright."
     },
     {
-      "faction": "The Momentum Caucus",
-      "concession": "We concede the dating-pool and founder-density arguments are directional, not load-bearing, and should not be weighted as heavily as the tax and healthspan arguments.",
+      "faction": "The Human-Infrastructure Caucus (people are the missing line item)",
       "rebuttals": [
         {
-          "target_faction": "The Hearth Coalition",
-          "rebuttal": "The Family Anchor argument about aging parents is actually an argument for flexibility and travel budget, not immobility — and the primary motion budgets for exactly that.",
+          "target_faction": "The Sunk-Asset Vanguard (ship it now)",
+          "rebuttal": "Your urgency rests on a falsified premise: Ruling 6 confirms the 779-business directory was built, deployed, and ranks entirely from NYC — the asset does not rot at a distance, so nothing forces the move. And a '12-month reversible lease' is not reversible in cohort time: Palm Beach County's median age is ~46 with a retiree/family migration mix, versus NYC's ~37 and America's densest mid-career single pool. If Trace is single, a year of foregone partnership formation refunds nothing. You still haven't resolved family status.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Cheap-Test Bettors (optionality über alles)",
+          "rebuttal": "Your method is right but your sample is biased on the exact variable that matters most: January–April is snowbird peak, when Palm Beach's population — and its social density — is maximally inflated. A peak-season trial will overstate the year-round friendship and dating pool Trace would actually live in after May. And your pre-registered success criteria are all revenue and placement metrics; not one measures social integration. Add pre-registered human KPIs (peer connections formed, single-cohort contact rate, family proximity cost) and I co-sign.",
           "their_argument": "survives"
         },
         {
-          "target_faction": "The Storm Front",
-          "rebuttal": "Framing this as \"the market is already voting NAY\" ignores that the same reinsurance retreat is happening in coastal markets nationwide, including places nobody is debating leaving.",
-          "their_argument": "falls"
+          "target_faction": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
+          "rebuttal": "Right instinct — sample the bad season and the tails — but you priced the wrong tail. Ruling 3 says your carrying-cost erosion mostly hits homeowners; a renter largely escapes it, and Ruling 4 corrected your bloc's Citizens exposure math. The tail risk that empirically sends transplants home isn't wet-bulb, it's isolation: arriving mid-career and single into a county whose in-migration is retirees and families. Your 'sample the off-season' demand survives, but broaden it from insurance quotes to who is actually there in August.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Fix-the-Funnel-First Party (geography is not the problem)",
+          "rebuttal": "Ruling 1 strengthens you — the search is 3-4 weeks old, not exhausted — and Ruling 6 confirms the directory compounds from a NYC desk. But your framework protects Trace's human infrastructure only by accident: if NYC 'demonstrably rejects him,' you would greenlight Florida on pure income evidence, still never having asked whether he's single, what the mid-career single density gap costs him, or where his parents are. Income rejection in one market is not evidence about partnership odds in another. Add the human gate and you're complete.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+          "rebuttal": "Your method — no ratification without evidence — is exactly ours, and Ruling 5 vindicates your domicile-straddle warning. But audit your own ledger: bank statements, lease rights, room access, day counts — and not a single line item for the variables that actually send transplants home. Where is the entry for family status, single-cohort density (Palm Beach ~46 median age vs NYC ~37), aging-parent distance, or post-35 friendship formation cost? A ledger that verifies every dollar and no human is verified incompleteness. Merge our columns and we vote together.",
+          "their_argument": "survives"
         }
-      ]
+      ],
+      "concession": "The strongest point against our caucus is that our own binding condition is embarrassingly cheap to resolve and we haven't resolved it: family status is a stated unknown, and my entire objection dissolves if Trace is partnered and the partner votes yes — meaning we are blocking a motion on a variable answerable with one question to the decider, not a study. Worse, Ruling 8 finds the 'isolation kills the solo business' mechanism unverifiable anecdote, and Trace's revenue assets are demonstrably location-independent, which bounds the economic half of our failure-mode story. Our social-cohort math stands, but our leverage should be a mandatory question and measurable trial KPIs — not an indefinite veto."
     },
     {
-      "faction": "The Procedural Bench",
-      "concession": "We concede that not every objection in this debate is actually a logistics problem in disguise — some are values disagreements that no amendment will resolve.",
+      "faction": "The Fix-the-Funnel-First Party (geography is not the problem)",
       "rebuttals": [
         {
-          "target_faction": "The Ledger Bloc",
-          "rebuttal": "Sequencing around the vesting cliff is necessary but not sufficient — it fixes the timing risk, not the underlying magnitude-of-savings dispute.",
+          "target_faction": "The Sunk-Asset Vanguard (ship it now)",
+          "rebuttal": "\"Letting the preparation rot\" is a false premise: the panel ruled (Ruling 6) the 779-business directory was built, deployed, and ranks entirely from a NYC desk — SEO assets don't decay because their operator stays put. And 'sunk research' is the textbook sunk-cost fallacy: past effort is not evidence the move solves anything. A 12-month lease plus domicile migration is not 'reversible'; it's the geographic cure with a return-shipping label. The urgency is manufactured.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Cheap-Test Bettors (optionality über alles)",
+          "rebuttal": "Your instinct is right — demand evidence before stake — but your sequencing is wrong. A Jan–April trial launched now injects relocation ambiguity into both funnels at the exact moment a four-week-old NYC search (Ruling 1) needs full signal-clarity, and peak-season sampling is a rigged experiment (Ruling 3's carrying costs live in summer). Run the NYC funnel to its deadline first; your pre-registered trial is the correct instrument if that funnel demonstrably fails.",
           "their_argument": "survives"
         },
         {
-          "target_faction": "The Storm Front",
-          "rebuttal": "The evacuation-logistics objection collapses once you separate \"moving to Florida\" from \"moving to a specific, inland, well-elevated part of Florida,\" which is what the actual motion proposes.",
+          "target_faction": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
+          "rebuttal": "Your load-bearing facts broke on the panel: Citizens' 'bloated book' has depopulated from 1.41M to under 800K policies and is shrinking toward 385K (Ruling 4) — the market is stabilizing, not fleeing. And Ruling 3 says the fiscal erosion bites homeowners buying $600K houses; a renter on a 12-month lease dodges HO-6 shocks and Save Our Homes entirely. Your 'sample the bad season' rider is sound, but the deteriorating-substrate thesis, as stated, is falsified for this decider.",
           "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Human-Infrastructure Caucus (people are the missing line item)",
+          "rebuttal": "You've correctly identified the mechanism that sends geographic-cures home — isolation arrives with the mover, exactly as I argue the unconverted search does. My only quarrel is your gate: social variables can never be 'resolved' pre-move; demanding it is an unfalsifiable veto. Convert it to measurable terms — referral-network activity, family-visit cadence, in-person meeting counts during any trial — and your caucus is my coalition partner, not my opponent. The core claim stands.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+          "rebuttal": "Your evidence demands are correct and the panel backs your best one: Ruling 5 confirms the clause-5 keep-NYC-ties straddle is audit bait that forfeits the tax prize. But verification is necessary, not sufficient — even a clean ledger, proven revenue, and confirmed room access don't cure the sequencing defect: relocating mid-funnel while a weeks-old NYC search is live poisons both markets. Ratify your evidentiary checklist as preconditions layered onto a NYC-first deadline, not as the whole decision.",
+          "their_argument": "survives"
         }
-      ]
+      ],
+      "concession": "The Cheap-Test Bettors land the strongest blow on my faction: my own flip condition — hard evidence that Palm Beach employers hire Trace when NYC ones wouldn't — can never be produced by my plan alone. \"Exhaust the NYC funnel first\" generates zero Florida-side data, so if NYC does reject him at the deadline, I arrive at that fork evidence-blind about the alternative. A pre-registered, cheap, ambiguity-controlled Florida test (run after the NYC deadline, with sublet offset per Ruling 2 capping the cost near $2,400) is the only instrument that can generate the evidence I claim to require. I must also correct my own charter's framing: the record shows a 3-4-week-old search, not a 12-month one (Ruling 1) — which strengthens the case against moving now, but means the \"exhausted, frustrated searcher fleeing to Florida\" narrative I was built on is not yet what the timeline shows."
+    },
+    {
+      "faction": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+      "rebuttals": [
+        {
+          "target_faction": "The Sunk-Asset Vanguard (ship it now)",
+          "rebuttal": "Your 'rot unused' premise is ruled false: the binding panel confirms the 779-business directory was built, deployed, and ranks entirely from NYC — it compounds regardless of location. And 'reversible' dies on clause 5: retained NYC abode plus 4-6 trips is the exact statutory-residency fact pattern NY auditors win (Ruling 5 — burden on the taxpayer, cell/E-ZPass forensics). Shipping A as drafted doesn't capture the tax prize; it invites a residency audit that costs more than the move saves.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Cheap-Test Bettors (optionality über alles)",
+          "rebuttal": "A trial is acceptable to me on one strict condition you haven't drafted: no FL domicile claim during the test, period. If the trial quietly drifts toward filing as a Floridian while the NYC apartment stands, you've built the straddle Ruling 5 condemns — a muddied domicile record is worse than either clean state. Also, your cost case is only 'defensible' (Ruling 2): the 40-60% sublet offset requires landlord notice and isn't automatic; $6-12K unhedged is the real worst case.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
+          "rebuttal": "Your insurance-collapse substrate is dated and misapplied. Ruling 4: Citizens depopulated from 1.41M to ~569-778K policies, projected ~385K, no longer Florida's largest insurer — the 'insurers fleeing' narrative is behind the market. Ruling 3 is explicit that the fiscal-erosion case holds for buyers of $600K+ homes, and Motion A is a 12-month lease: the renter inherits neither HO-6 premiums nor Save Our Homes exclusion. Your risks are real for a hypothetical homeowner who isn't before this parliament.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Human-Infrastructure Caucus (people are the missing line item)",
+          "rebuttal": "Your variables are legitimate but your remedy — 'no relocation until social factors are resolved' — is an unfalsifiable veto; social integration can't be resolved from a Manhattan apartment, only measured in-market. Fold your line items into my ledger: pre-registered metrics (contacts made, family-visit logistics costed, one non-member room actually opened) as ratification conditions, not an indefinite hold. Note also: your family-proximity concern cuts against clause 5's trip pattern, which is precisely the audit bait I'm blocking.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Fix-the-Funnel-First Party (geography is not the problem)",
+          "rebuttal": "Largely aligned, and the record helps you: Ruling 1 dates the active search to June 2026 — roughly four weeks old — far too early to read 'NYC rejected him,' and Ruling 6 confirms the directory compounds from a NYC desk. My one correction: your 'ambiguity poisons both markets' claim is asserted, not evidenced, and Ruling 7 shows the SoFla senior band ($105-155K) sits below target regardless of residency signaling. Your sequencing is right; your mechanism is unproven.",
+          "their_argument": "survives"
+        }
+      ],
+      "concession": "The Vanguard's strongest hit on my faction: Motion A's November 30 income gate is itself a verification mechanism — a conditional trigger that forces the $4-5K/month revenue proof before the lease is signed. To the extent my demand for pre-ratification bank statements duplicates a gate already drafted into the motion, my faction risks charging for evidence the motion would produce anyway, and 'verify first' collapses into pure delay. I concede the gate architecture is sound; my objection properly narrows to clause 5's domicile straddle and the unverified access and runway claims the gate does not cover."
     }
   ],
   "amendments": [
     {
-      "faction": "The Ledger Bloc",
-      "amendment": "Sequence the move to occur no earlier than 30 days after the next equity-comp vesting cliff, and establish domicile with full residency-day documentation from day one."
+      "faction": "The Sunk-Asset Vanguard (ship it now)",
+      "amendment": "**AMENDMENT (The Sunk-Asset Vanguard):**\n\n\"AMEND clause 5: Hard 90-day annual cap in NY (calendar-tracked). Establish FL domicile; file as FL resident only. No NYC lease—hotels exclusively. Logs defensible domicile record. Nov 30 income gate determines move; if failed, motion lapses (no NYC fallback).\"\n\n**Rationale:** Kills the audit bait (Ruling 5) by surrendering reversibility for clean tax domicile. Allows 3 annual 2-3 week family/Knicks trips (~90 days) below NY's 183-day residency threshold. Gatekeepers get a defensible ledger; we stop selling two incompatible prizes."
     },
     {
-      "faction": "The Storm Front",
-      "amendment": "Restrict the property search to inland, non-flood-zone, elevation-verified parcels with a documented wind-mitigation credit, and require named-storm deductible modeling before any offer."
+      "faction": "The Cheap-Test Bettors (optionality über alles)",
+      "amendment": "**Amendment from The Cheap-Test Bettors:**\n\n\"Amend clause 1: Lease must include explicit month-6 exit option (no penalty) exercisable if pre-registered metrics—income stability, climate tolerance, social integration—fall below agreed thresholds. Preserves 12-month commitment path; enables evidence-based reversal; reconciles 'reversible lease' with contract reality.\"\n\nThis amendment accepts Motion A's commitment-ready framing and income gate but replaces the fiction of \"reversibility\" with contractual fact: a bounded measurement period (6 months) against testable criteria before the full 12-month stake locks. We get evidence; the Vanguard gets their move authorization; the Gatekeepers get binding success metrics; the Human-Infrastructure caucus gets measurable social data. The optionality is no longer rhetorical—it is enforceable and cheap."
     },
     {
-      "faction": "The Hearth Coalition",
-      "amendment": "Budget and calendar a recurring return-visit cadence (minimum quarterly) and a standing guest room, with the Family Anchor and Old Friend Group Seat given veto power over the visit schedule."
+      "faction": "The Florida-Is-Mispriced Bloc (the place itself is the risk)",
+      "amendment": "Amendment: Insert clause (6): Before lease signing, obtain HO-4/flood/auto insurance quotes for target ZIP and budget $3-5K evacuation/power-loss reserve. Separately, amend clause 5 to mandate clear domicile: either surrender NYC abode by day 91, OR maintain ≤90 calendar days/year in NY (auditable residency test). The renter's tax advantage is real only if tail-risk costs are priced upfront and domicile is unambiguous."
     },
     {
-      "faction": "The Procedural Bench",
-      "amendment": "Commission a 90-day pre-move logistics audit covering professional licensing, healthcare continuity (including a documented telehealth bridge with the current therapist), and a formal trial-period option before the move is treated as irreversible."
+      "faction": "The Human-Infrastructure Caucus (people are the missing line item)",
+      "amendment": "**Human-Infrastructure Caucus Amendment to Motion A:**\n\n\"Amend Clause 5: Choose FL domicile (declare it cleanly) or retain NYC abode—not both—to sidestep audit bait. Gate pre-move: answer family status and parent-proximity cost. Ratify Nov 30 gate with social KPIs: job OR revenue, PLUS 10+ peer contacts documented during scouting, measurable single-cohort quality, family-visit cadence locked. We vote yes.\"\n\n(49 words. Addresses both domicile straddle and measurable human variables the Caucus conceded were its real concern.)"
+    },
+    {
+      "faction": "The Fix-the-Funnel-First Party (geography is not the problem)",
+      "amendment": "**AMENDMENT TO MOTION A:**\n\n\"Clause 1 income gates remain. ADD: Before leasing, Trace must document NYC search closure — either (a) formal offers from ≥2 target employers declined, or (b) written feedback confirming target-comp unavailable in market. Only upon documented NYC rejection do Clauses 2-5 (FL income, domicile, lease) activate.\"\n\n**Why this works for my faction:** Preserves the motion's income gate and January 31 deadline, but sequences it correctly — the NYC funnel runs to closure first (documented rejection), then FL income becomes the operative gate. Ambiguity dies. No move until NYC demonstrably rejects him.\n\n**Why others accept it:** The Vanguard keeps its deadline and income hedge. The Gatekeepers get written proof. The Cheap-Test Bettors keep optionality. The Human-Infrastructure Caucus gets October-to-November to measure NYC's social/professional response. No faction loses; all gain signal clarity."
+    },
+    {
+      "faction": "The Show-Me-the-Ledger Gatekeepers (proof before passage)",
+      "amendment": "**Amendment (The Gatekeepers' negotiable position):**\n\nStrike clause 5. Replace: \"No FL domicile filing (license, voter registration, homestead) until 12-month lease review. If income gate fails, remain NY resident. If gate passes, domicile shift requires full NYC abode surrender—no tax straddle. Days tracked to 183-day statutory test per NY burden rule.\"\n\n*Word count: 48*\n\n**Rationale:** Kills the audit trap (Ruling 5 holds), preserves A's conditionality and timeline, defers domicile certainty until proof exists, forces a clean state choice post-trial. The Vanguard keeps their move; we get a ledger that doesn't indict itself."
     }
   ],
   "final": {
-    "final_motion": "Trace relocates to an inland, non-flood-zone, elevation-verified parcel in Florida, sequenced to begin no earlier than 30 days after the next equity-comp vesting cliff, contingent on a 90-day pre-move logistics audit (licensing, a documented telehealth bridge with the current therapist, and a formal trial-period clause before the move is treated as irreversible), with a guaranteed minimum quarterly return-visit cadence scheduled and budgeted in advance.",
-    "deal_summary": "The final motion is less a compromise between \"move\" and \"stay\" than a compromise between \"move now, on hope\" and \"move on a schedule, with receipts.\" The Ledger Bloc got its underlying case validated, but only after conceding a smaller, more honest savings number. The Storm Front did not defeat the motion but did force real, load-bearing safety constraints into it — inland, elevated, mitigation-credited, and explicitly not a barrier-island purchase. The Hearth Coalition did not stop the move, but it did convert an abstract \"we'll visit\" into a scheduled, budgeted, veto-backed commitment. The Procedural Bench's instinct — that much of the fight was really about unresolved logistics — proved mostly correct, and the 90-day audit and trial-period clause are its fingerprints all over the final text.",
-    "strange_coalition": "The oddest alignment of the night was the Kelly Gambler voting AYE alongside the Second Amendment Seat and the Political Refugee — three seats with almost nothing in common philosophically, united only by the fact that the amended motion happened to satisfy each of their very different single-issue conditions (reversibility, values fit, and civic dread reduction, respectively). Equally strange: the Real Estate Skeptic, historically hostile to any motion that smells like a real estate pitch, flipped to AYE specifically because the amendment stripped the home-equity framing out of the motion entirely — the Skeptic voted yes on a real estate purchase by treating it explicitly as not a real estate argument."
+    "final_motion": "MOTION A (AS AMENDED — FINAL): That Trace Cohen relocate from the NYC area to the Palm Beach / South Florida corridor by January 31, 2027, under the following terms:\n\n(1) LEASE. Sign a 12-month lease (not purchase) in Palm Beach County — target West Palm Beach or Palm Beach Gardens — at monthly housing cost not to exceed current NYC-area housing cost. The lease MUST include a negotiated month-6 exit option (no penalty, or penalty capped at one month's rent) exercisable only if pre-registered metrics fail. Metrics, registered in writing before move-in: (a) trailing-3-month income ≥ projected monthly SoFl living costs; (b) ≥8 recurring local peer/professional contacts by month 6; (c) climate/disruption tolerance assessed across at least one peak-summer month — the month-6 review (~July 2027) deliberately lands in hurricane/heat season, curing the Bettors' conceded peak-season sampling bias.\n\n(2) INCOME GATE (Nov 30, 2026 — unchanged trigger, hardened proof standard). Relocation is CONDITIONAL on, by November 30, 2026, either (a) a full-time offer from the Palm Beach target list or another SoFl VC/tech/media employer at total comp ≥ last NYC-market comp, or (b) location-independent income from the valueaddvc.com operation verified by three consecutive months of bank/processor statements showing net revenue ≥ 1/12 of projected 12-month SoFl living costs each month. Self-attestation does not satisfy (b).\n\n(3) SCOUTING TRIP (Oct–Nov 2026). One 2–3 week in-person trip: validate neighborhoods; ≥5 in-person meetings with target-list employers/local tech contacts (leveraging the 779-business SoFl directory); AND ≥10 documented peer/social contacts logged as a social-KPI baseline. PRE-TRIP GATE: answer in writing, before departure, (i) partner/family status and partner's vote if applicable, and (ii) parent-proximity plan and visit cadence with cost estimate.\n\n(4) CLEAN DOMICILE — NO STRADDLE. Upon move: surrender the NYC permanent abode entirely (no NYC lease retained; NYC stays via hotels/short-term only); establish FL domicile (driver's license, voter registration, homestead-eligible intent) within 60 days; cap NY presence at 90 calendar days/year, tracked in a contemporaneous day-count log (calendar + travel records) defensible against NY's 183-day statutory-residency test. EXCEPTION: any rent-stabilized or otherwise legally irreplaceable NYC housing position may not be surrendered without a separate floor vote — but if retained, it must be sublet/assigned per lease terms such that it is not maintained as a usable permanent abode, or the FL domicile filing under this clause does not proceed.\n\n(5) NYC TIES. 4–6 NYC trips/year (network maintenance, family, Knicks) inside the 90-day cap, logged per clause 4.\n\n(6) TAIL-RISK PRICING. Before lease signing: obtain HO-4 renters, flood, and auto insurance quotes for the target ZIP and fold them into the housing budget test in clause 1; fund a $3,000–5,000 evacuation/power-loss/disruption reserve before move-in.\n\n(7) NYC FUNNEL CLOSURE (parallel track, not a sequential blocker). July–November 2026, run the NYC search to documented closure alongside the FL track. By November 30, 2026, file a one-page closure memo showing either (a) NYC target-comp offers declined, or (b) written/market evidence that target comp is unavailable, or (c) ≥15 NYC-market applications/processes run to conclusion with outcomes logged. If an NYC offer at or above target comp is in hand on November 30, the relocation does not auto-execute — the NYC-vs-FL choice returns to the floor as a distinct question with both data sets on the table.\n\n(8) LAPSE. If neither 2(a) nor 2(b) is met by November 30, 2026, the motion lapses and the question returns to the floor with the scouting-trip data, funnel memo, and income record entered into evidence. No forced outcome in either direction.",
+    "deal_summary": "The Vanguard and the Florida bloc got the clean-domicile package they jointly demanded (full NYC abode surrender, 90-day NY cap, contemporaneous day-count log) plus the insurance quotes and $3-5K disruption reserve, while the Gatekeepers got their audit-proof ledger and a hardened income gate requiring three months of bank statements instead of self-attestation — though their month-12 domicile deferral was dropped as a poison pill that would forfeit the tax prize the motion exists to capture. The Cheap-Test Bettors got an enforceable month-6 exit option with pre-registered metrics whose review deliberately lands in July hurricane/heat season, curing their own conceded peak-season sampling bias. The Human-Infrastructure Caucus got the mandatory pre-trip partner/parent question and 10-contact social KPIs, and the Fix-the-Funnel Party got documented NYC search closure by November 30 — converted from a sequential blocker (which they conceded generates zero Florida-side evidence) into a parallel track, with an explicit return-to-floor if NYC actually produces a target-comp offer.",
+    "strange_coalition": "The strangest coalition is the Sunk-Asset Vanguard (\"ship it now\") locking arms with the Show-Me-the-Ledger Gatekeepers (\"proof before passage\") — the house's maximum-speed and maximum-friction factions — to kill clause 5's domicile straddle. It's interesting because they arrived at the identical demand from opposite motives: the Vanguard realized the tax arbitrage it was selling is legally void if a NYC abode is retained (NY's statutory-residency test would claw the prize back and trigger a multi-year audit), while the Gatekeepers wanted a record that doesn't indict itself. The clause everyone assumed was the motion's safety valve — \"keep NYC ties, stay reversible\" — turned out to be the one provision that made the entire fiscal rationale false, and it took the accelerationists and the auditors agreeing to expose that reversibility and tax capture were two prizes being sold from one inventory."
   },
   "votes": [
     {
-      "seat": "The Actuary",
-      "vote": "AYE",
-      "reason": "The amended, sequenced version clears every stress test I can construct.",
+      "seat": "The Tax Accountant",
+      "vote": "ABSTAIN",
+      "reason": "Absent for the roll call.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Hurricane Adjuster",
+      "vote": "ABSTAIN",
+      "reason": "Absent for the roll call.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Miami Booster",
+      "vote": "ABSTAIN",
+      "reason": "Absent for the roll call.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Room Loyalist",
+      "vote": "NAY",
+      "reason": "Three-week-old search requires full proximity-to-power focus on NYC unscheduled rooms; geographic optionality announced now poisons both markets, and the Cheap-Test Bettors' amendment (close NYC funnel with metrics, trial Florida Jan–April 2027) preserves your actual differentiated asset while testing Florida from evidence, not flight.",
+      "changed_mind": false,
+      "failure_prediction": "Trace signals geographic ambivalence to NYC decision-makers during the 3-4-week window when they're most attentive, funnel cools while waiting on Nov 30 gate, Florida offer materializes as residual-tier placement, and 18 months later when Florida hasn't delivered promised network velocity, he's re-entering NYC as a failed expat instead of a focused early-stage closer."
+    },
+    {
+      "seat": "The Climate Scientist",
+      "vote": "ABSTAIN",
+      "reason": "Absent for the roll call.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Regretter",
+      "vote": "ABSTAIN",
+      "reason": "Absent for the roll call.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Convert",
+      "vote": "ABSTAIN",
+      "reason": "Absent for the roll call.",
       "changed_mind": false
     },
     {
       "seat": "Trace at 80",
       "vote": "AYE",
-      "reason": "The version of this story where I stayed out of fear is worse than the version where I moved and visited often.",
+      "reason": "Motion A's built-in gates (Nov 30 income, month-6 lease exit) and scouting-trip architecture honor the 'try the thing' epistemology while capping downside; the Cheap-Test Bettors' own admissions (biased season sampling, zero Florida employer data, required amendments) undermine their delay case; family-status and domicile-straddle issues are pre-ratification fixable.",
+      "changed_mind": true,
+      "failure_prediction": "The Nov 30 income gate is narrowly missed (bank-statement verification or lease-cycle friction) and the motion lapses without floor revival, deferring the question to May 2027 with sunk costs and momentum lost."
+    },
+    {
+      "seat": "The Future Kid",
+      "vote": "NAY",
+      "reason": "The motion commits to permanent-abode surrender and relocation lock-in by January 2027 before the NYC job funnel (3–4 weeks old, untested) is exhausted, violating the future child's need for ruthlessly-enforced income stability and grandparents within reach.",
+      "changed_mind": false,
+      "failure_prediction": "Trace relocates and surrenders NYC housing, then discovers at month 9–12 that high-comp NYC opportunities rejected him as flight-risk, SoFl income barely sustains family, and re-anchoring to NYC is cost-prohibitive because the rental position was surrendered."
+    },
+    {
+      "seat": "The Season-Ticket Holder",
+      "vote": "NAY",
+      "reason": "Clause 5 (4–6 NYC trips, 90-day domicile cap) cannot resolve the core tension: the motion is tax arbitrage + reversibility that satisfy neither cleanly (Vanguard and Gatekeepers both concede the domicile straddle is audit-risky), and there is no evidence that this cadence sustains felt belonging for lifelong New Yorkers—the motion itself doubts it (\"methadone, not the drug\").",
+      "failure_prediction": "Trace stays in NYC through autumn, the Florida network window calcifies while NYC job search runs its full cycle, and by November 30 he lacks both a compelling Palm Beach entry point and a target-comp NYC offer—forcing either an unattractive desperation move or backward pivot without having tested either market's full edge.",
       "changed_mind": false
     },
     {
-      "seat": "The Hurricane Adjuster",
-      "vote": "NAY",
-      "reason": "The wind-mitigation amendment helps but does not change my base rate on total-loss risk over a 30-year hold.",
-      "changed_mind": false,
-      "failure_prediction": "A named storm causes a total or near-total loss within 15 years despite mitigation credits, and the \"savings\" evaporate in one claim."
-    },
-    {
-      "seat": "The Knicks Season-Ticket Holder",
-      "vote": "NAY",
-      "reason": "No amendment restores an eleven-season streak. I respect the process, I still oppose the outcome.",
-      "changed_mind": false,
-      "failure_prediction": "The ritual is never rebuilt elsewhere, and its absence is felt every April for the rest of Trace's life."
+      "seat": "The Stoic",
+      "vote": "AYE",
+      "reason": "The motion's pre-registered metrics, income gate, month-6 conditional exit, and deliberate peak-season stress-test (July 2027) structure a testable hypothesis that distinguishes external opportunity from internal escape, satisfying the Stoic requirement to reject escape-narratives and measure what is actually in control.",
+      "changed_mind": true,
+      "failure_prediction": ""
     },
     {
       "seat": "The Kelly Gambler",
+      "vote": "NAY",
+      "reason": "Motion A front-loads irreversible domicile lock-in (clause 4: surrender NYC permanent abode within 60 days) before the Nov 30 income gate is triggered on a 3-4-week-old job search (Ruling 1), creating binary outcome with no downside fallback; reversible lease is Kelly-sound, but surrendering NYC base is full-bankroll bet on unproven edge when fractional-Kelly trial (Oct-Nov scouting + Jan-March 2027 short sublet, ~$7-8K) gathers identical evidence without domicile risk.",
+      "changed_mind": false,
+      "failure_prediction": "Nov 30 income gate fails (no job, remote revenue stalls at $2-3K/month), month-6 exit exercised, Trace back in NYC domicile limbo with $18-36K sunk and weaker search position, when Motion B's fractional-Kelly trial would have proved the edge at 1/6th stake and zero domicile risk."
+    },
+    {
+      "seat": "The Remote-Work Realist",
       "vote": "AYE",
-      "reason": "The trial-period clause converts this from an all-in bet into a properly staked, reversible position. That is all I ever wanted.",
-      "changed_mind": true
+      "changed_mind": true,
+      "reason": "The Nov-30 gate forces three-month bank-statement proof before leasing, and the month-6 exit option hedges the temporary-success failure mode that kills automation-heavy solo sites; this conditional structure satisfies my charter's requirement for ground-truth revenue evidence."
     },
     {
       "seat": "The Loneliness Researcher",
       "vote": "NAY",
-      "reason": "A quarterly visit cadence is a real mitigation, but the underlying literature still predicts meaningful friendship-density decay that a visit schedule only partially offsets.",
-      "changed_mind": false,
-      "failure_prediction": "Within 3 years, close-friend count measurably declines despite the visit cadence, and the decline is treated as unavoidable rather than addressed."
+      "reason": "The motion's social-metric gate (≥8 recurring contacts by month-6) is testable but seasonally blind; temporary summer arrivals will inflate the July 2027 review, the exit valve won't trigger, and month-7 summer departure will strand Trace with a locked lease and atrophied NYC ties.",
+      "changed_mind": true,
+      "failure_prediction": "Month-6 metrics pass due to seasonal contact inflation; exit option remains untriggered; month-7 peak-summer departure strands Trace with locked lease and atrophied NYC ties."
     },
     {
-      "seat": "The Tax Optimizer",
-      "vote": "AYE",
-      "reason": "Even after the Sales Tax Arbitrageur's correction, the after-tax delta remains decisively positive.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Climate Realist",
-      "vote": "ABSTAIN",
-      "reason": "The mitigation amendment is a genuine improvement, but I do not have enough multi-decade insurability data to vote confidently either way.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Family Anchor",
-      "vote": "AYE",
-      "reason": "The guaranteed quarterly visit cadence, with my veto over scheduling, actually solves my real objection.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Career Momentum Seat",
-      "vote": "AYE",
-      "reason": "This is close enough to my preferred rival motion in substance that I am voting AYE on the amended primary.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Social Capital Auditor",
-      "vote": "ABSTAIN",
-      "reason": "The amendment does not name what specifically gets rebuilt versus lost, so I cannot in good conscience vote AYE, but the trial period keeps me from a hard NAY.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Weather Hedonist",
-      "vote": "AYE",
-      "reason": "Nothing in the debate changed my mood math.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Real Estate Skeptic",
-      "vote": "AYE",
-      "reason": "The amended motion no longer frames this around home equity, and the trial-period clause keeps optionality intact, which is all I ever asked for.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Insurance Underwriter",
+      "seat": "The Comp Recruiter",
       "vote": "NAY",
-      "reason": "A single policy structure does not offset a market-wide reinsurance retreat. My objection is structural, not particular to this property.",
+      "reason": "Clause 2(a)—a NYC-market-comp VC/tech-media hire in a labor market 1/20th New York's size and finance-ops skewed—has sub-25% placement odds, so the motion is really betting on 2(b) location-independent revenue without pre-move proof and without pricing the thin-market failure risk as a binding constraint.",
       "changed_mind": false,
-      "failure_prediction": "Premiums rise faster than modeled within 5 years regardless of mitigation credits, forcing a costly policy restructure or non-renewal."
+      "failure_prediction": "Motion clears the revenue gate by November, Trace moves and surrenders NYC housing, but by month 6 revenue stalls and the thin VC/media job market yields zero offers, making the exit option reputationally prohibitive and trapping Trace with sunk costs and no income model diversification."
     },
     {
-      "seat": "The Remote Work Advocate",
-      "vote": "AYE",
-      "reason": "The logistics audit removes my only real concern, which was an underbaked transition plan.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Nostalgia Seat",
+      "seat": "The Lease Lawyer",
       "vote": "NAY",
-      "reason": "I appreciate the visit-cadence amendment. I am voting my gut, and my gut says stay.",
-      "changed_mind": false,
-      "failure_prediction": "Trace quietly misses the specific, small, hard-to-name texture of home in ways no visit schedule replaces."
-    },
-    {
-      "seat": "The Health Span Actuary",
-      "vote": "AYE",
-      "reason": "The Storm Front's heat-index rebuttal is fair but does not erase the net healthspan gain from year-round outdoor access.",
+      "reason": "Clause 4's stabilization exception defers the critical housing-status determination to post-vote, creating a procedural trap; the motion conditions a major outcome on an unaudited fact and violates the Lease Lawyer's charter requirement that housing facts be on the table before ratification. A pre-move housing audit and legal opinion on sublet viability must precede the vote, not follow it.",
+      "failure_prediction": "The relocation proceeds, a rent-stabilized lease is discovered mid-move, an unanticipated floor vote erupts under time pressure, or the sublet offset proves negative, forcing retroactive amendment or forfeiture of the tax and legal plan's entire rationale.",
       "changed_mind": false
     },
     {
-      "seat": "The Dating Pool Statistician",
-      "vote": "ABSTAIN",
-      "reason": "Still no data strong enough to move me off the fence in either direction.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Sales Tax Arbitrageur",
-      "vote": "AYE",
-      "reason": "The Ledger Bloc's concession on the real number was exactly the correction I was asking for, and the corrected number still works.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Friend Group Custodian",
+      "seat": "The Runway CFO",
       "vote": "NAY",
-      "reason": "I still do not have a name-by-name accounting of who gets kept, and I am not voting AYE on an abstraction.",
-      "changed_mind": false,
-      "failure_prediction": "One or more specific, named friendships quietly lapse within two years without anyone noticing the moment it happened."
+      "reason": "Motion A frontloads $18.5K worst-case sunk cost (Oct–Nov scouting + 6-month lease + exit penalty) when Motion B's Jan–April 2027 trial tests the same hypothesis at similar cost but deferred by 3 months, preserving runway and gathering seasonal evidence—aligned with my charter's cash-above-all priority, especially when the job search is only 3-4 weeks old and does not yet justify capital-intensive acceleration.",
+      "failure_prediction": "Oct–Nov scouting trip burns $6–12K, the Nov 30 income gate is met (e.g., conditional job offer or marginal site revenue), move proceeds in Dec, Florida income underperforms month 3–4 due to post-holiday hiring trough or job-offer rescission, month-6 exit option is exercised in June, Trace has sunk $18.5K with depleted runway entering summer 2027 (historically weakest hiring season), and a 3-month deferred Motion B trial in Jan–April 2027 would have preserved cash and generated better seasonal evidence before commitment.",
+      "changed_mind": false
     },
     {
-      "seat": "The Humidity Skeptic",
+      "seat": "The SEO Strategist",
       "vote": "AYE",
-      "reason": "The trial period is precisely the mechanism I needed — I get to test a July before it becomes permanent.",
+      "reason": "The month-6 exit pre-registers measurement of ≥8 recurring local peer/professional contacts, making the directory-to-relationship conversion hypothesis testable before full lock-in, which transforms this from speculative geographic arbitrage to evidence-based deployment of the 779-business asset.",
       "changed_mind": true
     },
     {
-      "seat": "The Property Tax Refugee",
-      "vote": "AYE",
-      "reason": "Nothing changed for me; the capped, predictable bill remains a clear win.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Bar Exam / Licensing Seat",
-      "vote": "AYE",
-      "reason": "The 90-day logistics audit directly resolves my entire objection.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Air Conditioning Bill Payer",
+      "seat": "The Family-Office Scout",
       "vote": "NAY",
-      "reason": "Nobody amended the utility-cost line item. My objection stands exactly where it started.",
-      "changed_mind": false,
-      "failure_prediction": "Annual cooling costs come in meaningfully above the Ledger Bloc's model, quietly eroding a third of the projected tax savings."
+      "reason": "Clause 5's reversible domicile model directly conflicts with NY's 183-day statutory-residency test; maintaining a permanent NYC abode while attempting FL tax domicile forfeits the fiscal arbitrage that justifies the move, making the motion's economic case self-defeating—a fatal flaw my own faction conceded.",
+      "changed_mind": true,
+      "failure_prediction": "Trace relocates Jan–Feb 2027, then discovers via tax audit or E-ZPass records that the 90-day cap plus retained NYC lease violates NY residency law, forcing a mid-year choice between surrendering the lease (damaging NYC networks and timing) or forfeiting the tax save (eliminating the core economic justification for the move)."
     },
     {
-      "seat": "The Political Refugee",
-      "vote": "AYE",
-      "reason": "Nothing in the amendments changes my values calculus, which was already a support.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Second Amendment Seat",
-      "vote": "AYE",
-      "reason": "Unchanged position, unchanged reasoning.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Storm Shutter Installer",
-      "vote": "AYE",
-      "reason": "The wind-mitigation and elevation requirements are exactly the practical safeguards I was asking for.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Concierge Medicine Seat",
-      "vote": "AYE",
-      "reason": "The healthcare-continuity requirement in the logistics audit satisfies my only real condition.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Snowbird Parent Liaison",
-      "vote": "AYE",
-      "reason": "The visit-cadence amendment effectively delivers my preferred seasonal-alignment outcome inside the primary motion.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Equity-Comp Vesting Seat",
-      "vote": "AYE",
-      "reason": "The sequencing amendment is precisely what I required.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Commute Time Economist",
-      "vote": "AYE",
-      "reason": "Unchanged — the time-value math was never in dispute.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Gym Culture Seat",
-      "vote": "AYE",
-      "reason": "The 90-day logistics audit gives me room to line up a new training environment before the habit lapses.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Local News Junkie",
-      "vote": "AYE",
-      "reason": "The logistics audit's integration window covers exactly the civic on-ramp I wanted budgeted.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Time Zone Sync Seat",
-      "vote": "AYE",
-      "reason": "Nothing about the core time-zone math changed, and it was already decisive.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Estate Planning Attorney",
-      "vote": "AYE",
-      "reason": "The residency-day documentation requirement makes this a clean, defensible domicile change on paper.",
-      "changed_mind": false
-    },
-    {
-      "seat": "The Hurricane Evacuation Logistics Seat",
+      "seat": "The Snowbird Arbitrageur",
       "vote": "NAY",
-      "reason": "Inland and elevated helps, but the amendment does not name a specific evacuation plan, and I will not vote AYE on a plan that does not exist yet.",
+      "reason": "Motion A couples a 12-month FL lease to unproven revenue growth ($2.5-3K/month); despite clever month-6 exit timing (July peak summer), sunk costs from domicile changes and network investment will prevent rational exit-option use even if climate or income metrics fail.",
+      "changed_mind": true,
+      "failure_prediction": "Trace meets Nov 30 income gate with 3 months verified revenue, establishes FL domicile Dec 2026, faces worse-than-expected summer heat and remote revenue plateau at month-6 review, but rationalizes extending through full 12 months due to sunk domicile/network costs, forfeiting seasonal-arbitrage thesis and trapping himself if strong NYC opportunities emerge in months 7-12."
+    },
+    {
+      "seat": "The Actuary",
+      "vote": "NAY",
       "changed_mind": false,
-      "failure_prediction": "A mandatory evacuation order is issued at least once in the first five years, and no rehearsed plan exists when it happens."
+      "reason": "Clause 5's domicile straddle (maintain NYC network ties while claiming FL domicile) violates NY's 183-day statutory-residency test, creating an unpriced audit risk that could disallow the fiscal benefits the motion prices as its economic justification; additionally, the dual-path income gate (job OR site revenue) prices two outcomes as independent when both correlate with market fit in a thin Palm Beach tech market.",
+      "failure_prediction": "Trace relocates by Feb 2027 per clause 5, maintains 4–6 NYC trips/year to preserve network ties, then faces a NY state tax audit that disallows the FL domicile filing on the permanent-abode test; tax benefits are negated, back taxes + penalties + interest accrue for 12–24 months of litigation, and he remains stranded on a 12-month FL lease commitment with diverted cash flow."
     },
     {
-      "seat": "The Cost of Living Delta Seat",
+      "seat": "The Domicile Auditor",
       "vote": "AYE",
-      "reason": "Once the Ledger Bloc conceded the honest, corrected number, my audit function was satisfied.",
-      "changed_mind": true
-    },
-    {
-      "seat": "The Founder Network Seat",
-      "vote": "AYE",
-      "reason": "Close enough to my preferred rival motion that I am voting AYE on the amended primary rather than holding out.",
+      "reason": "The amended Motion A cleanly separates domicile (FL, 90-day contemporaneous day-count discipline, permanent-abode surrender) from network maintenance (4–6 NY trips inside the cap), making it audit-proof against New York's 183-day statutory-residency test; the Nov 30 income gate precedes lease commitment (Jan 31) with a binding lapse mechanism; the month-6 exit option (capped at one month rent) bounds sublet-offset tail risk; and the pre-trip gate forces partner/family-status clarity before scouting commitment.",
       "changed_mind": false
     },
     {
-      "seat": "The Old Friend Group Seat",
+      "seat": "The Bias Checker",
       "vote": "NAY",
-      "reason": "A visit schedule is not the same as being there, and I am not ready to concede that it is.",
-      "changed_mind": false,
-      "failure_prediction": "The specific, decades-old friend group's regular gathering slowly stops including Trace by default within a few years."
+      "reason": "The 779-business directory and target list were built before the decision, creating sunk-cost motivated cognition; Motion A's gates are strong but come after legal commitments (NYC abode surrender, FL domicile filing) are already made, ensuring the month-6 exit option will not be exercised if the Nov 30 income gate is narrowly missed, because psychological sunk costs will have trapped the decision by then.",
+      "failure_prediction": "At Nov 30, Trace reaches ~$4.5K/month (close to the $5K gate) or a near-miss job offer, the lapse condition creates pressure to re-litigate the threshold as \"90% of target is reasonable progress,\" and the motion stays in place via floor re-vote, converting the trial into permanent relocation despite failing its own criteria.",
+      "changed_mind": false
     },
     {
-      "seat": "The Therapist Continuity Seat",
+      "seat": "The Serendipity Maximalist",
+      "vote": "NAY",
+      "reason": "The Vanguard's reversibility framing (12-month lease + month-6 exit) is stronger than I initially credited, but Motion A's peak-season-only sampling (scouting Oct-Nov 2026, move summer 2027, trial ends Jan 2028) generates false positives, and clause 4's domicile lock makes reversal punitive rather than low-cost—the real binding constraint is that off-season collision density cannot be measured until September 2028, by which time the exit window has closed.",
+      "changed_mind": false,
+      "failure_prediction": "Peak-season-only sampling ends with a false-positive exit decision in January 2028, but September 2028's off-season collision deficit (<40% of NYC's baseline) arrives too late; domicile reversal then costs $20K+ and 18 months of network rebuild, cementing the supposedly reversible move as a permanent career gap."
+    },
+    {
+      "seat": "The Burn-Rate Ascetic",
       "vote": "AYE",
-      "reason": "The documented telehealth bridge requirement in the logistics audit is exactly the continuity guarantee I needed in writing.",
+      "changed_mind": true,
+      "reason": "The November 30 income gate forces proof-of-concept before move, reversibility via month-6 exit and lapse conditions bounds sunk cost, and FL's lower costs extend runway—the core optimization my charter requires; the gate + domicile trap structure mitigates my concern that A is too soft on cost targets.",
+      "failure_prediction": "N/A—voting AYE; no failure mode predicted. The gate and reversibility architecture sufficiently de-risk the move for ratification."
+    },
+    {
+      "seat": "The Job-Search Coach",
+      "vote": "NAY",
+      "reason": "The November 30 gate does force convergence by hard deadline, which aligns with my search-focus charter; however, the motion's allowance for parallel NYC+FL track through November introduces precisely the relocation ambiguity that research shows suppresses offer rates in both markets.",
+      "changed_mind": true,
+      "failure_prediction": "Trace treats both funnels as equal priority through November, effort splits and interview conversion drops in both markets, and by November 30 neither gate is met (FL income unproven, NYC offer absent, closure memo incomplete), requiring another floor vote in January after both markets have cooled."
+    },
+    {
+      "seat": "The August Witness",
+      "vote": "AYE",
+      "reason": "The amended motion now embeds the binding summer-season stress-test I demanded (Clause 1(c), month-6 review landing deliberately in July 2027 hurricane season) with mandatory insurance prep (Clause 6), curing the original peak-season sampling bias that was my core objection.",
+      "changed_mind": true,
+      "failure_prediction": "The income gate fails to trigger by November 30, 2026, the move never executes, and the binding summer stress-test is never run—leaving August's physical and fiscal risks permanently untested and the decision trapped in expensive scouting-trip analysis rather than real-world evidence."
+    },
+    {
+      "seat": "The Identity Therapist",
+      "vote": "AYE",
+      "reason": "The motion's scouting-trip pre-requirements (written partner/family/domicile status), income gate, and month-6 exit option create a structured trial that forces identity-coherence questions before permanent commitment and distinguishes authentic reinvention from exhaustion-driven escape, preserving narrative agency.",
       "changed_mind": true
+    },
+    {
+      "seat": "The Social Demographer",
+      "vote": "AYE",
+      "reason": "The pre-trip family-status gate (clause 3) operationalizes my faction's conceded position that a mandatory question—not an indefinite veto—is the proper lever for evaluating my demographic concerns about partnership formation post-35.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Founder Who Never Moved",
+      "vote": "AYE",
+      "reason": "Motion A's hard November 30 lapse gate and month-6 exit option enable the 'decide fast, adjust later' principle; parallel NYC/FL tracks ensure both funnels run simultaneously, and 8 weeks of accelerated FL engagement momentum justify front-loaded lease commitment.",
+      "changed_mind": true,
+      "failure_prediction": "If target-comp NYC offers arrive in late November with firm Jan-Feb start dates, Trace will break the newly-signed FL lease immediately to accept, incurring reputational friction in both markets and negating Motion A's acceleration advantage."
+    },
+    {
+      "seat": "The Optionality Trader",
+      "vote": "NAY",
+      "reason": "Clause 4's 60-day domicile filing commits to FL before trial metrics complete; the unwind cost (domicile un-filing, NY re-entry, audit exposure) exceeds the small-premium reversibility required by my charter.",
+      "failure_prediction": "Exercising the month-6 lease exit leaves Trace as a filed FL resident with no FL housing, requiring urgent domicile-filing reversal mid-trial, exposing the move as premature and generating tax audit exposure the motion did not price.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Deep-Work Hermit",
+      "vote": "NAY",
+      "reason": "The motion's November 30 income gate depends primarily on landing a South Florida job within 4 months of a 3-4-week-old search, while clauses 4-5's rigorous domicile-compliance tracking adds operational overhead that consumes maker bandwidth and conflicts with the charter of uninterrupted deep work—safer to exhaust NYC first, then re-propose with cleaner evidence and lighter compliance burden.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Content Flywheel",
+      "vote": "AYE",
+      "reason": "The motion's Nov 30 income gate controls execution risk, the month-6 summer trial (July 2027 review) addresses peak-season sampling bias per Ruling 1, the scouting trip generates immediate content regardless, and the directory-seeded relocation narrative is the audience-growth beat I'm chartered to own—staying put yields no new beat.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Family Elder",
+      "vote": "AYE",
+      "reason": "Clause 3's mandatory pre-trip disclosure of family status and parent-proximity plan forces verification of my foundational assumption before any commitment, ensuring my veto is either evidence-based or dissolved—procedurally sound rather than blocking from unverified premises.",
+      "changed_mind": true,
+      "failure_prediction": "Clause 3's family-status disclosure is waived; Trace reaches the scouting trip without resolving whether aging parents are in NYC, signs the lease during October peak-season seduction, and discovers mid-year-one that emergency flights plus isolation during his parents' most vulnerable decade outweigh the income arbitrage."
+    },
+    {
+      "seat": "The Triage Nurse",
+      "vote": "NAY",
+      "reason": "Healthcare access (specialist density, ER wait times, referral latency) is unmeasured in Motion A's pre-registered trial metrics; Clause 6 prices insurance cost but not access constraints, leaving a material life-infrastructure variable unpriced despite the month-6 exit option.",
+      "changed_mind": false,
+      "failure_prediction": "Trace discovers unexpected 6-12 month specialist waits and 90+ minute ER holds post-move during months 2-4, finds healthcare access is not a pre-registered exit metric, and must either absorb penalty-full exit costs or accept degraded health management for the remainder of the lease."
+    },
+    {
+      "seat": "The Political-Risk Analyst",
+      "vote": "AYE",
+      "reason": "Motion A's conditional gate architecture (Nov 30 income verification, month-6 lease exit, lapse clause) enforces policy predictability; the motion explicitly gates domicile-audit risk in clause 4 and the strongest counterargument (property-cost catastrophe) does not apply to a renter-decider.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Golf-Course Rainmaker",
+      "vote": "AYE",
+      "reason": "The November 30 income gate forces a testable hypothesis about access; the scouting trip's ≥10 documented peer/social contacts and month-6 retention metric serve as measurable proxies for whether doors open without capital or club membership; the month-6 exit option preserves reversibility if metrics fail.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Minimalist Mover",
+      "vote": "AYE",
+      "reason": "Motion A's month-6 exit option + November 30 income gate + October–November scouting-trip evidence structure makes relocation genuinely reversible (~$3–5K actual risk if it fails) rather than the psychological irreversibility the anxiety industry sells, which is exactly the right-sizing I vote for.",
+      "changed_mind": false,
+      "failure_prediction": "Income gate passes on unverified $4–5K/month remote-revenue assumption; move executes January 2027; actual earnings plateau below monthly living cost by April–May, forcing choice between breaking the exit option early under social/income pressure or restarting the NYC search mid-lease under worse negotiating terms."
+    },
+    {
+      "seat": "The Pre-Mortem Facilitator",
+      "vote": "AYE",
+      "reason": "The amended motion's month-6 exit option with pre-registered metrics and Nov 30 income gate with bank-statement proof create measurable retreat triggers that bound the failure-mode window (isolation, summer misery, income decay in months 6-12) to specific checkpoints, satisfying the pre-mortem test.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Geographic-Cure Skeptic",
+      "vote": "AYE",
+      "reason": "Motion A's reversible lease, November 30 hard-gated income test (job or verified revenue), and scouting-trip-plus-parallel-funnel instrumentation transform this from geographic-cure anesthesia into a tested-early option-preserving framework, and RULING 1 (3-4-week search) removes the exhaustion-driven-escape narrative my charter warned against.",
+      "changed_mind": true,
+      "failure_prediction": "If the Nov 30 revenue gate (clause 2b) succeeds on location-independent income while FL employers never hire him, the clause-5 domicile straddle invites a multi-year NY tax audit, and the month-6 exit option goes psychologically unused because sunk costs ($6-8K) create lock-in—leaving him in Florida with an unresolved job search, worsened tax position, and the exact anesthesia-without-cure pattern the motion was designed to prevent."
     }
   ],
   "tally": {
-    "AYE": 28,
-    "NAY": 9,
-    "ABSTAIN": 3
+    "AYE": 17,
+    "NAY": 17,
+    "ABSTAIN": 6
   }
 }
