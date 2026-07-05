@@ -1,0 +1,15 @@
+# deps
+node_modules/
+
+# build
+.next/
+out/
+
+# misc
+.DS_Store
+*.log
+npm-debug.log*
+.env
+.env.local
+*.pem
+.vercel

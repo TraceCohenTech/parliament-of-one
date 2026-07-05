@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background-color: #0A0B0D;
+  color: #F2ECE0;
+}
+
+::selection {
+  background: #4FB3C9;
+  color: #0A0B0D;
+}
+
+.seal {
+  width: 92px;
+  height: 92px;
+  border-radius: 9999px;
+  border: 2px solid #F2ECE0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-8deg);
+  position: relative;
+}
+.seal::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(242,236,224,0.5);
+  border-radius: 9999px;
+}
+.seal-text {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1.4;
+}
