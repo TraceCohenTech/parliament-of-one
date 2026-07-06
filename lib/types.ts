@@ -46,8 +46,11 @@ export type RollCallEntry = {
 };
 
 export type Session = {
+  slug?: string;
+  subtitle?: string;
   question: string;
   decider: string;
+  decider_public?: string;
   date: string;
   motion: { primary: string; rivals: string[]; assumptions: string[] };
   seats: Seat[];

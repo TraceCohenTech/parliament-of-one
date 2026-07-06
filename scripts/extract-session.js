@@ -1,10 +1,17 @@
 #!/usr/bin/env node
 // Convert a Parliament of One workflow output file (+ journal for seat charters)
-// into the site's data/session.json format.
-// Usage: node scripts/extract-session.js <workflow-output.json> <journal.jsonl> <question> <date> [out.json]
+// into a data/sessions/<slug>.json file the site can render.
+// Usage: node scripts/extract-session.js <workflow-output.json> <journal.jsonl> <question> <date> <slug> [decider_public] [out.json]
 const fs = require('fs');
+const path = require('path');
 
-const [outputFile, journalFile, question, date, outPath] = process.argv.slice(2);
+const [outputFile, journalFile, question, date, slug, deciderPublicArg, outPathArg] = process.argv.slice(2);
+if (!slug) {
+  console.error('Usage: node scripts/extract-session.js <workflow-output.json> <journal.jsonl> <question> <date> <slug> [decider_public] [out.json]');
+  process.exit(1);
+}
+const deciderPublic = deciderPublicArg || 'Anonymous decider';
+const outPath = outPathArg || path.join('data', 'sessions', `${slug}.json`);
 const o = JSON.parse(fs.readFileSync(outputFile, 'utf8'));
 const r = o.result;
 if (!r || !r.votes) { console.error('No result in output file'); process.exit(1); }
@@ -22,13 +29,16 @@ try {
   }
 } catch (e) { console.error('journal parse warning:', e.message); }
 
+// r.seats may be an array of names (original run) or full charter objects (generic runs).
+const seatNames = r.seats.map(s => (typeof s === 'string' ? s : s.name));
+r.seats.forEach(s => { if (typeof s === 'object' && s.name && !charters[s.name]) charters[s.name] = s; });
 const voteBySeat = Object.fromEntries(r.votes.map(v => [v.seat, v]));
-const seats = r.seats.map(name => {
+const seats = seatNames.map(name => {
   const c = charters[name] || {};
   return { name, values: c.values, epistemology: c.epistemology, stake: c.stake, disposition_hint: c.disposition_hint };
 });
 // Seats with no recorded vote are marked ABSTAIN (absent from roll call).
-const votes = r.seats.map(name => voteBySeat[name] || {
+const votes = seatNames.map(name => voteBySeat[name] || {
   seat: name, vote: 'ABSTAIN', reason: 'Absent for the roll call.', changed_mind: false
 });
 const tally = {
@@ -38,12 +48,12 @@ const tally = {
 };
 
 const session = {
-  question, decider: 'Trace Cohen', date,
+  slug, question, decider: 'Trace Cohen', decider_public: deciderPublic, date,
   motion: r.motion, seats, openings: r.openings, factions: r.factions,
   disputed_facts: r.disputed_facts, fact_check: r.fact_check ? String(r.fact_check) : null,
   rebuttals: r.rebuttals, amendments: r.amendments.map(a => ({ faction: a.faction, amendment: String(a.amendment) })),
   final: r.final, votes, tally,
 };
-const dest = outPath || 'data/session.json';
-fs.writeFileSync(dest, JSON.stringify(session, null, 2));
-console.log(`Wrote ${dest}: ${seats.length} seats, ${votes.length} votes, tally AYE ${tally.AYE} / NAY ${tally.NAY} / ABSTAIN ${tally.ABSTAIN}, charters matched: ${Object.keys(charters).length}`);
+fs.mkdirSync(path.dirname(outPath), { recursive: true });
+fs.writeFileSync(outPath, JSON.stringify(session, null, 2));
+console.log(`Wrote ${outPath}: ${seats.length} seats, ${votes.length} votes, tally AYE ${tally.AYE} / NAY ${tally.NAY} / ABSTAIN ${tally.ABSTAIN}, charters matched: ${Object.keys(charters).length}`);

@@ -14,7 +14,9 @@ motion, and finally hold a full roll-call vote. Every argument that falls in cro
 discarded, not softened. The result is an auditable transcript: who argued what, what survived, and
 who changed their mind and why.
 
-This repository is the public showcase site — a static Next.js app that renders one full session.
+This repository is the public product site — a static Next.js app with a gallery of published
+sessions, per-session record pages at `/s/<slug>`, and an [Ask the Parliament](#ask-the-parliament)
+request flow.
 
 ## Why 40 locked minds beat one balanced answer
 
@@ -81,12 +83,52 @@ npm run build
 The site is configured with `output: 'export'` in `next.config.js` — it is 100% static, with no
 API routes, server actions, or middleware. It can be hosted from any static file host.
 
+## Multi-session structure
+
+Sessions live in `data/sessions/<slug>.json` — one file per session. At build time,
+`lib/sessions.ts` reads the whole directory with `fs.readdirSync` (build-time only; the site is a
+static export with no server), sorts newest-first, and:
+
+- the **homepage** renders a gallery card per session (question, date, mini hemicycle, tally,
+  CARRIED / DEFEATED / HUNG verdict badge);
+- **`app/s/[slug]/page.tsx`** uses `generateStaticParams` to emit one full record page per
+  session file. Drop a new valid JSON file into `data/sessions/` and rebuild — that's the whole
+  publish step.
+
+**Privacy invariant:** the JSON keeps a private `decider` field for provenance, but the site only
+ever renders `decider_public` (falling back to `"Anonymous decider"`). Never wire `decider` into a
+component.
+
+## Ask the Parliament
+
+The `/ask` page is a static form with no backend: submitting builds a prefilled GitHub issue URL
+(`issues/new?title=...&body=...`) containing the question, optional context, and chamber size
+(24 or 40 seats). Requests use the
+[session-request issue template](.github/ISSUE_TEMPLATE/session-request.md). Accepted requests are
+run by the AI orchestrator (below) and published to the gallery with an anonymized decider label.
+
+## Run your own parliament
+
+The deliberation itself is a multi-agent AI workflow that executes the seven phases below
+(intake → casting → openings → factions → cross-examination → amendments → vote), writing each
+phase's output to a journal. To publish a finished run to this site:
+
+```bash
+node scripts/extract-session.js <workflow-output.json> <journal.jsonl> \
+  "Should I take the job?" 2026-07-06 take-the-job "An anonymous engineer"
+# -> writes data/sessions/take-the-job.json
+npm run build
+```
+
+`scripts/extract-session.js` converts a workflow output file (plus the journal, for seat charters)
+into the site's session schema, marks seats absent from the roll call as ABSTAIN, and recomputes
+the tally. `scripts/gen-session.js` is a reference generator that demonstrates producing a fully
+internally-consistent session file (and the invariant checks) from scratch.
+
 ## The session data contract
 
-All session content is loaded from a single file: `data/session.json`. Components read **only**
-from this file — there is no hardcoded session content anywhere except the conceptual "How it
-works" and About page copy. To generate your own session, produce a JSON file matching the
-following TypeScript shape (see `lib/types.ts`):
+Each `data/sessions/<slug>.json` file matches the following TypeScript shape (see
+`lib/types.ts`):
 
 ```ts
 export type Vote = 'AYE' | 'NAY' | 'ABSTAIN';
@@ -137,8 +179,11 @@ export type RollCallEntry = {
 };
 
 export type Session = {
+  slug?: string;            // URL slug; falls back to the filename
+  subtitle?: string;        // optional short display subtitle
   question: string;
-  decider: string;
+  decider: string;          // PRIVATE provenance field — never rendered
+  decider_public?: string;  // display-safe decider label; UI falls back to "Anonymous decider"
   date: string;
   motion: { primary: string; rivals: string[]; assumptions: string[] };
   seats: Seat[];
@@ -158,7 +203,8 @@ export type Session = {
 `votes[i].seat` and `openings[i].seat` matches a `seats[i].name` exactly once, and
 `tally.AYE + tally.NAY + tally.ABSTAIN` equals the total number of votes. The bundled
 `scripts/gen-session.js` script demonstrates generating a session file and validating these
-invariants programmatically before writing it.
+invariants programmatically before writing it. Chamber sizes of 24 or 40 seats are both supported
+by the renderer.
 
 ## Stack
 

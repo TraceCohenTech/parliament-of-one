@@ -8,11 +8,11 @@ export default function NavBar() {
           Parliament of One
         </Link>
         <nav className="flex items-center gap-6 text-paper/70">
-          <Link href="/" className="hover:text-wire transition-colors">
-            Chamber
+          <Link href="/#sessions" className="hover:text-wire transition-colors">
+            Sessions
           </Link>
-          <Link href="/record" className="hover:text-wire transition-colors">
-            Record
+          <Link href="/ask" className="hover:text-wire transition-colors">
+            Ask
           </Link>
           <Link href="/about" className="hover:text-wire transition-colors">
             About

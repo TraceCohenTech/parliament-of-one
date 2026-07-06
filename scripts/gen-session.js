@@ -1,4 +1,4 @@
-// Generates data/session.json with guaranteed internal consistency.
+// Generates data/sessions/<slug>.json with guaranteed internal consistency.
 const fs = require('fs');
 const path = require('path');
 
@@ -268,8 +268,10 @@ const tally = { AYE: 0, NAY: 0, ABSTAIN: 0 };
 votes.forEach(v => { tally[v.vote]++; });
 
 const session = {
+  slug: 'florida',
   question: 'Should I move to Florida?',
   decider: 'Trace Cohen',
+  decider_public: 'A mid-career tech/VC operator in NYC',
   date: '2026-07-04',
   motion: {
     primary: 'Trace relocates primary domicile from New York to an inland, non-flood-zone parcel in Florida within the next 12 months.',
@@ -304,7 +306,8 @@ const session = {
   tally,
 };
 
-const outPath = path.join(__dirname, '..', 'data', 'session.json');
+const outPath = path.join(__dirname, '..', 'data', 'sessions', `${session.slug}.json`);
+fs.mkdirSync(path.dirname(outPath), { recursive: true });
 fs.writeFileSync(outPath, JSON.stringify(session, null, 2));
 
 // Consistency checks

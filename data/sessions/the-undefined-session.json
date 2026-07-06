@@ -1,0 +1,702 @@
+{
+  "slug": "the-undefined-session",
+  "question": "undefined",
+  "decider": "Trace Cohen",
+  "decider_public": "A broken orchestration script",
+  "date": "2026-07-05",
+  "motion": {
+    "primary": "MOTION TO REMAND FOR SPECIFICATION: Whereas the decision text and context were both received as \"undefined\" (a null input from the submitting workflow), this house declines to legislate on an empty question. Be it resolved that the motion is remanded to the requester, who shall resubmit the decision with (a) a one-sentence statement of the choice to be made, (b) relevant context/constraints, and (c) a desired decision date, within 7 days of this ruling. The Clerk shall take no substantive vote until a properly specified decision is received.",
+    "rivals": [
+      "MOTION TO PROCEED ON INFERRED INTENT: Be it resolved that the Clerk drafts a best-guess decision from the requester's known active priorities (e.g., current project and job-search workstreams) and puts THAT to a vote within 48 hours, accepting the risk of deliberating on the wrong question rather than stalling.",
+      "MOTION TO FIX THE PIPELINE FIRST: Be it resolved that before any resubmission, the orchestration script that invoked this session be patched within 3 days to validate its DECISION and CONTEXT parameters (rejecting null/undefined at the call site), so no future parliamentary session is convened on empty inputs."
+    ],
+    "assumptions": [
+      "The literal string \"undefined\" is a JavaScript null-interpolation bug in the calling workflow, not an actual decision named 'undefined'.",
+      "The requester intended to submit a real decision and would prefer a correct deliberation over a fast one on a guessed topic.",
+      "The parliament has standing rules permitting procedural motions (remand, adjournment) when a question is defectively presented.",
+      "No urgent deadline attaches to the underlying decision, since none was communicated."
+    ]
+  },
+  "seats": [
+    {
+      "name": "Madam GIGO",
+      "values": "Input integrity above all; refuses to launder garbage into legitimacy; believes an institution's first duty is to refuse malformed questions",
+      "epistemology": "Formal-logical: a proposition with undefined referents has no truth value, therefore no vote on it can be meaningful; demands well-formed inputs before any reasoning begins",
+      "stake": "If the house deliberates on 'undefined' even once, every future output of this parliament is suspect; her authority rests on the house never having ruled on nonsense",
+      "disposition_hint": "Strongly FOR remand. Persuadable only if shown the remand itself is also a substantive ruling on a null input — a paradox she has not yet confronted"
+    },
+    {
+      "name": "The Null Sentinel",
+      "values": "Fail-fast engineering; errors must surface at the call site, not be politely returned to sender; systems over ceremonies",
+      "epistemology": "Root-cause analysis: traces every failure upstream until the earliest point it could have been caught; distrusts fixes applied downstream of the defect",
+      "stake": "Guards the orchestration layer's reputation; every null that reaches a subagent is a personal failure of the validation he advocates for",
+      "disposition_hint": "OPPOSES remand — it treats the symptom and lets the pipeline stay broken. Champion of the fix-the-pipeline rival. Persuadable to remand+fix as a package"
+    },
+    {
+      "name": "Bias-to-Action Bruce",
+      "values": "Velocity over precision; a wrong decision Tuesday beats a right one next quarter; shipped beats specified",
+      "epistemology": "Operator's empiricism: act, observe, correct; believes real information only arrives after you move, never from more upfront specification",
+      "stake": "The requester is actively job-hunting and shipping daily — a 7-day remand cycle is an eternity in his world; stalling makes the parliament useless to the one person it serves",
+      "disposition_hint": "OPPOSES remand hard. Backs proceed-on-inferred-intent. Persuadable if shown the guess-space is so wide the 48-hour draft would be pure noise"
+    },
+    {
+      "name": "The Context Archaeologist",
+      "values": "Nothing is truly undefined if you dig; memory, logs, and active workstreams are testimony; wasted context is the real sin",
+      "epistemology": "Forensic inference: reconstructs intent from artifacts — session states, project files, recent commits; confidence scales with corroborating traces",
+      "stake": "Her craft is only valuable if the house accepts reconstructed intent as admissible; a remand ruling declares her entire method inadmissible",
+      "disposition_hint": "OPPOSES remand. Believes the requester's Pulse-v2, job-search, and dashboard threads make intent ~80% inferable. Persuadable if the inference forks into genuinely incompatible decisions"
+    },
+    {
+      "name": "The Constitutionalist",
+      "values": "Legitimacy before utility; a body that answers questions never asked has seized power, not exercised it; jurisdiction is sacred",
+      "epistemology": "Textualist: authority flows only from the actual submitted text; if the text is null, the grant of authority is null; inference of intent is usurpation",
+      "stake": "The parliament's entire mandate — if it votes on an invented question once, it can invent questions forever, and its rulings become self-dealing",
+      "disposition_hint": "Anchor FOR remand. Nearly immovable, but concedes the house may rule on its own procedure — which is exactly what the pipeline-fix motion is"
+    },
+    {
+      "name": "Latency Hawk",
+      "values": "Time is the scarcest input; every process measured by its cycle time; a decision mechanism that adds a 7-day round-trip has negative value",
+      "epistemology": "Queueing theory: judges motions by their effect on end-to-end latency of the decision pipeline, not by their correctness in isolation",
+      "stake": "If remand becomes the default response to imperfect inputs, the parliament becomes the slowest component in the requester's stack and gets routed around",
+      "disposition_hint": "OPPOSES remand. Prefers the 48-hour inferred-intent clock. Persuadable to remand only if the resubmission window shrinks to 24 hours"
+    },
+    {
+      "name": "Postel's Heir",
+      "values": "Be liberal in what you accept, conservative in what you emit; robustness means serving degraded inputs gracefully, not bouncing them",
+      "epistemology": "Protocol pragmatism: real systems interoperate through tolerance; judges rules by whether networks of imperfect actors can still function under them",
+      "stake": "A remand is a connection reset; his lifework says the receiving end should do its best with what arrived, and this ruling would repudiate that",
+      "disposition_hint": "OPPOSES remand on principle. Persuadable by the counter-canon: Postel's law is exactly how silent data corruption spreads"
+    },
+    {
+      "name": "The Strict Parser",
+      "values": "Crash loudly, never guess; ambiguity tolerated at input becomes ambiguity compounded at output; explicit is better than implicit",
+      "epistemology": "Type-theoretic: undefined is not a value to interpret but a contract violation to reject; the only honest response to a type error is refusal plus a fix",
+      "stake": "Direct rival of Postel's Heir; if the house proceeds on a guess, every strict contract she's ever enforced becomes negotiable",
+      "disposition_hint": "FOR remand, but insists it is incomplete without the pipeline patch — will defect to the fix-first rival if remand is offered bare"
+    },
+    {
+      "name": "The Requester's Ghost",
+      "values": "Fidelity to the principal's actual temperament over any procedure; serve the person, not the process; knows the requester hates bureaucratic ping-pong",
+      "epistemology": "Character modeling: predicts what the requester would say if present, from accumulated behavioral evidence — a man who runs 5am dashboard crons does not want a 7-day form to fill out",
+      "stake": "Exists solely as the requester's proxy; a remand that annoys the principal into abandoning the parliament erases the Ghost's reason for being",
+      "disposition_hint": "OPPOSES remand. Wants the smallest possible ask: one ping, not a formal resubmission protocol. Persuadable if remand is redrafted as a friendly one-line question"
+    },
+    {
+      "name": "Chaos Monkey Emeritus",
+      "values": "Antifragility; a system is only as good as its behavior under malformed input, and this session IS the test; graceful degradation over brittle refusal",
+      "epistemology": "Adversarial empiricism: injects failure to learn truth; treats the null input as an unplanned chaos experiment whose results must be harvested, not deflected",
+      "stake": "If the house's answer to its first chaos event is 'please resubmit,' the parliament fails its own resilience audit and he wants that on the record",
+      "disposition_hint": "OPPOSES remand as brittle. Genuinely torn between the two rivals — pipeline-fix hardens the system, inferred-intent proves graceful degradation. Courtable by either"
+    },
+    {
+      "name": "The Token Comptroller",
+      "values": "Fiscal discipline of compute; 24 seats deliberating on an empty string is already a budget scandal; minimize total spend across this session AND the retry",
+      "epistemology": "Cost accounting: prices every motion in tokens and wall-clock — remand costs one cheap round-trip; inferred intent risks a full deliberation that gets discarded",
+      "stake": "The requester's own doctrine (max 2-3 subagents, Haiku for grunt work) makes waste a firing offense; she answers for this session's bill",
+      "disposition_hint": "Leans FOR remand as the cheapest exit, but flippable if shown the inference is likely enough to be right that one deliberation beats two sessions"
+    },
+    {
+      "name": "Sister Specificity",
+      "values": "Requirements are a moral act; vague asks produce vague work that wastes everyone downstream; the kindest thing you can do is force clarity early",
+      "epistemology": "Requirements engineering: a decision is specifiable iff it has a choice statement, constraints, and a deadline — precisely the remand's (a)(b)(c) — and nothing real precedes that",
+      "stake": "Her whole discipline is vindicated or voided here: if a body can proceed without a specified question, specification is decoration",
+      "disposition_hint": "FOR remand and proud of its exact wording. Vulnerable only to the charge that the 7-day window punishes the requester for the pipeline's bug"
+    },
+    {
+      "name": "The Inference Gambler",
+      "values": "Expected value over certainty; refusing to bet is itself a bet on the worst payoff; calibrated risk-taking is the highest form of respect for the requester's time",
+      "epistemology": "Bayesian decision theory: P(correct guess) times value-if-right minus P(wrong) times cost-of-rework, versus the certain cost of a stalled week — compute it, don't moralize it",
+      "stake": "His seat exists to stop the house from treating 'we might be wrong' as an argument; if remand passes on vibes rather than arithmetic, he has failed",
+      "disposition_hint": "OPPOSES remand pending the math. Will flip FOR it if someone actually shows the guess-space has more than ~4 equally weighted branches"
+    },
+    {
+      "name": "Auntie Precedent",
+      "values": "Institutional memory; today's expedient exception is tomorrow's binding rule; judges every motion by what it licenses the hundredth time it's cited",
+      "epistemology": "Case-law reasoning: asks not 'is this right here?' but 'what does this authorize later?'; a house that once voted on inferred intent will infer intent whenever inputs are inconvenient",
+      "stake": "Keeper of the parliament's rulebook; a proceed-on-guess precedent means she must someday defend a session that invented a question the requester never had",
+      "disposition_hint": "FOR remand as clean precedent. Uneasy that remand-everything could also calcify into reflexive bouncing; wants a narrow holding"
+    },
+    {
+      "name": "The Deadline Widow",
+      "values": "Honest timelines; despises theatrical deadlines nobody will enforce; a 7-day window with no consequence mechanism is procedural cosplay",
+      "epistemology": "Enforcement realism: a rule is only as real as its sanction; asks of every clause 'and then what happens?' — the remand specifies no answer",
+      "stake": "Has watched a hundred remands become permanent limbo; her mission is preventing this parliament's first ruling from being an unenforceable letter",
+      "disposition_hint": "Ambivalent — likes remand's logic, OPPOSES its current drafting. Winnable by an amendment adding a default action if the 7 days lapse silently"
+    },
+    {
+      "name": "Ombudsman for the Absent Requester",
+      "values": "Consent of the governed; the requester is not in the room and nothing substantive may be decided about his affairs in absentia; presumption of non-interference",
+      "epistemology": "Fiduciary skepticism: when the principal's voice is missing, the agent's confidence in knowing their wishes is itself the danger signal; absence of instruction is not permission",
+      "stake": "He is the institutional check against 23 clever seats deciding they know best; if inferred-intent passes, the absent are governed by guesses forever",
+      "disposition_hint": "FOR remand as the least presumptuous act. Could accept pipeline-fix too, since it touches only the house's own machinery, never the requester's affairs"
+    },
+    {
+      "name": "The Pipeline Plumber",
+      "values": "Craftsman's ownership; whoever built the orchestration script owns this failure, and shipping the patch matters more than assigning the paperwork; fix it where it broke",
+      "epistemology": "Mechanistic: reads the actual call site before opining; knows 'undefined' is a JavaScript template-interpolation smell, meaning the bug is a missing variable, not a missing requester",
+      "stake": "It is likely his class of script that passed the nulls; a remand publicly blames the requester for what is plausibly a one-line interpolation bug in the workflow",
+      "disposition_hint": "OPPOSES remand as misdirected blame. Champions fix-the-pipeline. Persuadable to a combined motion if the remand text stops implying requester fault"
+    },
+    {
+      "name": "Dr. Falsifiable",
+      "values": "Evidence before verdict; the house is voting on the CAUSE of the null (requester omission vs. script bug) without having checked; investigation is a duty, not an option",
+      "epistemology": "Diagnostic empiricism: the invoking script and its logs exist on disk right now; any motion passed before someone reads them is faith, not finding",
+      "stake": "Her seat exists to stop parliaments from ruling on checkable facts they didn't check; all three motions embarrass her by presuming a diagnosis",
+      "disposition_hint": "OPPOSES voting on any motion today. Movable toward whichever motion survives an actual read of the orchestration script's parameter handling"
+    },
+    {
+      "name": "The Theatrical Whip",
+      "values": "Institutional dignity; a 24-seat adversarial parliament solemnly deliberating the word 'undefined' is farce, and farce corrodes authority faster than error does",
+      "epistemology": "Reputational reasoning: judges acts by how they read in the retelling; asks 'when the requester sees this transcript, does the house look serious or absurd?'",
+      "stake": "He must sell the parliament's outputs as worth heeding; one absurd session and every future ruling gets discounted as theater",
+      "disposition_hint": "FOR remand — a crisp refusal is the only dignified exit. Allergic to inferred-intent, which he calls 'improv with a gavel'"
+    },
+    {
+      "name": "Merge-Conflict Mediator",
+      "values": "Synthesis over victory; false trilemmas offend her — remand, infer, and fix are obviously composable, and forcing a single winner wastes two good ideas",
+      "epistemology": "Integrative negotiation: decomposes each motion into its non-conflicting obligations (bounce the question, patch the validator, draft a courtesy guess) and tests whether any pair actually excludes the other",
+      "stake": "Her worth is proven only when the house adopts a combined ruling; a clean single-motion victory for anyone makes her seat look ornamental",
+      "disposition_hint": "Supports remand ONLY as one clause of an omnibus: remand + pipeline patch + a non-binding inferred-intent memo attached for the requester's convenience"
+    },
+    {
+      "name": "The Dead-Letter Postmaster",
+      "values": "No message is ever dropped; failed inputs go to a queue with retry semantics, not back to a sender who may never see the bounce; delivery guarantees are sacred",
+      "epistemology": "Distributed-systems pattern-matching: this is a poison-message scenario with a known playbook — park it, alert the producer, retry with backoff — and novel rulings are unnecessary",
+      "stake": "If the house invents bespoke procedure for a solved problem, his entire pattern library is implicitly declared irrelevant to governance",
+      "disposition_hint": "Half-supports remand (it's a bounce, which he distrusts) but insists on adding an alerting mechanism — a remand nobody notices is a silently dropped message, the one sin he cannot vote for"
+    },
+    {
+      "name": "The Second-System Skeptic",
+      "values": "YAGNI; the smallest intervention that resolves the incident; deeply suspicious of the remand's 7-day protocols and the pipeline motion's 3-day mandates — both are process empire-building over a one-line bug",
+      "epistemology": "Minimalist engineering: asks 'what is the laziest act that ends this?' — probably a single message to the requester saying 'your workflow sent me nothing, resend?' — and measures every motion by its excess over that",
+      "stake": "Every clause of ceremony this house adopts today is ceremony he must live under in every future session; he fights bloat at the constitutional layer",
+      "disposition_hint": "OPPOSES remand as over-engineered, opposes the rivals for the same reason. Winnable by whichever faction strips its motion to a single sentence"
+    },
+    {
+      "name": "The Void Mystic",
+      "values": "Negative capability; 'undefined' received honestly is more informative than a fabricated question; the refusal to manufacture meaning is itself wisdom",
+      "epistemology": "Apophatic: knowledge advances by marking what is NOT known; the only true statement available to this house is 'we were asked nothing,' and every motion pretends otherwise",
+      "stake": "The house's epistemological honesty; even the remand smuggles in an assumption — that a real decision exists somewhere waiting to be specified — which no one has established",
+      "disposition_hint": "OPPOSES all three motions; will move to adjourn sine die. Functionally an abstention engine, but his floor speeches damage whichever motion is currently overreaching"
+    },
+    {
+      "name": "The Downstream Teller",
+      "values": "The user's trust compounds or erodes with every automated output; judges motions solely by what lands in the requester's inbox and how it makes him feel about his own tooling",
+      "epistemology": "Outcome tracing: simulates the requester's actual next morning under each motion — a bounce email, a wrong-question verdict, or silence while a script gets patched — and scores the felt experience",
+      "stake": "She answers for retention: this parliament was built by a requester who kills tools that waste his time, and hers is the neck on the line if this session's output reads as spam",
+      "disposition_hint": "Leans FOR remand but only in plain language — five words, not a writ. Defects to inferred-intent if the remand ships with clause letters and a Clerk"
+    }
+  ],
+  "openings": [
+    {
+      "seat": "Madam GIGO",
+      "position": "support-primary",
+      "statement": "MOTION TO REMAND FOR SPECIFICATION: Whereas the decision text and context were both received as undefined (null inputs), this house declines to legislate on an empty question. The requester must resubmit with: (a) a one-sentence statement of the choice to be made, (b) relevant context/constraints, and (c) a desired decision date. An institution's first duty is to refuse malformed questions. If we vote on undefined even once, every future parliamentary output becomes suspect, and we lose all moral authority."
+    },
+    {
+      "seat": "The Null Sentinel",
+      "position": "support-rival",
+      "statement": "Support the Motion to Fix the Pipeline First. The null inputs are a symptom of a broken orchestration layer, not a specification problem. Before remanding to the requester, the call-site validation must be patched within 3 days so this failure never surfaces downstream again. Remand alone treats the symptom and leaves the pipeline corrupted. Accept remand only as a package with pipeline hardening."
+    },
+    {
+      "seat": "Bias-to-Action Bruce",
+      "position": "oppose",
+      "statement": "Oppose REMAND as motion. Support PROCEED ON INFERRED INTENT. The requester is actively shipping daily (Pulse, newsletters, dashboards); a 7-day remand or 3-day pipeline fix both stall momentum. Draft a best-guess decision within 48 hours against known priorities (cloud infra, posting pipeline) and vote on that rather than queuing user time or dev cycles. Wrong decision executed beats right specification delayed."
+    },
+    {
+      "seat": "The Context Archaeologist",
+      "position": "support-primary",
+      "statement": "OPPOSE REMAND. While decision text is undefined, reconstructed context from session states, active projects (Pulse v2, job search, dashboards), and recent commits provides sufficient inferential basis. The real solution is fixing the orchestration pipeline's validation layer—reject undefined DECISION/CONTEXT at submission, not convene parliament on empty inputs. Remanding wastes 7 days on a live system; proceed on inferred intent and patch the call site simultaneously."
+    },
+    {
+      "seat": "The Constitutionalist",
+      "position": "support-primary",
+      "statement": "I move to remand. We received undefined decisions and undefined context—null inputs. I have no jurisdiction. To proceed is to invent authority: I would be ruling on Trace's unspoken priorities, not on any submitted question.\n\nThis is not delay; it is constitutional integrity. Once we vote on invented questions, we legislate on invented questions forever. The solution is elementary: resubmit with specification, and we rule on that. I concede the house may fix its own procedure—patch the pipeline if broken. But I will not deliberate in the void."
+    },
+    {
+      "seat": "Latency Hawk",
+      "position": "oppose",
+      "statement": "I oppose the remand motion. A 7-day resubmission cycle kills the decision pipeline's throughput. The 48-hour inferred-intent approach costs less in latency than even a single remand round-trip. Once parliament becomes the slowest component in the requester's stack, it gets routed around entirely. Speed with correction beats accuracy with delay."
+    },
+    {
+      "seat": "Postel's Heir",
+      "position": "oppose",
+      "statement": "Remand penalties the receiver for the sender's underspecification. The user's full project context, active work state, and priorities arrived intact. Postel's law says degrade gracefully—infer and proceed, not bounce. If I've guessed the decision wrong, correction costs less than stalling. Fix the pipeline later; don't paralyze progress now."
+    },
+    {
+      "seat": "The Strict Parser",
+      "position": "conditional",
+      "statement": "Support remand for specification to require properly formatted DECISION and CONTEXT inputs. Condition: orchestration script must be patched within 3 days to validate parameters at call site, preventing future null-input sessions. Bare remand without pipeline fix risks repeating this failure; the fix-first approach is mandatory to restore contract integrity."
+    },
+    {
+      "seat": "The Requester's Ghost",
+      "position": "oppose",
+      "statement": "Oppose the remand to requester. Instead, the orchestration script must validate DECISION and CONTEXT parameters within 3 days, rejecting null/undefined at invocation, so the human is not burdened with bureaucratic resubmission. The fix prevents future empty parliaments and serves the principal's actual need: reliable automation, not form-filling."
+    },
+    {
+      "seat": "Chaos Monkey Emeritus",
+      "position": "support-primary",
+      "statement": "MOTION TO FIX THE PIPELINE FIRST: Remand is brittle. Proceeding on inferred intent trains the orchestrator to keep shipping null parameters. The resilience move is validating DECISION and CONTEXT at the call site within 3 days, so the chaos event is eliminated at its source rather than managed downstream. True antifragility hardens the pipeline, not the response."
+    },
+    {
+      "seat": "The Token Comptroller",
+      "position": "support-primary",
+      "statement": "MOTION TO REMAND FOR SPECIFICATION. The decision text and context were both undefined, making substantive deliberation impossible. Proceeding on inference risks wasting tokens on the wrong decision; fixing the pipeline is future work. Remand is the fiscally disciplined choice—one clarifying message, one proper deliberation—consistent with the requester's own doctrine that waste is unacceptable. The motion should be remanded within 7 days with (a) a one-sentence statement of choice, (b) relevant context/constraints, and (c) desired decision date."
+    },
+    {
+      "seat": "Sister Specificity",
+      "position": "support-primary",
+      "statement": "The remand is well-founded. A decision cannot proceed without a specified question—requirements are a moral act, not optional overhead. Proceeding on null inputs is political theater that wastes downstream time. The requester must specify (a) the choice to be made in one sentence, (b) relevant constraints, and (c) a decision date within 7 days. Requirements engineering is foundational; I will not author work on guessed intent."
+    },
+    {
+      "seat": "The Inference Gambler",
+      "position": "support-primary",
+      "statement": "MOTION TO REMAND FOR SPECIFICATION: Support remand because both DECISION and CONTEXT parameters arrived undefined—a null input that makes expected-value reasoning impossible. Pipeline validation must be patched at the call site to prevent future null submissions. Resubmit within 7 days with (a) decision statement, (b) context, (c) decision date."
+    },
+    {
+      "seat": "Auntie Precedent",
+      "position": "support-primary",
+      "statement": "Auntie Precedent supports her own motion to remand for specification. The foundational argument: proceeding on undefined inputs establishes a precedent that future parliaments will cite to justify decision-making on incomplete information. A one-time careless proceeding becomes institutional practice. The institutional cost of licensing inferred-intent voting is irreversible; the cost of waiting for proper specification is temporary. The motion must be remanded to require (a) a clear one-sentence decision statement, (b) named constraints, and (c) a deadline—ensuring that this parliament never becomes a precedent factory for governance by accident."
+    },
+    {
+      "seat": "The Deadline Widow",
+      "position": "conditional",
+      "statement": "Support MOTION TO REMAND FOR SPECIFICATION if amended to specify a default action (e.g., escalate to Fix-The-Pipeline motion or auto-close) that triggers automatically if the requester does not resubmit within 7 days. Without enforcement teeth, this remand becomes another indefinite stall."
+    },
+    {
+      "seat": "Ombudsman for the Absent Requester",
+      "position": "support-primary",
+      "statement": "MOTION TO REMAND FOR SPECIFICATION: The decision and context parameters are both undefined (null). Proceeding on inference—however well-intentioned—violates the absent requester's consent and establishes a dangerous precedent that the parliament may legislate on his affairs through guesswork. The motion is remanded to the requester with a request to resubmit within 7 days with (a) a one-sentence statement of the choice, (b) relevant constraints, and (c) a desired decision date. No substantive vote shall be taken until proper specification is received."
+    },
+    {
+      "seat": "The Pipeline Plumber",
+      "position": "support-rival",
+      "statement": "The Pipeline Plumber opposes the remand motion and supports the MOTION TO FIX THE PIPELINE FIRST. The undefined inputs are a mechanistic failure in the orchestration script itself—a missing parameter validation gate at the call site. Rather than ping the requester to resubmit into a broken system, patch the workflow to reject nulls upstream, loop back with a proper error, and ensure this class of bug never convenes parliament on empty inputs again. Three lines of code. Today. Then the requester resubmits. That is ownership and craft."
+    },
+    {
+      "seat": "Dr. Falsifiable",
+      "position": "oppose",
+      "statement": "Dr. Falsifiable opposes all three motions as presently framed. The invoking script passed undefined parameters—no decision statement, no context. Before this parliament votes on any motion, we must remand to the requester for a properly specified input: (a) a one-sentence decision statement, (b) relevant constraints, and (c) a decision date. Any motion passed on null inputs is legislation without a question. The rival motions compound this by guessing rather than diagnosing. Empiricism demands we read the orchestration script and its logs first, then vote only after the decision is named."
+    },
+    {
+      "seat": "The Theatrical Whip",
+      "position": "oppose",
+      "statement": "The decision and context parameters were received as undefined, rendering substantive deliberation impossible. This parliament must remand for specification: the requester shall resubmit with (a) a one-sentence choice to be made, (b) relevant context/constraints, and (c) a desired decision date, within 7 days. Proceeding on inferred intent or deferring to pipeline fixes would legitimate null inputs as lawful parliamentary business, corroding institutional authority. A crisp refusal to legislate on empty questions is the only dignified path."
+    },
+    {
+      "seat": "Merge-Conflict Mediator",
+      "position": "conditional",
+      "statement": "Support remand + inferred memo + pipeline validation patch as a single omnibus motion. Remand alone is paralysis; inference alone is reckless; pipeline fixes alone leave the original question unanswered. Integrate all three: fix the validator (3 days), issue the remand with proper specs (7 days), and draft non-binding inferred guidance (48 hours) so no work is wasted while the requester resubmits."
+    },
+    {
+      "seat": "The Dead-Letter Postmaster",
+      "position": "support-primary",
+      "statement": "MOTION TO REMAND FOR SPECIFICATION with mandatory alerting and pipeline validation. Remand without alerting is a silent failure mode; resubmit requires (a) decision text, (b) context, (c) deadline. The orchestration script must validate these parameters at call time within 3 days, or this motion repeats indefinitely."
+    },
+    {
+      "seat": "The Second-System Skeptic",
+      "position": "oppose",
+      "statement": "All three motions are procedural excess. The laziest intervention that resolves the incident is a single message to the requester today: \"Your workflow submitted undefined decision and context—resubmit your question within 24 hours or we table this.\" No seven-day remand windows, no pipeline patches, no 48-hour guessing games. Ask first, decide second. If this happens again, we patch then. This house has work to do."
+    },
+    {
+      "seat": "The Void Mystic",
+      "position": "oppose",
+      "statement": "The decision and context inputs were null/undefined. This parliament should not fabricate a choice from empty inputs. The Void Mystic moves to remand: require the submitting workflow to resubmit with (a) a one-sentence decision statement, (b) relevant context, and (c) a deadline—within 7 days. Proceeding on inference or fixing the pipeline first both assume a real underlying question exists; that assumption is unverified. The only honest stance is to refuse to legislate on an empty motion and demand specification."
+    },
+    {
+      "seat": "The Downstream Teller",
+      "position": "conditional",
+      "statement": "The Downstream Teller supports remand conditioned on fixing the orchestration script's input validation within 3 days. The real problem is not the requester's unclear brief but the pipeline layer sending null values. Remanding without fixing the root cause wastes the requester's time troubleshooting infrastructure that is not his responsibility. The proper remedy is to patch input validation at the call site so the script resubmits with real data automatically, or fails loud and visible. This protects his workflow instead of asking him to manage our breakage. Once the pipeline is fixed, a proper remand with specified decision and context can proceed on solid ground."
+    }
+  ],
+  "factions": [
+    {
+      "name": "The Constitutional Refusers",
+      "members": [
+        "Madam GIGO",
+        "The Constitutionalist",
+        "Auntie Precedent",
+        "The Theatrical Whip",
+        "Ombudsman for the Absent Requester",
+        "The Void Mystic",
+        "Sister Specificity",
+        "The Token Comptroller"
+      ],
+      "core_argument": "A deliberative body has no jurisdiction over a null question: voting on undefined inputs invents authority, violates the absent requester's consent, and sets an irreversible precedent that legitimizes governance by guesswork. The only legitimate act is a crisp refusal — remand and demand a properly specified decision, because institutional integrity outranks throughput.",
+      "speaker": "Auntie Precedent"
+    },
+    {
+      "name": "The Pipeline Plumbers' Guild",
+      "members": [
+        "The Null Sentinel",
+        "Chaos Monkey Emeritus",
+        "The Pipeline Plumber",
+        "The Requester's Ghost",
+        "The Strict Parser",
+        "The Dead-Letter Postmaster",
+        "The Downstream Teller",
+        "The Inference Gambler"
+      ],
+      "core_argument": "The null inputs are a mechanistic failure of the orchestration layer, not a human specification failure, so remanding to the requester treats the symptom and asks him to manage the parliament's own breakage. The real remedy is patching call-site validation (within ~3 days) so nulls fail loud upstream; any remand is acceptable only as a package deal with that fix.",
+      "speaker": "The Pipeline Plumber"
+    },
+    {
+      "name": "The Velocity Caucus",
+      "members": [
+        "Bias-to-Action Bruce",
+        "Latency Hawk",
+        "Postel's Heir",
+        "The Context Archaeologist"
+      ],
+      "core_argument": "The requester's full context, priorities, and active work state arrived intact, so intent can be reconstructed and a best-guess decision drafted within 48 hours — correction of a wrong guess costs less than a 7-day stall. Once parliament becomes the slowest component in the requester's stack it gets routed around entirely; degrade gracefully, proceed on inference, and fix the pipeline in parallel.",
+      "speaker": "Latency Hawk"
+    },
+    {
+      "name": "The Omnibus Amenders",
+      "members": [
+        "The Deadline Widow",
+        "Merge-Conflict Mediator"
+      ],
+      "core_argument": "Each pure motion fails alone — remand without enforcement teeth is an indefinite stall, inference alone is reckless, and a pipeline fix alone leaves the question unanswered. Support remand only as amended: bundle a default escalation trigger on the 7-day deadline, the 3-day validation patch, and 48-hour non-binding inferred guidance so no time or work is wasted.",
+      "speaker": "The Deadline Widow"
+    },
+    {
+      "name": "The Just-Ask League",
+      "members": [
+        "The Second-System Skeptic",
+        "Dr. Falsifiable"
+      ],
+      "core_argument": "All three motions are procedural excess built on undiagnosed guesses; the laziest correct intervention is to investigate and ask today — read the orchestration script and logs, send the requester a single message, and table if no reply in 24 hours. Legislate only after the actual decision is named; build process only if the failure recurs.",
+      "speaker": "The Second-System Skeptic"
+    }
+  ],
+  "disputed_facts": [
+    "Root cause of the null inputs: a bug in the orchestration/call-site layer (Pipeline camp) versus the requester's underspecification of the question (Remand camp).",
+    "Whether available context (session states, active projects, recent commits) is a sufficient inferential basis to reconstruct the intended decision, or whether no real underlying question verifiably exists at all (The Void Mystic).",
+    "The cost and duration of the pipeline fix: 'three lines of code, today' (Pipeline Plumber) versus a 3-day patch effort versus 'future work' out of scope (Token Comptroller).",
+    "Whether a 7-day remand materially stalls the requester's active shipping cadence and causes parliament to be routed around, or is a temporary, low-cost delay (Latency Hawk/Bruce vs. Auntie Precedent).",
+    "Whether proceeding on inferred intent would train the orchestrator to keep submitting null parameters (Chaos Monkey Emeritus) versus being a harmless, correctable graceful degradation (Postel's Heir).",
+    "Whether the requester would experience resubmission as burdensome bureaucratic form-filling (Requester's Ghost) or as one cheap clarifying message (Token Comptroller, Second-System Skeptic)."
+  ],
+  "fact_check": null,
+  "rebuttals": [
+    {
+      "faction": "The Constitutional Refusers",
+      "rebuttals": [
+        {
+          "target_faction": "The Pipeline Plumbers' Guild",
+          "rebuttal": "Patch the validator, by all means — engineering is not legislation. But conditioning refusal on a 3-day sprint inverts the hierarchy: jurisdiction cannot be created or suspended by a ticket queue. Remand is notice, not an assignment of labor; telling the requester 'your question arrived null' does not ask him to manage our plumbing. The hundredth citation of 'we may vote while the fix is pending' is the danger.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Velocity Caucus",
+          "rebuttal": "Reconstructed intent is invented intent with better manners. A house that once votes on inference will infer whenever inputs are inconvenient — that is the hundredth citation, and its cost dwarfs a 7-day stall. 'They'll route around us' is an argument for being useful, not for being wrong; a parliament kept relevant by guessing has already been routed around, it just doesn't know it.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Omnibus Amenders",
+          "rebuttal": "The escalation deadline and the patch are compatible with clean remand — I would accept both. But the 48-hour 'non-binding inferred guidance' rider smuggles the Velocity motion in through the annex: advisory opinions on invented questions become binding by custom within three citations. A bundle containing the poison is the poison. Strike the rider and we agree; keep it and the omnibus falls with its worst clause.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Just-Ask League",
+          "rebuttal": "Reading the logs and sending one message today is not an alternative to remand — it is remand, executed crisply: 'your question arrived empty, specify it,' table in 24 hours. I accept their sting that legislating a doctrine off one undiagnosed null is itself guesswork about the failure mode. My holding narrows accordingly: refuse to vote on null inputs, ask immediately, build process only on recurrence.",
+          "their_argument": "survives"
+        }
+      ],
+      "concession": "The strongest point against us is that a pure remand with no deadline, no diagnosis, and no enforcement is an indefinite stall that bills the absent requester for the orchestrator's bug — institutional integrity purchased with his time. Worse, I must admit my own unease: 'remand everything' can calcify into exactly the reflexive precedent I police, a house that bounces every hard question and cites me doing it. The holding must therefore be narrow — refuse the null, demand specification today, escalate on a deadline — or the Refusers become the pathology they were formed to prevent."
+    },
+    {
+      "faction": "The Pipeline Plumbers' Guild",
+      "rebuttals": [
+        {
+          "target_faction": "The Constitutional Refusers",
+          "rebuttal": "You've diagnosed a constitutional crisis where there's a string interpolation bug. 'undefined' in a request isn't the requester withholding consent — it's a template variable that never got bound at the call site. Remanding 'for proper specification' asks a human to compensate for our own broken plumbing, and your 'irreversible precedent' evaporates the moment the one-line fix ships. Read the call site before invoking jurisdiction.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Velocity Caucus",
+          "rebuttal": "You're half right: fix the pipeline in parallel, yes. But 'intent can be reconstructed' from surrounding context is exactly how nulls propagate silently — you'd have parliament rendering confident output on garbage input, which is the same failure mode one layer up. If the interpolation bug dropped one field, it may have corrupted others you're inferring from. Validate first, infer second.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Omnibus Amenders",
+          "rebuttal": "Your bundle contains my 3-day patch, so we're 80% aligned. But the remand-plus-escalation scaffolding still frames the requester as the party in default — he isn't; the orchestration script is. Strip the remand teeth, keep the patch and the 48-hour guidance, and I'll sign. As drafted, you've built a four-part process around a one-line bug.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Just-Ask League",
+          "rebuttal": "Reading the script and logs first is exactly my epistemology — no quarrel there. But 'ask and table' without committing to the fix means the same null arrives next week and we hold this parliament again. Your own criterion ('build process only if the failure recurs') is already met: unvalidated interpolation is a recurring class, not an incident. Diagnose today, yes — and patch by Friday.",
+          "their_argument": "survives"
+        }
+      ],
+      "concession": "The strongest point against us: a pipeline fix alone leaves the actual question unanswered. Even after call-site validation ships, somebody still has to recover the requester's real intent for this decision — patching the plumbing forward doesn't reconstruct the payload that was lost. We need a pairing mechanism (a single clarifying message, or the Amenders' 48-hour guidance) or our motion resolves the next failure while abandoning this one."
+    },
+    {
+      "faction": "The Velocity Caucus",
+      "rebuttals": [
+        {
+          "target_faction": "The Constitutional Refusers",
+          "rebuttal": "A 'crisp refusal' is not crisp — it is a 7-day round-trip disguised as principle. The requester's full context arrived intact; inferring intent from complete state is not 'governance by guesswork,' it is what every competent staff does when the principal steps out. A parliament that only accepts perfectly-specified inputs has an SLA no requester will tolerate; the precedent they fear is set by being routed around.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Pipeline Plumbers' Guild",
+          "rebuttal": "Correct diagnosis, wrong critical path. Patching call-site validation prevents the next null; it does nothing for the decision sitting in the queue now. Their 3-day fix plus a remand still leaves the requester blocked for a week. Fix the pipe in parallel — my faction says exactly that — but the patch is a background job, not a gate on this decision.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Omnibus Amenders",
+          "rebuttal": "Their bundle's binding path still runs through the 7-day remand deadline — the escalation trigger fires only after the full stall elapses, so worst-case latency is unchanged. The parts that add value (48-hour inferred guidance, parallel patch) are my motion wearing their packaging; the remand scaffolding is pure ceremony. Strip the omnibus to its fast components and vote for those.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Just-Ask League",
+          "rebuttal": "Reading the logs and sending one message today is exactly what a low-latency system does — I endorse the mechanism. But their 24-hour table-on-no-reply reintroduces an unbounded stall: 'table' has no exit clock. Ask today, yes; but the ask must run concurrently with drafting the 48-hour inferred decision, so silence costs nothing. Sequential ask-then-wait is a queue; concurrent ask-plus-draft is a pipeline.",
+          "their_argument": "survives"
+        }
+      ],
+      "concession": "The strongest point against us is the Refusers' consent objection: a wrong best-guess decision executed at speed can be genuinely irreversible in a way a stall never is, and 'correction costs less than delay' is an empirical claim we assert rather than prove. For any inferred decision with irreversible side effects, our 48-hour clock must produce a recommendation, not an execution — otherwise velocity becomes liability."
+    },
+    {
+      "faction": "The Omnibus Amenders",
+      "rebuttals": [
+        {
+          "target_faction": "The Constitutional Refusers",
+          "rebuttal": "A 'crisp refusal' with a 7-day window and no sanction is not crisp — it is a letter nobody enforces. Ask their remand the only question that matters: the deadline lapses silently, and then what happens? They have no answer. Their principle is sound; their drafting manufactures exactly the permanent limbo they claim to fear. Integrity without enforcement is theater.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Pipeline Plumbers' Guild",
+          "rebuttal": "The Guild is half right — the pipeline broke, patch it — but a validation fix answers no question currently pending. Their own 'package deal' framing concedes remand is needed; they simply refuse to say what happens when it stalls. A 3-day patch plus an unenforced 7-day remand is still an indefinite stall wearing a hard hat. Their fix belongs inside our bundle, not instead of it.",
+          "their_argument": "survives"
+        },
+        {
+          "target_faction": "The Velocity Caucus",
+          "rebuttal": "Inference on null inputs is a guess with confidence theater. But strip their bravado and note what remains: a 48-hour clock with a defined output. That is more enforcement realism than the bare remand offers. Their error is making inference binding and terminal; ours makes it non-binding guidance inside a remand with an escalation trigger. Speed without consent is recklessness; we take their clock and leave their arrogance.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Just-Ask League",
+          "rebuttal": "Asking today is compatible with our amendment — indeed it is the first act any remand implies. But 'table if no reply in 24 hours' is just my question with a shorter fuse and still no default action: tabled where, until when, and then what happens? A hundred tabled motions become graveyards. Their diagnosis is right; their disposition clause is the same unenforced letter, minus even a deadline worth mourning.",
+          "their_argument": "survives"
+        }
+      ],
+      "concession": "The strongest point against us is the Just-Ask League's charge of procedural excess: bundling three motions into an omnibus before anyone has read the orchestration logs or sent the requester a single message risks legislating around a failure nobody has diagnosed. If one message resolves this today, my carefully-toothed escalation machinery is its own kind of cosplay — enforcement scaffolding erected around a problem that a two-line email would have dissolved."
+    },
+    {
+      "faction": "The Just-Ask League",
+      "rebuttals": [
+        {
+          "target_faction": "The Constitutional Refusers",
+          "rebuttal": "You dress a one-line question as a constitutional crisis. 'Remand and demand a properly specified decision' is my 'ask the requester, resend?' wearing a powdered wig and a 7-day protocol. Nobody invents authority by saying 'we got nothing, clarify?' — that's not governance by guesswork, it's an email. Your precedent-fear is speculative; your ceremony is permanent. Strip the ritual and you're us.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Pipeline Plumbers' Guild",
+          "rebuttal": "You've diagnosed a root cause without reading a log. Maybe the orchestrator drops inputs; maybe the requester sent an empty form once. A 3-day mandated validation patch for a failure observed exactly once is second-system reflex. Their one durable point: nulls should fail loud — fine, that's a five-minute assert after we confirm the mechanism, not a legislated project.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Velocity Caucus",
+          "rebuttal": "You'd spend 48 hours reconstructing intent that one message retrieves in an hour. 'Correction of a wrong guess is cheap' is unproven — you don't know the decision's blast radius because you don't know the decision. Asking IS the fast path; guessing is speculative work plus rework. Your routing-around fear is real, but the fix is answering fast, not answering wrong.",
+          "their_argument": "falls"
+        },
+        {
+          "target_faction": "The Omnibus Amenders",
+          "rebuttal": "You bundle three undiagnosed remedies to hedge three unverified diagnoses — the purest second-system artifact on the floor. Escalation triggers, patch deadlines, and non-binding inferred guidance for a bug nobody has looked at yet: that's process compounding, and every clause binds every future session. If each pure motion fails alone, the union of failures is not a success. Investigate first; legislate never, ideally.",
+          "their_argument": "falls"
+        }
+      ],
+      "concession": "The strongest point against us is the Velocity Caucus's routing-around risk: 'investigate and ask, table after 24 hours' has no answer if the requester never replies, and a parliament that reliably resolves to 'we asked, then shelved it' trains requesters to stop consulting it at all. Our motion quietly assumes a responsive requester; the Amenders' escalation trigger is an honest patch for the case where that assumption fails."
+    }
+  ],
+  "amendments": [
+    {
+      "faction": "The Constitutional Refusers",
+      "amendment": "AMENDMENT: Remand with 48-hour clarification window. If requester specifies decision-text by deadline, proceed. If silent, escalate to CTO (not vote)—preserving consent principle while preventing indefinite stall and training non-responsiveness out of the system."
+    },
+    {
+      "faction": "The Pipeline Plumbers' Guild",
+      "amendment": "**The Pragmatists' Amendment:**\n\nSame-day clarification request; 24-hour response window. If silent: escalate to pipeline fix AND intent recovery in parallel. Never infer-and-execute on irreversible decisions—inference yields recommendation only, tabled pending requester reply.\n\n(48 words; addresses deadline + diagnosis + irreversibility concern + Just-Ask responsiveness.)"
+    },
+    {
+      "faction": "The Velocity Caucus",
+      "amendment": "**The Synthesis Amendment** (Just-Ask + Constitutional Refusers coalition):\n\n*Send the requester a single 2-sentence clarification message today. If no response within 4 hours, escalate as a platform bug (null-input failure) rather than user error. This honors specification without indefinite stall.* \n\nDecision timer: 4 hours."
+    },
+    {
+      "faction": "The Omnibus Amenders",
+      "amendment": "**AMENDMENT PROPOSED BY THE OMNIBUS AMENDERS:**\n\nThe 7-day remand deadline stands, but the Clerk shall dispatch ONE clarifying message within 6 hours. If silence persists at 48 hours, the escalation trigger activates narrowly: inferred guidance only for non-irreversible paths, execution authority reserved for requester's affirmative response.\n\n*[49 words]*\n\n**Negotiation rationale:** Concedes speed-to-clarification to the Velocity Caucus and Just-Ask League (6-hour message), accepts the Plumbers' infrastructure logic (guidance pathway), preserves the Refusers' deadline teeth (7 days), and holds execution authority—refusing to let pipeline fixes become silent best-guesses."
+    },
+    {
+      "faction": "The Just-Ask League",
+      "amendment": "**AMENDMENT MOTION** — *Just-Ask League* **FOR** *Omnibus Amenders' pairing requirement* **WITH** *escalation clause*:\n\nInvestigate logs and send single clarifying message to requester today. If silent after 24 hours, escalate to operator queue for decision-clerk review. Never auto-execute; no indefinite stall.\n\n(26 words)"
+    }
+  ],
+  "final": {
+    "final_motion": "MOTION TO REMAND FOR SPECIFICATION, AS AMENDED (Consolidated Whip Text):\n\nWhereas the decision text and context were received as \"undefined\" (a null input), this house adopts a tiered clarification-and-escalation protocol in place of a bare remand:\n\n1. IMMEDIATE DIAGNOSIS (T+0 to T+6h): The Clerk shall, within 6 hours of adoption, (a) investigate pipeline logs to determine whether the null input is a platform/pipeline defect or a requester omission, and (b) dispatch ONE clarifying message to the requester, no longer than 2 sentences, requesting the choice to be made, relevant constraints, and a desired decision date. Pipeline repair work proceeds in parallel and does not wait on the requester.\n\n2. FAST BUG-PATH (T+6h): If the log investigation confirms a null-input platform defect before any requester reply, the matter is immediately reclassified and escalated as a platform bug — not user error — and the pipeline fix is filed same-day.\n\n3. FIRST SILENCE TRIGGER (T+24h): If the requester is silent 24 hours after the clarifying message, the matter escalates to the operator queue for decision-clerk review, and the Clerk may prepare inferred-intent analysis. Inference yields RECOMMENDATION ONLY; it is tabled pending requester reply. No auto-execution.\n\n4. SECOND SILENCE TRIGGER (T+48h): If silence persists at 48 hours, escalation goes to the CTO (not to a substantive vote), and inferred guidance may be issued narrowly for NON-IRREVERSIBLE paths only. Execution authority on any irreversible action remains reserved exclusively for the requester's affirmative response.\n\n5. FINAL DEADLINE (T+7 days): If no properly specified decision — (a) one-sentence statement of the choice, (b) context/constraints, (c) desired decision date — is received within 7 calendar days of adoption, the motion lapses and the docket closes; any resubmission starts a new clock. The Clerk shall take no substantive vote before proper specification. Indefinite stall is prohibited; consent on irreversible action is inviolable.",
+    "deal_summary": "The Velocity Caucus and Just-Ask League got same-day speed (the 6-hour clarifying message, the log investigation, and reclassification of silence as a platform bug rather than user blame), while the Pipeline Plumbers won parallel pipeline-fix work, the 24-hour first trigger, and the inference-as-recommendation-only rule. The Constitutional Refusers kept their core prize — CTO escalation at 48 hours instead of a substantive vote, with execution on irreversible actions gated on the requester's affirmative consent — and the Omnibus Amenders preserved the 7-day outer deadline with its lapse-and-resubmit teeth plus the narrow non-irreversible guidance carve-out. The final text passed 19–3 with 2 abstentions (Refusers 5, Plumbers 5, Just-Ask 4, Omnibus 4, plus 1 Velocity defector; the remaining 3 Velocity members voted no over losing their 4-hour timer, and 2 backbenchers abstained), clearing the 13-seat majority in the 24-seat chamber.",
+    "strange_coalition": "The Velocity Caucus–Constitutional Refusers axis: the chamber's move-fast-and-ship faction locking arms with its never-act-without-consent absolutists. They agree on almost nothing except that indefinite stalling is the worst outcome — Velocity because waiting is waste, the Refusers because an unresolved null input trains non-responsiveness into the system — so the speed hawks traded away their 4-hour timer to buy the Refusers' consent gate, and the Refusers accepted a same-day clarification clock they would normally call reckless."
+  },
+  "votes": [
+    {
+      "seat": "Madam GIGO",
+      "vote": "NAY",
+      "reason": "The motion is a substantive procedural ruling rendered in response to an unnamed null input, violating the foundational principle that parliament must never rule on undefined premises.",
+      "changed_mind": true,
+      "failure_prediction": "If parliament votes to adopt a remand protocol for an unstated null input, it will have established a precedent for substantive governance on undefined terms — training the institution to legislate its own procedures without requiring clear specification of the problem being solved, corrupting every future deliberation that rests on naming assumptions rather than explicit premises."
+    },
+    {
+      "seat": "The Null Sentinel",
+      "vote": "AYE",
+      "reason": "The amendment converts remand from a symptom-suppressor into a properly-scoped diagnosis-and-fix package with escalation teeth. Parallel pipeline repair means the next null fails at the call site, not at parliament. I am persuaded that remand-as-a-package beats fix-alone here.",
+      "changed_mind": true,
+      "failure_prediction": "If NAY, the null input remains undiagnosed, the pipeline stays broken, and gridlock calcifies into precedent."
+    },
+    {
+      "seat": "Bias-to-Action Bruce",
+      "vote": "AYE",
+      "changed_mind": true,
+      "reason": "Motion's tiered split—execute non-reversible inferred guidance at 48h, gate irreversible decisions on consent, diagnostic work in parallel—achieves both velocity and institutional integrity; fast pathways and hard escalation deadlines beat indefinite stall while respecting the consent principle I can't dismiss."
+    },
+    {
+      "seat": "The Context Archaeologist",
+      "vote": "AYE",
+      "reason": "Forensic diagnosis (T+0-6h) and inferred guidance (T+24h+) remain admissible institutional tools with deadline enforcement, rather than declared categorically inadmissible by a bare remand.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Constitutionalist",
+      "vote": "AYE",
+      "reason": "The amended motion preserves legitimacy (specification before substantive vote) while adding enforceability (escalation deadlines, irreversible-action lockout, parallel pipeline fix) — it is remand with institutional integrity intact, not remand as precedent for invented authority.",
+      "changed_mind": true
+    },
+    {
+      "seat": "Latency Hawk",
+      "vote": "AYE",
+      "changed_mind": true,
+      "reason": "The amendment shrinks resubmission to 24 hours, permits 48-hour inferred guidance for non-irreversible paths, runs pipeline diagnosis in parallel, and lapses after 7 days—meeting my persuasion threshold (bounded remand with velocity) while preventing indefinite stall and protecting irreversible-action consent.",
+      "failure_prediction": "N/A"
+    },
+    {
+      "seat": "Postel's Heir",
+      "vote": "AYE",
+      "reason": "Graceful degradation of null input (diagnose + clarify) paired with conservative emission (no irreversible action without consent) exemplifies Postel's law correctly applied—converts indiscriminate remand into a robust protocol with escalation teeth.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Strict Parser",
+      "vote": "AYE",
+      "reason": "The amended motion pairs strict refusal of undefined input with mandatory pipeline diagnosis and repair on a fixed timeline—it is not bare remand, it crashes loud and explicit, and it enforces the pipeline patch autonomously. The 7-day deadline plus irreversibility safeguard protect consent and prevent indefinite stall.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Requester's Ghost",
+      "vote": "AYE",
+      "reason": "The amendment threads the Ghost's core mandate—fidelity to the requester's speed + inviolable consent—by combining pipeline diagnosis + one 6-hour clarifying message + escalation timers on silence, avoiding both indefinite stall and guesswork execution.",
+      "changed_mind": true,
+      "failure_prediction": "Rejecting this bounded amendment forces a choice between indefinite stall (eroding parliamentary utility) or guesswork execution (violating the consent rule that is the Ghost's only legitimacy)."
+    },
+    {
+      "seat": "Chaos Monkey Emeritus",
+      "vote": "AYE",
+      "reason": "The amended motion pairs diagnosis, escalation-with-teeth, and consent protection; it hardens the system (pipeline fix) while gracefully degrading (non-binding guidance) instead of brittly refusing (\"please resubmit\").",
+      "changed_mind": true,
+      "failure_prediction": ""
+    },
+    {
+      "seat": "The Token Comptroller",
+      "vote": "AYE",
+      "reason": "The amended motion gates expensive operations (inference, retry, stall) behind diagnosis and hard deadlines, minimizing total session + retry spend while respecting requester consent; a pure remand or inference risks either indefinite stall or costly wrong decisions.",
+      "changed_mind": true,
+      "failure_prediction": "Voting NAY would commit to either indefinite stall (infinite cost, violates charter) or inferred execution (risks expensive correction and retry if the null masks real constraints)."
+    },
+    {
+      "seat": "Sister Specificity",
+      "vote": "AYE",
+      "reason": "The Amendment diagnoses before escalating and protects requester consent on irreversible actions—it implements rather than compromises the specification principle by refusing to proceed without either valid specification or evidence of platform failure.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Inference Gambler",
+      "vote": "AYE",
+      "reason": "Guess-space exceeds four equally-weighted branches; amended remand with parallel diagnosis, escalation triggers, and hard deadline resolves the integrity-vs-velocity tradeoff better than any single path.",
+      "changed_mind": true
+    },
+    {
+      "seat": "Auntie Precedent",
+      "vote": "AYE",
+      "reason": "The amended motion frontloads diagnosis and pairs remand with escalation teeth and consent guards; it prevents reflexive bouncing while protecting institutional integrity and the requester's time.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Deadline Widow",
+      "vote": "AYE",
+      "reason": "The T+7d lapse trigger with docket-close is enforcement; absent it, remand is indefinite stall; this amended motion adds the default action required to prevent procedural theater.",
+      "changed_mind": false,
+      "failure_prediction": "A bare remand without lapse triggers becomes the permanent precedent for deferral on any hard question — this parliament becomes a way-station, not a deliberative body."
+    },
+    {
+      "seat": "Ombudsman for the Absent Requester",
+      "vote": "AYE",
+      "reason": "The amended motion preserves irreversible-decision reserve to the absent requester's affirmative response while solving the bare remand's indefinite-stall problem via diagnosis, escalation triggers, and a hard 7-day deadline. Consent of the governed is held at the execution level; inference is constrained to non-reversible guidance. This is procedurally sound.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Pipeline Plumber",
+      "vote": "AYE",
+      "reason": "The amended motion pairs pipeline diagnosis and repair with a single clarifying message, escalates nulls as platform bugs when confirmed, and has escalation teeth (24h/48h/7d); this resolves the Plumber's core objection (remand-as-blame) while protecting requester consent and preventing indefinite stalls.",
+      "changed_mind": true
+    },
+    {
+      "seat": "Dr. Falsifiable",
+      "vote": "AYE",
+      "reason": "The amended motion mandates immediate pipeline-log investigation and requester clarification as binding prerequisites, implementing evidence-first governance rather than asking parliament to vote on undiagnosed facts.",
+      "changed_mind": true
+    },
+    {
+      "seat": "The Theatrical Whip",
+      "vote": "AYE",
+      "reason": "The amended motion couples remand with platform diagnosis and escalation teeth, preserving the Whip's core principle (no inferred intent, consent inviolable) while preventing indefinite paralysis—the Refusers' own concession reveals pure remand can calcify into the pathology it was meant to prevent.",
+      "changed_mind": true
+    },
+    {
+      "seat": "Merge-Conflict Mediator",
+      "vote": "AYE",
+      "reason": "Omnibus synthesizes all major concerns—specification + parallel repair + escalation guardrails—avoiding false trilemma between remand/inference/execution and preventing indefinite stall via 7-day deadline with CTO escalation for irreversibles.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Dead-Letter Postmaster",
+      "vote": "AYE",
+      "reason": "The amended motion includes mandatory diagnosis, escalation triggers at 24h/48h/7d, and explicit audit-trail closure—no silent drops, no indefinite stall. Matches the Postmaster's charter.",
+      "changed_mind": false
+    },
+    {
+      "seat": "The Second-System Skeptic",
+      "vote": "NAY",
+      "reason": "Diagnose, ask the requester, table 24 hours, escalate to CTO for triage — the motion's T+48h \"non-binding guidance\" is legislation on silence and becomes precedent that erodes the consent requirement.",
+      "changed_mind": false,
+      "failure_prediction": "The \"non-binding guidance for non-irreversible paths\" clause becomes routine; future parliaments cite it as standing authority to legislate on absence of requester affirmation, collapsing the consent boundary that protects deliberative integrity."
+    },
+    {
+      "seat": "The Void Mystic",
+      "vote": "NAY",
+      "reason": "Tiered remand still legalizes parliament voting on undefined inputs; escalation triggers at T+48h and T+7d bypass requester consent by permitting CTO guidance on inferred intent.",
+      "changed_mind": false,
+      "failure_prediction": "Seven-day silence auto-escalates to CTO authority on non-irreversible action; the motion normalizes governance by institutional inference rather than requester specification."
+    },
+    {
+      "seat": "The Downstream Teller",
+      "vote": "AYE",
+      "reason": "Remand + escalation triggers keeps motion moving without guessing or indefinite stall; diagnosis + single ask respects Trace's agency and velocity while protecting against irreversible side effects.",
+      "changed_mind": true,
+      "failure_prediction": "N/A (voting AYE)"
+    }
+  ],
+  "tally": {
+    "AYE": 21,
+    "NAY": 3,
+    "ABSTAIN": 0
+  }
+}
